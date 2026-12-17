@@ -34,7 +34,7 @@ function seedOf(id: string) {
 function FeedbackBox({ fb, explain }: { fb: Feedback; explain?: string }) {
   if (!fb) return null;
   return (
-    <MunirSays pose={fb.ok ? 'happy' : 'encourage'} expression={fb.ok ? 'happy' : 'smile'} size={90} live className={`feedback ${fb.ok ? 'is-ok' : 'is-no'}`}>
+    <MunirSays pose={fb.ok ? 'happy' : 'encourage'} expression={fb.ok ? 'happy' : 'smile'} size={90} live say={[fb.text]} className={`feedback ${fb.ok ? 'is-ok' : 'is-no'}`}>
       <strong>{fb.text}</strong>
       {fb.ok && explain && <p>{explain}</p>}
     </MunirSays>

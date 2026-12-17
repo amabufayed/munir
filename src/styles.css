@@ -415,3 +415,9 @@ details.fold summary { cursor: pointer; font-weight: 700; padding: .6rem 0; font
   .cat-hero__body { padding: 1rem 1.2rem 1.2rem; }
   .cat-hero__munir { display: none; }
 }
+
+/* ===== صوت مُنير ===== */
+.listen-btn { display: inline-flex; align-items: center; gap: .4rem; margin-top: .6rem; font: inherit; font-size: .95rem; font-weight: 700; color: var(--navy); background: #fff6dc; border: 2px solid var(--gold); border-radius: 999px; padding: .25rem 1rem; cursor: pointer; }
+.listen-btn:hover, .listen-btn.is-on { background: var(--gold); }
+.munir--speaking .munir-mouth { animation: talk .3s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 20%; }
+@keyframes talk { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.45); } }

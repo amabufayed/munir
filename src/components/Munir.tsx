@@ -177,6 +177,8 @@ export interface MunirProps {
   flip?: boolean;
   /** إظهار الحركة الخفيفة (التمايل والرمش) */
   animated?: boolean;
+  /** يحرّك الفم أثناء تشغيل صوت مُنير */
+  speaking?: boolean;
   className?: string;
   /** إن لم يُمرّر فالرسم زخرفي ومخفي عن قارئات الشاشة */
   title?: string;
@@ -188,6 +190,7 @@ export default function Munir({
   size = 200,
   flip = false,
   animated = true,
+  speaking = false,
   className = '',
   title,
 }: MunirProps) {
@@ -202,7 +205,7 @@ export default function Munir({
       viewBox="0 0 200 260"
       width={size}
       height={typeof size === 'number' ? (size * 260) / 200 : undefined}
-      className={`munir ${animated ? 'munir--animated' : ''} munir--${pose} ${className}`}
+      className={`munir ${animated ? 'munir--animated' : ''} ${speaking ? 'munir--speaking' : ''} munir--${pose} ${className}`}
       role={title ? 'img' : undefined}
       aria-hidden={title ? undefined : true}
       aria-label={title}
@@ -307,7 +310,7 @@ export default function Munir({
             <Brows expr={expr} />
             <Eyes expr={expr} />
             <path d="M99 96 Q101 100 98 101" stroke={C.skinShade} strokeWidth={2.2} fill="none" strokeLinecap="round" />
-            <Mouth expr={expr} />
+            <g className="munir-mouth"><Mouth expr={expr} /></g>
           </g>
         </g>
 

@@ -10,6 +10,7 @@
     "build": "tsc --noEmit -p tsconfig.json && vite build && tsx scripts/postbuild.ts",
     "preview": "vite preview",
     "assets": "tsx scripts/make-assets.tsx",
+    "voice": "tsx scripts/gen-voice.ts",
     "check:content": "tsx scripts/check-content.ts"
   },
   "dependencies": {

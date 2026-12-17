@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { ActivityCard } from '../activities/Activities';
 import Icon from '../components/Icon';
-import { FavoriteButton, MunirSays, QuestionCard, ReviewBadge, usePageMeta } from '../components/ui';
+import { FavoriteButton, ListenButton, MunirSays, QuestionCard, ReviewBadge, usePageMeta } from '../components/ui';
 import { ageGroups, categoryBySlug } from '../content/categories';
 import { questionBySlug, questionsByCategory } from '../content';
 import { phrases, pick } from '../content/phrases';
@@ -105,7 +105,7 @@ function LessonBody({ slug }: { slug: string }) {
 
         <section id="welcome" className="lesson-section" aria-labelledby="h-welcome">
           <h2 id="h-welcome"><span className="num">1</span> مُنير يستقبلك</h2>
-          <MunirSays pose="welcome" size={140}>
+          <MunirSays pose="welcome" size={140} say={[q.introduction.munir, q.introduction.warmUp]}>
             {q.introduction.munir}
             <p>{q.introduction.warmUp}</p>
           </MunirSays>
@@ -113,7 +113,7 @@ function LessonBody({ slug }: { slug: string }) {
 
         <section id="think" className="lesson-section" aria-labelledby="h-think">
           <h2 id="h-think"><span className="num">2</span> ماذا تعتقد؟</h2>
-          <MunirSays pose={thought === null ? 'think' : 'happy'} expression={thought === null ? 'think' : 'happy'} size={110}>
+          <MunirSays pose={thought === null ? 'think' : 'happy'} expression={thought === null ? 'think' : 'happy'} size={110} say={[q.introduction.thinkFirst.prompt]}>
             {q.introduction.thinkFirst.prompt}
           </MunirSays>
           <div className="think-options">
@@ -124,7 +124,7 @@ function LessonBody({ slug }: { slug: string }) {
             ))}
           </div>
           {thought !== null && (
-            <MunirSays pose="point" size={100} live>
+            <MunirSays pose="point" size={100} live say={[q.introduction.thinkFirst.reply]}>
               {q.introduction.thinkFirst.reply}
             </MunirSays>
           )}
@@ -140,6 +140,7 @@ function LessonBody({ slug }: { slug: string }) {
             ))}
           </div>
           <p className="answer-text" role="tabpanel">{answerText}</p>
+          <ListenButton text={answerText} />
           {age && <p className="muted">فتحنا لك المستوى المناسب لعمرك، ويمكنك قراءة المستويات الأخرى.</p>}
         </section>
 
@@ -178,7 +179,7 @@ function LessonBody({ slug }: { slug: string }) {
             </>
           )}
           {allSolved && (
-            <MunirSays pose="happy" size={120} live>
+            <MunirSays pose="happy" size={120} live say={[cheer]}>
               {cheer}
             </MunirSays>
           )}
@@ -186,7 +187,7 @@ function LessonBody({ slug }: { slug: string }) {
 
         <section id="reflect" className="lesson-section reflection" aria-labelledby="h-ref">
           <h2 id="h-ref"><span className="num">7</span> لحظة تأمل</h2>
-          <MunirSays pose="reflect" size={120}>
+          <MunirSays pose="reflect" size={120} say={[q.reflectionQuestion]}>
             {q.reflectionQuestion}
           </MunirSays>
           <div className="reflect-done">

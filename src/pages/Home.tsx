@@ -1,7 +1,7 @@
 import { useMemo, useState, type FormEvent } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import Munir from '../components/Munir';
-import { AgePicker, CategoryCard, QuestionCard, SectionTitle, usePageMeta } from '../components/ui';
+import { AgePicker, CategoryCard, ListenButton, QuestionCard, SectionTitle, usePageMeta } from '../components/ui';
 import { categories } from '../content/categories';
 import { journeys, questionBySlug, questions } from '../content';
 import { phrases, pick } from '../content/phrases';
@@ -80,6 +80,7 @@ export default function Home() {
           <div className="bubble" style={{ maxWidth: 640, marginInline: 'auto', marginTop: '1rem' }}>
             <span className="sr-only">مُنير يقول: </span>
             {greet}
+            <div><ListenButton text={greet} /></div>
           </div>
         </div>
       </section>

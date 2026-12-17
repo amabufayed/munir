@@ -94,7 +94,7 @@ export default function Explore() {
 
       {noResult && (
         <div className="empty">
-          <MunirSays pose="encourage" size={120}>
+          <MunirSays pose="encourage" size={120} say={[phrases.noResult]}>
             {phrases.noResult}
           </MunirSays>
           {closest.length > 0 && (
