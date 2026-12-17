@@ -7,3 +7,11 @@ voice/*.wav
 scripts/tts-*.mjs
 *.log
 .skel
+android/local.properties
+android/.gradle/
+android/app/build/
+android/build/
+android/capacitor-cordova-android-plugins/
+android/app/src/main/assets/public/
+*.keystore
+*.jks

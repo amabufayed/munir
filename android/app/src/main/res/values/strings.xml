@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">مُنير</string>
+    <string name="title_activity_main">مُنير</string>
+    <string name="package_name">app.munir.kids</string>
+    <string name="custom_url_scheme">app.munir.kids</string>
+</resources>

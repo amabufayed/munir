@@ -1,0 +1,7 @@
+{
+  "appId": "app.munir.kids",
+  "appName": "مُنير",
+  "webDir": "dist",
+  "backgroundColor": "#FFF9EF",
+  "server": { "androidScheme": "https" }
+}

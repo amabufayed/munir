@@ -12,7 +12,8 @@
     "assets": "tsx scripts/make-assets.tsx",
     "voice": "tsx scripts/gen-voice.ts",
     "check:content": "tsx scripts/check-content.ts",
-    "check:en": "tsx scripts/check-en.ts"
+    "check:en": "tsx scripts/check-en.ts",
+    "android:build": "tsx scripts/android-build.ts"
   },
   "dependencies": {
     "@fontsource-variable/baloo-bhaijaan-2": "^5.3.1",
@@ -22,6 +23,10 @@
     "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^6.2.4",
+    "@capacitor/core": "^6.2.4",
     "@resvg/resvg-js": "^2.6.2",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
