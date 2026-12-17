@@ -1,6 +1,7 @@
 // يقرأ ملفات JSON للأسئلة (العربية) وطبقة الترجمة الإنجليزية.
 // في Vite (المتصفح والبناء) تُحلّ بـ import.meta.glob؛ وفي Node (سكربتات الفحص والبناء) تُقرأ من القرص.
 import { lang } from '../../lib/i18n';
+import { readStoredContent } from '../../lib/storedContent';
 
 type Files = Record<string, unknown>;
 
@@ -38,4 +39,7 @@ async function load(): Promise<{ questions: Files; en: Files }> {
   }
 }
 
-export const files = await load();
+const bundled = await load();
+// في تطبيق الأندرويد: إن كان قد نزّل محتوى أحدث من الموقع يُستعمل بدل المضمَّن
+const stored = readStoredContent();
+export const files: { questions: Files; en: Files } = stored ? { questions: stored.questions, en: lang === 'en' ? stored.en : {} } : bundled;

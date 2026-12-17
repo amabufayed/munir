@@ -1,10 +1,13 @@
 // مشغّل صوت مُنير: قناة واحدة، لا تشغيل تلقائي، ولا زر إلا إذا وُجد الملف فعلًا.
 import { useSyncExternalStore } from 'react';
 import { normalizeVoiceText, voiceKey, type VoiceLang } from './voiceKey';
+import { isNative } from './native';
+import { REMOTE_SITE } from '../config';
 
 type Index = Partial<Record<VoiceLang, string[]>>;
 
 let index: Set<string> | null = null; // "lang/key"
+let remoteIndex = new Set<string>(); // أصوات أحدث من المضمَّنة في التطبيق، تُجلب من الموقع عند وجود إنترنت
 let loading: Promise<void> | null = null;
 const listeners = new Set<() => void>();
 let state = { playing: null as string | null, ready: false };
@@ -29,12 +32,22 @@ export function loadVoiceIndex(): Promise<void> {
       index = new Set();
       (['ar', 'en'] as VoiceLang[]).forEach((l) => (j[l] ?? []).forEach((k) => index!.add(`${l}/${k}`)));
       set({ ready: true });
+      if (isNative && navigator.onLine) {
+        fetch(`${REMOTE_SITE}audio/index.json`, { cache: 'no-cache' })
+          .then((r) => (r.ok ? (r.json() as Promise<Index>) : ({} as Index)))
+          .then((rj) => {
+            ((['ar', 'en']) as VoiceLang[]).forEach((l) => (rj[l] ?? []).forEach((k) => remoteIndex.add(`${l}/${k}`)));
+            set({ ready: true });
+          })
+          .catch(() => {});
+      }
     });
   return loading;
 }
 
 export function hasVoice(lang: VoiceLang, text: string): boolean {
-  return !!index && index.has(`${lang}/${voiceKey(text)}`);
+  const k = `${lang}/${voiceKey(text)}`;
+  return (!!index && index.has(k)) || remoteIndex.has(k);
 }
 
 export function stopVoice() {
@@ -52,7 +65,8 @@ export function stopVoice() {
 }
 
 async function playOne(lang: VoiceLang, text: string, token: number): Promise<void> {
-  const url = `${base()}audio/${lang}/${voiceKey(text)}.mp3`;
+  const k = `${lang}/${voiceKey(text)}`;
+  const url = index?.has(k) ? `${base()}audio/${k}.mp3` : `${REMOTE_SITE}audio/${k}.mp3`;
   // نجلب الملف كاملًا (بدل Range) ليُخزَّن في ذاكرة التطبيق فيعمل دون إنترنت لاحقًا
   const res = await fetch(url);
   if (!res.ok) throw new Error('missing');

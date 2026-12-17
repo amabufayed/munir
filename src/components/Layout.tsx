@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
+import UpdateBanner from './UpdateBanner';
 import Munir from './Munir';
 import InstallButton from './InstallButton';
 import { actions, useStore } from '../lib/storage';
@@ -74,6 +75,7 @@ export default function Layout() {
       </header>
 
       <main id="main" tabIndex={-1}>
+        <UpdateBanner />
         <Outlet />
       </main>
 

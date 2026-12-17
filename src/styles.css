@@ -442,3 +442,5 @@ details.fold summary { cursor: pointer; font-weight: 700; padding: .6rem 0; font
 .feedback__ok { color: var(--ok); font-weight: 700; }
 .feedback__err { color: #a33; font-weight: 700; }
 .feedback-note { font-size: .95rem; color: var(--muted); margin: .5rem 0 1rem; }
+
+.update-banner { display: flex; justify-content: space-between; align-items: center; gap: .75rem; background: var(--ok-bg); color: var(--ok); border-bottom: 2px solid var(--ok); padding: .5rem 1rem; font-weight: 700; }

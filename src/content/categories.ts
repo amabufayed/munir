@@ -3,10 +3,13 @@ import { lang, t } from '../lib/i18n';
 
 import catsAr from './data/categories.json';
 import catsEn from './data/categories.en.json';
+import { readStoredContent } from '../lib/storedContent';
+
+const stored = readStoredContent();
 
 /** التصنيفات: ملف JSON تحرّره لوحة التحكم (ar) مع ترجمته (en). ترتيب الملف هو ترتيب العرض. */
-export const categories: Category[] = (catsAr as Category[]).map((c) => {
-  const e = (catsEn as Record<string, Partial<Category>>)[c.slug];
+export const categories: Category[] = (stored?.categories ?? (catsAr as Category[])).map((c) => {
+  const e = (stored?.categoriesEn ?? (catsEn as Record<string, Partial<Category>>))[c.slug];
   return lang === 'en' && e ? { ...c, ...e } : c;
 });
 

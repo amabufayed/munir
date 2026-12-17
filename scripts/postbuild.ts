@@ -105,6 +105,16 @@ writeFileSync(
 // 404.html: الواجهة نفسها (تعرض صفحة «ضاعت هذه الصفحة») لأي رابط غير معروف
 writeFileSync(join(DIST, '404.html'), html.replace(/<title>[\s\S]*?<\/title>/, '<title>الصفحة غير موجودة | مُنير</title>').replace('</head>', '    <meta name="robots" content="noindex" />\n  </head>'));
 
+// content.json: كل المحتوى في ملف واحد ليتحقق منه تطبيق الأندرويد عند الاتصال بالإنترنت ويحدّث نفسه
+const readDir = (dir: string) => Object.fromEntries(readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => [f.slice(0, -5), JSON.parse(readFileSync(join(dir, f), 'utf8'))]));
+const contentCore = {
+  questions: readDir('src/content/data/questions'),
+  en: readDir('src/content/en/q'),
+  categories: JSON.parse(readFileSync('src/content/data/categories.json', 'utf8')),
+  categoriesEn: JSON.parse(readFileSync('src/content/data/categories.en.json', 'utf8')),
+};
+writeFileSync(join(DIST, 'content.json'), JSON.stringify({ version: createHash('md5').update(JSON.stringify(contentCore)).digest('hex').slice(0, 12), builtAt: Date.now(), ...contentCore }));
+
 // sitemap وrobots (my-journey لا تُفهرس)
 const today = new Date().toISOString().slice(0, 10);
 const indexable = routes.filter((r) => r.path !== 'my-journey');
@@ -126,7 +136,7 @@ function walk(dir: string): string[] {
 const files = walk(DIST)
   .map((p) => relative(DIST, p).replace(/\\/g, '/'))
   .filter((f) => !/(^|\/)index\.html$/.test(f) || f === 'index.html')
-  .filter((f) => !['sw.js', '404.html', 'sitemap.xml', 'robots.txt', 'og-image.png'].includes(f) && !f.startsWith('audio/'));
+  .filter((f) => !['sw.js', '404.html', 'sitemap.xml', 'robots.txt', 'og-image.png', 'content.json'].includes(f) && !f.startsWith('audio/'));
 const version = createHash('md5').update(files.join('|') + html.length).digest('hex').slice(0, 10);
 const precache = ['', ...files.filter((f) => f !== 'index.html')];
 

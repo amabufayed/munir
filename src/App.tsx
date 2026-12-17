@@ -10,6 +10,7 @@ import { ParentsHome, ParentGuidePage, HowToAnswer } from './pages/Parents';
 import { Method, About, Feedback, MyJourney, NotFound } from './pages/Static';
 import { actions } from './lib/storage';
 import { routerBase } from './lib/i18n';
+import { startContentUpdate } from './lib/contentUpdate';
 
 // لوحة التحكم تُحمَّل عند الحاجة فقط حتى لا تثقل الموقع
 const AdminApp = lazy(() => import('./admin/AdminApp'));
@@ -17,6 +18,7 @@ const AdminApp = lazy(() => import('./admin/AdminApp'));
 export default function App() {
   useEffect(() => {
     actions.countVisit();
+    startContentUpdate();
   }, []);
   return (
     <BrowserRouter basename={routerBase || undefined}>
