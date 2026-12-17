@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import UpdateBanner from './UpdateBanner';
+import { DownloadApp } from './DownloadApp';
 import Munir from './Munir';
 import InstallButton from './InstallButton';
 import { actions, useStore } from '../lib/storage';
@@ -97,6 +98,7 @@ export default function Layout() {
             <Link to="/about">{t('عن مُنير')}</Link>
             <Link to="/feedback">{t('اقتراح تعديل')}</Link>
             <Link to="/my-journey">{t('رحلتي وإعداداتي')}</Link>
+            <DownloadApp compact />
             <InstallButton />
           </nav>
         </div>

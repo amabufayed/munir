@@ -1,4 +1,5 @@
 import { useMemo, useState, type FormEvent } from 'react';
+import { DownloadApp } from '../components/DownloadApp';
 import { Link, useNavigate } from 'react-router-dom';
 import Munir from '../components/Munir';
 import { AgePicker, CategoryCard, ListenButton, QuestionCard, SectionTitle, usePageMeta } from '../components/ui';
@@ -149,6 +150,7 @@ export default function Home() {
             </Link>
           ))}
         </div>
+        <DownloadApp />
         <p className="tour-offer">
           {t('أو ابدأ الرحلة الكاملة')}: {t('كل الأسئلة بالترتيب، سؤالًا بعد سؤال.')}{' '}
           <Link className="btn btn--ghost btn--sm" to={`/q/${questions[0].slug}?tour=all`}>{t('ابدأ الرحلة الكاملة')}</Link>
