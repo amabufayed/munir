@@ -7,9 +7,10 @@ import { phrases } from '../content/phrases';
 import { isStrongMatch, searchQuestions } from '../lib/search';
 import { useStore } from '../lib/storage';
 import type { AgeGroup, Question } from '../content/types';
+import { t } from '../lib/i18n';
 
 export default function Explore() {
-  usePageMeta('استكشف الأسئلة', 'ابحث عن سؤالك أو تصفّح أسئلة مُنير حسب التصنيف والعمر.');
+  usePageMeta(t('استكشف الأسئلة'), t('ابحث عن سؤالك أو تصفّح أسئلة مُنير حسب التصنيف والعمر.'));
   const [params, setParams] = useSearchParams();
   const { age, favorites } = useStore();
   const q = params.get('q') ?? '';
@@ -44,17 +45,17 @@ export default function Explore() {
 
   return (
     <div className="container page">
-      <h1>استكشف الأسئلة</h1>
+      <h1>{t('استكشف الأسئلة')}</h1>
       <div className="filters" role="search">
         <div style={{ flex: '1 1 280px' }}>
           <label htmlFor="s" className="sr-only">
-            ابحث عن سؤال
+            {t('ابحث عن سؤال')}
           </label>
-          <input id="s" className="search-input" style={{ width: '100%' }} type="search" value={q} onChange={(e) => set('q', e.target.value)} placeholder="ابحث: مثلًا «الدعاء» أو «الموت»" />
+          <input id="s" className="search-input" style={{ width: '100%' }} type="search" value={q} onChange={(e) => set('q', e.target.value)} placeholder={t('ابحث: مثلًا «الدعاء» أو «الموت»')} />
         </div>
-        <div className="filter-group" role="group" aria-label="التصنيف">
+        <div className="filter-group" role="group" aria-label={t('التصنيف')}>
           <button type="button" className={`filter-btn ${!cat ? 'is-on' : ''}`} aria-pressed={!cat} onClick={() => set('c', '')}>
-            الكل
+            {t('الكل')}
           </button>
           {categories.map((c) => (
             <button key={c.slug} type="button" className={`filter-btn ${cat === c.slug ? 'is-on' : ''}`} aria-pressed={cat === c.slug} onClick={() => set('c', c.slug)}>
@@ -62,9 +63,9 @@ export default function Explore() {
             </button>
           ))}
         </div>
-        <div className="filter-group" role="group" aria-label="الفئة العمرية">
+        <div className="filter-group" role="group" aria-label={t('الفئة العمرية')}>
           <button type="button" className={`filter-btn ${!ageF ? 'is-on' : ''}`} aria-pressed={!ageF} onClick={() => set('a', '')}>
-            كل الأعمار
+            {t('كل الأعمار')}
           </button>
           {ageGroups.map((g) => (
             <button key={g.id} type="button" className={`filter-btn ${ageF === g.id ? 'is-on' : ''}`} aria-pressed={ageF === g.id} onClick={() => set('a', g.id)}>
@@ -72,19 +73,19 @@ export default function Explore() {
             </button>
           ))}
           <button type="button" className={`filter-btn ${onlyFav ? 'is-on' : ''}`} aria-pressed={onlyFav} onClick={() => set('fav', onlyFav ? '' : '1')}>
-            ♥ المفضلة
+            {t('♥ المفضلة')}
           </button>
         </div>
       </div>
 
       {q.trim() && list.length > 0 && !strong && (
         <MunirSays pose="think" expression="think" size={100}>
-          لم أجد سؤالًا مطابقًا تمامًا، لكن هذه أقرب الأسئلة إلى سؤالك. وإن لم تجد ما تريد فاطلب مساعدة الوالدين للبحث معًا.
+          {t('لم أجد سؤالًا مطابقًا تمامًا، لكن هذه أقرب الأسئلة إلى سؤالك. وإن لم تجد ما تريد فاطلب مساعدة الوالدين للبحث معًا.')}
         </MunirSays>
       )}
 
       <p aria-live="polite" className="muted">
-        {list.length === 1 ? 'سؤال واحد' : list.length === 2 ? 'سؤالان' : list.length <= 10 ? `${list.length} أسئلة` : `${list.length} سؤالًا`}
+        {list.length === 1 ? t('سؤال واحد') : list.length === 2 ? t('سؤالان') : list.length <= 10 ? t("{n} أسئلة", { n: list.length }) : t("{n} سؤالًا", { n: list.length })}
       </p>
       <div className="grid grid--qs">
         {list.map((x) => (
@@ -99,7 +100,7 @@ export default function Explore() {
           </MunirSays>
           {closest.length > 0 && (
             <>
-              <h2>ربما يعجبك أحد هذه الأسئلة</h2>
+              <h2>{t('ربما يعجبك أحد هذه الأسئلة')}</h2>
               <div className="grid grid--qs">
                 {closest.map((x) => (
                   <QuestionCard key={x.slug} q={x} />
@@ -111,7 +112,7 @@ export default function Explore() {
       )}
       {!q.trim() && list.length === 0 && (
         <div className="empty">
-          <p>لا توجد أسئلة بهذه المرشحات. جرّب تغيير التصنيف أو العمر.</p>
+          <p>{t('لا توجد أسئلة بهذه المرشحات. جرّب تغيير التصنيف أو العمر.')}</p>
         </div>
       )}
     </div>

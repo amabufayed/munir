@@ -1,0 +1,68 @@
+{
+ "title": "Are we free to choose, or is everything decided for us?",
+ "keywords": ["free choice", "compelled", "destiny", "choice", "freedom", "written", "will"],
+ "introduction": {
+  "munir": "Sometimes I hear someone say: “Everything is written, so why bother?” Is that right? Come, let's think together!",
+  "warmUp": "Think: what things did you choose today? And what things did you not choose?",
+  "thinkFirst": {
+   "prompt": "Did you choose the colour of your eyes? And do you choose to tell the truth or to lie?",
+   "options": ["I don't choose my eye colour, but I choose truth or lying", "I don't choose anything", "I choose everything"],
+   "reply": "Good observation! Let's sort things out in the lab."
+  }
+ },
+ "simpleAnswer": "There are things we did not choose, such as how we look and where we were born, and we are not held accountable for them. And there are things we choose, such as being truthful and helping others, and we are held accountable for them. Allah gave us a mind and the ability to choose.",
+ "intermediateAnswer": "A human being is not compelled in everything, nor free in everything. There are matters in which we have no choice: the colour of our eyes, our family and the time of our birth, and we are not held accountable for these. And there are matters in which Allah gave us ability and choice: to pray or not to pray, to be truthful or to lie, and we are held accountable for these. Allah said: “Indeed, We guided him to the way, be he grateful or be he ungrateful.” Our will does not go outside Allah's will, but it is a real will that we feel and are asked about.",
+ "advancedAnswer": "The belief of Ahl as-Sunnah is a middle way between two extremes: one said that the human being is compelled with no choice (which would cancel accountability and obligation), and the other said that the human being creates his actions independently of Allah's will (which would reduce Allah's power). The right view is that the servant has a real will and a real ability, by which he is held accountable, and that his will is under Allah's will: “For whoever wills among you to take a right course. And you do not will except that Allah wills, Lord of the worlds.” And the evidence of choice is present in our consciences: we regret a mistake, and we distinguish between someone who had something fall on him and someone who threw something on purpose.",
+ "visualExperience": {
+  "title": "Did I choose it or not?",
+  "bins": ["I didn't choose it", "I choose it myself"],
+  "items": [
+   {"label": "The colour of my eyes", "why": "Allah created it and I have no choice in it, and I am not held accountable for it."},
+   {"label": "Telling the truth", "why": "I choose it, and I am rewarded for it."},
+   {"label": "The country I was born in", "why": "I didn't choose it."},
+   {"label": "Helping my friend", "why": "A decision I make."},
+   {"label": "My height", "why": "From Allah's creation."},
+   {"label": "Apologising when I make a mistake", "why": "I choose it, and it is a beautiful character trait."}
+  ]
+ },
+ "examples": [
+  {"title": "The fork in the road", "text": "When you stand in front of two roads, you are the one who chooses where to walk, and Allah knows what you will choose."},
+  {"title": "The broken cup", "text": "Someone who breaks a cup on purpose is not like someone who drops it by accident. This difference shows that we have choice."}
+ ],
+ "activities": [
+  {"question": "What does Allah hold us accountable for?", "options": ["The colour of our skin", "The deeds we choose", "The place we were born"], "explain": "Accountability is for what we have a choice in."},
+  {"prompt": "Spot the mistake:", "sentences": ["Allah gave us a mind and the ability to choose.", "As long as everything is written, there's no need for me to study.", "We regret a mistake because we know we chose it."], "explain": "Destiny does not mean giving up on work; the Prophet ﷺ said: “Work, for everyone is eased towards what he was created for.”"},
+  {"statement": "Our will is real, but it does not go outside Allah's will.", "explain": "“And you do not will except that Allah wills, Lord of the worlds.”"}
+ ],
+ "reflectionQuestion": "What lovely choice will you choose tomorrow?",
+ "parentGuide": {
+  "whyAsk": "The child hears the phrase “Everything is written” or “It's fate”, and so wonders about the meaning of responsibility, and may use it to excuse a mistake.",
+  "whatTheyWant": "To understand the relationship between destiny and choice, and to know what is asked of him.",
+  "suggestedAnswers": {
+   "4-6": "There are things Allah made in us that we didn't choose, and things we choose, like being kind.",
+   "7-9": "We are not compelled in everything, nor free in everything. We are held accountable only for what we choose.",
+   "10-12": "The servant has a real will and ability by which he is held accountable, and his will is under Allah's will. This is a middle way between compulsion and denying destiny."
+  },
+  "deeperExplanation": "The matter of destiny is one in which the early generations forbade deep argument without knowledge, but its principles are clear: the four levels of destiny (knowledge, writing, will, creation), together with affirming the servant's choice. For a child it is enough to distinguish in practice between what we choose and what we don't, and that destiny is not used as an excuse for disobedience, but is relied on in the face of hardship with patience.",
+  "analogies": [
+   "The fork in the road.",
+   "The cup broken on purpose and by accident."
+  ],
+  "followUps": [
+   {"q": "If Allah wrote that I would make a mistake, why am I punished?", "a": "The writing is Allah's knowledge of what you will choose, not compulsion on you. See the question “If Allah knows the future, why are we held accountable?”"}
+  ],
+  "avoid": [
+   "Getting into a long philosophical argument with a young child.",
+   "Accepting “it was decreed” as an excuse for a behavioural mistake."
+  ],
+  "extraResources": [
+   "The book “Divine Decree and Destiny” by Umar Sulayman al-Ashqar (for parents)."
+  ]
+ },
+ "references": [
+  {"translation": "“Indeed, We guided him to the way, be he grateful or be he ungrateful.”", "source": "Surat al-Insan, verse 3"},
+  {"translation": "“For whoever wills among you to take a right course. And you do not will except that Allah wills, Lord of the worlds.”", "source": "Surat at-Takwir, verses 28–29"},
+  {"translation": "“And [by] the soul and He who proportioned it, and inspired it [to understand] its wrongdoing and its righteousness, he has succeeded who purifies it, and he has failed who instils it [with corruption].”", "source": "Surat ash-Shams, verses 7–10"},
+  {"translation": "“Work, for everyone is eased towards what he was created for.”", "source": "Sahih al-Bukhari (4949) and Sahih Muslim (2647), from the hadith of Ali ibn Abi Talib, may Allah be pleased with him"}
+ ]
+}

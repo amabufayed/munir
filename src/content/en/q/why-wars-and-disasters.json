@@ -1,0 +1,69 @@
+{
+ "title": "Why do wars and disasters happen?",
+ "keywords": ["wars", "war", "disasters", "injustice", "earthquakes", "catastrophes", "gaza", "wronged children"],
+ "introduction": {
+  "munir": "When I see news of wars I feel sad, and maybe you feel that too. Your feelings are important, and so is your question. Come, let's talk calmly.",
+  "warmUp": "Some painful things are made by people through their injustice, and some happen in nature.",
+  "thinkFirst": {
+   "prompt": "Who do you think makes wars?",
+   "options": ["People, when they wrong one another", "Allah loves wars", "I don't know"],
+   "reply": "We will discover that Allah forbade injustice, and that we have a role in spreading good."
+  }
+ },
+ "simpleAnswer": "Wars are made by some people when they do wrong and choose evil, and Allah does not love injustice and has forbidden it. Allah will hold the wrongdoers to account with justice, and reward the wronged with much good. And we can help, pray and spread good.",
+ "intermediateAnswer": "Allah gave human beings choice, and some people misuse it, so they do wrong and fight unjustly. Allah said in the hadith qudsi: “O My servants, I have forbidden injustice for Myself and made it forbidden among you, so do not wrong one another.” And some hardships happen because of what people do, as Allah said: “Corruption has appeared on land and sea by what the hands of people have earned.” And Allah does not leave the wrongdoer; the Day of Judgement is a day of perfect justice, and no one's right is lost in it.",
+ "advancedAnswer": "Evils occur in the world from two main sources: evil that people make by their choice (such as wars and injustice), and painful natural events (such as earthquakes and diseases) that run according to natural laws. Allah gave people real freedom because this world is a place of testing, and choice with no possibility of evil is not real choice. Even so, nothing happens outside Allah's knowledge and wisdom, and the wrongdoer is given time, not forgotten, and the wronged is rewarded. We must not explain the hardship of a particular people as divine punishment without evidence; only Allah knows the wisdom of each event. And our duty is: to support the wronged in whatever way we can, to make du'a, and to cooperate in righteousness.",
+ "visualExperience": {
+  "title": "What can I do?",
+  "bins": ["Helps and spreads good", "Doesn't help"],
+  "items": [
+   {"label": "I pray for the wronged and the sick", "why": "Du'a is the believer's weapon."},
+   {"label": "I donate part of my pocket money, with my family, to help those in need", "why": "Charity eases pain."},
+   {"label": "I make fun of people because their country has a war", "why": "Mockery hurts, and the Muslim shows mercy."},
+   {"label": "I am fair to my brothers, sisters and friends", "why": "Justice begins at home."},
+   {"label": "I learn and work hard to become useful to my community", "why": "Knowledge builds and puts right."},
+   {"label": "I hit someone who annoys me", "why": "Injustice is not cured by injustice."}
+  ]
+ },
+ "examples": [
+  {"title": "Du'a", "text": "You can pray every day: “O Allah, help the wronged and protect the children.”"},
+  {"title": "Justice at home", "text": "Great peace begins with small peace: not wronging your brother in a game."}
+ ],
+ "activities": [
+  {"question": "What did Allah say about injustice in the hadith qudsi?", "options": ["“I have forbidden injustice for Myself and made it forbidden among you”", "He did not mention injustice", "Injustice is allowed sometimes"], "explain": "Allah forbade injustice for Himself and for His servants."},
+  {"statement": "Allah will leave the wrongdoers without reckoning.", "explain": "The Day of Judgement is a day of perfect justice, and no one's right is lost in it."},
+  {"prompt": "Spot the mistake:", "sentences": ["Wars are made by people when they do wrong.", "Every country with a war is punished by Allah because its people are bad.", "We can pray and help the wronged."], "explain": "We do not judge hardships as punishment without evidence; many of the wronged are righteous and rewarded."}
+ ],
+ "reflectionQuestion": "What small thing can you do this week to spread justice or mercy?",
+ "parentGuide": {
+  "whyAsk": "Children are exposed to news of wars and disasters through television and social media, and may feel fear, helplessness or anger.",
+  "whatTheyWant": "Safety first (“Will it happen to us?”), then an understanding of why Allah allows it, then to know what he can do.",
+  "suggestedAnswers": {
+   "4-6": "Some people choose injustice, and Allah does not love injustice. We pray for the wronged, and Allah will take their right.",
+   "7-9": "Allah gave people choice, and some of them do wrong. Allah forbade injustice and will hold wrongdoers to account, and the wronged have a great reward. And we help and pray.",
+   "10-12": "Human evil is the result of the misuse of freedom, and this world is a place of testing. The wrongdoer is given time, not forgotten, and we do not explain the hardships of peoples as punishment without evidence; our duty is support, du'a and action."
+  },
+  "deeperExplanation": "Specialists recommend reducing young children's exposure to violent scenes in the news, and first asking the child: “What did you see? And how did you feel?” before explaining. Turning the feeling of helplessness into action (du'a, a symbolic donation, a message of solidarity) eases anxiety. It is a mistake to turn the conversation into a definite unseen explanation that the hardship is punishment; the Prophet ﷺ told us that the people most tested are the prophets.",
+  "analogies": [
+   "Great peace begins with small peace at home."
+  ],
+  "followUps": [
+   {"q": "Will a war happen here?", "a": "We are fine now, and we ask Allah to protect us and protect all people. And if anything happens, I'm with you and we will be together."},
+   {"q": "Why doesn't Allah stop the war now?", "a": "Allah knows, and His wisdom is vast, and He gave people choice for which they are held accountable. And this world is not the end of the story; perfect justice is on the Day of Judgement."}
+  ],
+  "avoid": [
+   "Showing the child violent pictures and clips.",
+   "Saying “This is a punishment from Allah on them.”",
+   "Planting hatred of whole peoples."
+  ],
+  "extraResources": [
+   "The explanation of the hadith “O My servants, I have forbidden injustice” within the commentaries on an-Nawawi's Forty Hadith (hadith 24)."
+  ]
+ },
+ "references": [
+  {"translation": "“O My servants, I have forbidden injustice for Myself and made it forbidden among you, so do not wrong one another.”", "source": "Sahih Muslim (2577), from the hadith of Abu Dharr, may Allah be pleased with him (a hadith qudsi)"},
+  {"translation": "“Corruption has appeared throughout the land and sea by [reason of] what the hands of people have earned so that He may let them taste part of [the consequence of] what they have done, that perhaps they will return [to righteousness].”", "source": "Surat ar-Rum, verse 41"},
+  {"translation": "“And never think that Allah is unaware of what the wrongdoers do. He only delays them for a Day when eyes will stare [in horror].”", "source": "Surah Ibrahim, verse 42"},
+  {"translation": "“And cooperate in righteousness and piety, but do not cooperate in sin and aggression.”", "source": "Surat al-Ma'idah, verse 2"}
+ ]
+}

@@ -1,6 +1,7 @@
 import { categories } from '../content/categories';
 import type { IconName, Question } from '../content/types';
 import type { MunirState } from './storage';
+import { quote, t } from './i18n';
 
 export interface Badge {
   id: string;
@@ -18,12 +19,12 @@ export function computeBadges(state: MunirState, questions: Question[]): Badge[]
   const solved = Object.keys(state.activitiesSolved).length;
 
   const list: Badge[] = [
-    { id: 'first-light', title: 'أول نور', desc: 'أكملت أول رحلة سؤال.', icon: 'lamp', earned: done.length >= 1 },
-    { id: 'explorer', title: 'مستكشف', desc: 'أكملت خمس رحلات.', icon: 'path', earned: done.length >= 5 },
-    { id: 'seeker', title: 'باحث عن النور', desc: 'أكملت اثنتي عشرة رحلة.', icon: 'star', earned: done.length >= 12 },
-    { id: 'thinker', title: 'المتأمل', desc: 'توقفت لتتأمل في ثلاثة أسئلة.', icon: 'moon', earned: reflections >= 3 },
-    { id: 'solver', title: 'العقل النشيط', desc: 'حللت عشرة أنشطة.', icon: 'key', earned: solved >= 10 },
-    { id: 'curious', title: 'صديق السؤال', desc: 'حفظت ثلاثة أسئلة في المفضلة.', icon: 'heart', earned: state.favorites.length >= 3 },
+    { id: 'first-light', title: t('أول نور'), desc: t('أكملت أول رحلة سؤال.'), icon: 'lamp', earned: done.length >= 1 },
+    { id: 'explorer', title: t('مستكشف'), desc: t('أكملت خمس رحلات.'), icon: 'path', earned: done.length >= 5 },
+    { id: 'seeker', title: t('باحث عن النور'), desc: t('أكملت اثنتي عشرة رحلة.'), icon: 'star', earned: done.length >= 12 },
+    { id: 'thinker', title: t('المتأمل'), desc: t('توقفت لتتأمل في ثلاثة أسئلة.'), icon: 'moon', earned: reflections >= 3 },
+    { id: 'solver', title: t('العقل النشيط'), desc: t('حللت عشرة أنشطة.'), icon: 'key', earned: solved >= 10 },
+    { id: 'curious', title: t('صديق السؤال'), desc: t('حفظت ثلاثة أسئلة في المفضلة.'), icon: 'heart', earned: state.favorites.length >= 3 },
   ];
 
   for (const c of categories) {
@@ -31,8 +32,8 @@ export function computeBadges(state: MunirState, questions: Question[]): Badge[]
     if (inCat.length === 0) continue;
     list.push({
       id: `cat-${c.slug}`,
-      title: `رحلة ${c.title}`,
-      desc: `أكملت كل أسئلة «${c.title}».`,
+      title: t('رحلة {c}', { c: c.title }),
+      desc: t('أكملت كل أسئلة {c}.', { c: quote(c.title) }),
       icon: 'shield',
       earned: inCat.every((q) => doneSet.has(q.slug)),
     });

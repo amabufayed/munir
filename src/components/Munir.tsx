@@ -1,4 +1,5 @@
 import { useId } from 'react';
+import { t } from '../lib/i18n';
 
 /**
  * شخصية مُنير: رسم SVG واحد بملامح ثابتة (الرأس والطاقية والقميص الفيروزي ونجمة النور)،
@@ -22,17 +23,17 @@ export type MunirPose =
 export type MunirExpression = 'smile' | 'happy' | 'think' | 'wow' | 'calm' | 'listen';
 
 export const munirPoseLabels: Record<MunirPose, string> = {
-  idle: 'مُنير واقف مبتسم',
-  welcome: 'مُنير يلوّح مرحّبًا ويحمل فانوسه',
-  think: 'مُنير يفكر ويده على ذقنه',
-  discover: 'مُنير مندهش يكتشف شيئًا جديدًا',
-  magnify: 'مُنير يستكشف بعدسة مكبرة',
-  point: 'مُنير يشير إلى معلومة مهمة',
-  explain: 'مُنير يشرح بعصا الشرح',
-  happy: 'مُنير سعيد ويقفز فرحًا',
-  encourage: 'مُنير يرفع إبهامه مشجعًا',
-  listen: 'مُنير يستمع باهتمام',
-  reflect: 'مُنير يتأمل بهدوء',
+  idle: t('مُنير واقف مبتسم'),
+  welcome: t('مُنير يلوّح مرحّبًا ويحمل فانوسه'),
+  think: t('مُنير يفكر ويده على ذقنه'),
+  discover: t('مُنير مندهش يكتشف شيئًا جديدًا'),
+  magnify: t('مُنير يستكشف بعدسة مكبرة'),
+  point: t('مُنير يشير إلى معلومة مهمة'),
+  explain: t('مُنير يشرح بعصا الشرح'),
+  happy: t('مُنير سعيد ويقفز فرحًا'),
+  encourage: t('مُنير يرفع إبهامه مشجعًا'),
+  listen: t('مُنير يستمع باهتمام'),
+  reflect: t('مُنير يتأمل بهدوء'),
 };
 
 const C = {

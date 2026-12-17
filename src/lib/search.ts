@@ -1,5 +1,6 @@
 import { categoryBySlug } from '../content/categories';
 import type { Question } from '../content/types';
+import { lang } from './i18n';
 
 /** توحيد الكتابة العربية للبحث: حذف التشكيل والتطويل وتوحيد الهمزات والتاء المربوطة والألف المقصورة */
 export function normalizeArabic(input: string): string {
@@ -36,7 +37,15 @@ function stem(word: string): string {
 // كلمة «الله» ترد في معظم الأسئلة، فلا تفيد في التمييز إلا إذا كانت وحدها
 const ALLAH = stem(normalizeArabic('الله'));
 
+const EN_STOP = new Set(['the', 'a', 'an', 'of', 'to', 'is', 'are', 'was', 'do', 'does', 'did', 'why', 'how', 'what', 'who', 'where', 'when', 'can', 'we', 'i', 'my', 'me', 'you', 'it', 'in', 'on', 'and', 'or', 'not', 'for', 'that', 'this', 'be', 'about', 'with', 'our', 'us', 'all']);
+const stemEn = (w: string) => (/(ing|ed|es|s)$/.test(w) && w.replace(/(ing|ed|es|s)$/, '').length > 2 ? w.replace(/(ing|ed|es|s)$/, '') : w);
+
 export function tokens(text: string): string[] {
+  if (lang === 'en') {
+    const en = text.toLowerCase().replace(/[^a-z0-9'\s]/g, ' ').split(/\s+/).filter((w) => w.length > 1 && !EN_STOP.has(w)).map(stemEn);
+    const rest = en.filter((w) => w !== 'allah');
+    return rest.length ? rest : en;
+  }
   const all = normalizeArabic(text)
     .split(' ')
     .filter((t) => t.length > 1 && !STOP.has(t))

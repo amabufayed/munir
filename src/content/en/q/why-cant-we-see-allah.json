@@ -1,0 +1,70 @@
+{
+ "title": "Why can't we see Allah?",
+ "keywords": ["seeing allah", "see allah", "cannot see", "invisible", "our eyes", "air", "gravity", "wind"],
+ "introduction": {
+  "munir": "I love to see things with my own eyes. But did you know there are many real things we never see?",
+  "warmUp": "Have you ever seen air? And yet you are breathing it right now!",
+  "thinkFirst": {
+   "prompt": "Is everything we can't see not real?",
+   "options": ["Yes, what I can't see isn't real", "No, some things exist that we can't see", "I'm not sure"],
+   "reply": "Let's step into the lab of hidden things and test the idea!"
+  }
+ },
+ "simpleAnswer": "Allah is greater than everything, and our eyes are small and cannot see Him in this world. But Allah always sees us and hears us. And the believers will see Allah in Paradise, which is the most wonderful gift.",
+ "intermediateAnswer": "Our eyes are limited: we can't see air, sound or gravity, and yet they exist. And Allah is not like anything created. He is too great for our sight to encompass in this world, as He said: “Eyes cannot grasp Him, but He grasps all eyes.” The Prophet of Allah Musa (Moses), peace be upon him, asked to see Allah, and Allah told him he would not see Him in this world, and He revealed Himself to the mountain and it crumbled. But in Paradise, Allah has promised the believers that they will see Him.",
+ "advancedAnswer": "Not seeing does not mean not existing; we believe in many things that we know through their effects. But with Allah it is greater than merely “something hidden”: Allah is “nothing like Him”, and our abilities in this world cannot bear seeing Him, as the story of Musa and the mountain shows. There is also a wisdom: this world is a place of testing and of belief in the unseen; if we saw Allah, belief in the unseen would have no meaning. And the belief of Ahl as-Sunnah is that the believers will truly see their Lord on the Day of Resurrection and in Paradise, as in His words: “Faces that Day will be radiant, looking at their Lord.”",
+ "visualExperience": {
+  "title": "The lab of things we can't see",
+  "items": [
+   {"label": "Wind", "fact": "We can't see the wind, but we see the trees sway and the leaves fly."},
+   {"label": "Sound", "fact": "We can't see sound, but it reaches our ears and we hear it."},
+   {"label": "Magnet", "fact": "We can't see the force of a magnet, but we see the paperclip move toward it."},
+   {"label": "Gravity", "fact": "We can't see gravity, but an apple always falls down."}
+  ],
+  "ending": "We learned that there are created things we can't see with our eyes. But Allah is greater than all of this, and there is nothing like Him. We know Him through the effects of His mercy and power everywhere, and the believers will see Him in Paradise."
+ },
+ "examples": [
+  {"title": "The wind", "text": "We know it from the movement of trees and kites."},
+  {"title": "Love", "text": "You can't see your mother's love for you, but you know it from her care and her smile."},
+  {"title": "The sun", "text": "We can't stare at the sun for long because its light is so strong, and it is only a creation! So what about its Creator?"}
+ ],
+ "activities": [
+  {"question": "Which of these exists but we can't see it with our eyes?", "options": [{"label": "A tree"}, {"label": "Air"}, {"label": "A house"}], "explain": "Air exists and we breathe it, but we can't see it."},
+  {"statement": "The believers will see Allah in Paradise.", "explain": "True. Allah said: “Faces that Day will be radiant, looking at their Lord.”"},
+  {"prompt": "Spot the wrong sentence:", "sentences": ["Some things exist that we can't see.", "What we can't see doesn't exist.", "Allah sees us, and we can't see Him in this world."], "explain": "Air, gravity and sound are examples of things that exist but that we can't see."}
+ ],
+ "reflectionQuestion": "How do you feel knowing that Allah always sees you, whether you are playing, helping or sleeping?",
+ "parentGuide": {
+  "whyAsk": "At this stage a child relies on his senses to know the world, so it is hard for him to imagine the existence of One he can't see.",
+  "whatTheyWant": "He wants to understand how we believe in One we can't see, and perhaps he has a sincere longing to see Allah.",
+  "suggestedAnswers": {
+   "4-6": "Allah is greater than everything, and our eyes in this world can't see Him. But He sees us and loves us, and the believers will see Him in Paradise.",
+   "7-9": "We can't see air or sound, and we know them by their effects. And Allah is greater than all creatures. Our sight can't grasp Him in this world, and we know Him through the effects of His mercy and power.",
+   "10-12": "Not seeing doesn't mean not existing. Allah is nothing like anything, and this world is a place of belief in the unseen. The story of Musa and the mountain shows that our abilities in this world can't bear seeing Him, and the believers will see Him in the Hereafter."
+  },
+  "deeperExplanation": "The creed of Ahl as-Sunnah wal-Jama'ah is that Allah is not seen in this world and that the believers will see Him in the Hereafter, because of His words “looking at their Lord” and because of authentic hadiths, among them: “You will see your Lord as you see this moon, with no difficulty in seeing Him” (agreed upon). The comparison in the hadith likens the seeing to the seeing in terms of clarity; it does not liken Allah to the moon. When using the examples of air and gravity, note that they are to bring close the idea of “the existence of what we can't see”, not to liken Allah to them.",
+  "analogies": [
+   "Air, wind and gravity: we know them by their effects.",
+   "The sun: we can't stare at it even though it is a creation."
+  ],
+  "followUps": [
+   {"q": "Is Allah like air?", "a": "No, Allah is not like anything. Air is only an example so we understand that there are things that exist that we can't see."},
+   {"q": "When will I see Allah?", "a": "Allah promised the believers that they will see Him in the Hereafter, which is the greatest bliss in Paradise. We ask Allah that we be among them."}
+  ],
+  "avoid": [
+   "Likening Allah to air or light in a literal way.",
+   "Saying “Allah is everywhere” in the sense of being present within things.",
+   "Drawing any picture or imagining any form of Allah."
+  ],
+  "extraResources": [
+   "The tafsir of verse 143 of Surat al-A'raf (the story of Musa and the mountain)."
+  ]
+ },
+ "references": [
+  {"translation": "“Eyes cannot grasp Him, but He grasps all eyes. And He is the Subtle, the All-Aware.”", "source": "Surat al-An'am, verse 103"},
+  {"translation": "“He said: My Lord, show me Yourself that I may look at You. He said: You will never see Me, but look at the mountain; if it remains in its place, then you will see Me. But when his Lord revealed Himself to the mountain, He made it crumble, and Musa fell unconscious.”", "source": "Surat al-A'raf, verse 143"},
+  {"translation": "“Faces that Day will be radiant, looking at their Lord.”", "source": "Surat al-Qiyamah, verses 22–23"},
+  {"translation": "“There is nothing like Him, and He is the All-Hearing, the All-Seeing.”", "source": "Surat ash-Shura, verse 11"},
+  {"translation": "“You will see your Lord as you see this moon, with no difficulty in seeing Him.”", "source": "Sahih al-Bukhari (554) and Sahih Muslim (633), from the hadith of Jarir ibn Abdullah, may Allah be pleased with him"}
+ ]
+}

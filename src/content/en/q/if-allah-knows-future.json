@@ -1,0 +1,65 @@
+{
+ "title": "If Allah knows the future, why are we held accountable for our deeds?",
+ "keywords": ["allah's knowledge", "the future", "accountability", "destiny", "written", "the preserved tablet"],
+ "introduction": {
+  "munir": "This is one of the questions that needs a mind that thinks calmly, and I love this kind of question! Let's go through the experiment of choices.",
+  "warmUp": "Does your knowing that something will happen make you the cause of its happening?",
+  "thinkFirst": {
+   "prompt": "If you know that your friend will choose orange juice because he loves it, did you force him to?",
+   "options": ["No, he chose by himself and I only knew", "Yes, I forced him", "I don't know"],
+   "reply": "This is a very important idea: knowing is one thing, and forcing is another."
+  }
+ },
+ "simpleAnswer": "Allah knows everything, and He knows what we will choose. But His knowledge does not force us. We choose by ourselves, and Allah knows our choice before we choose.",
+ "intermediateAnswer": "Allah's knowledge is complete; He knows what was and what will be. But knowledge is not compulsion. We don't know what Allah has written, so we act and choose with our real will. For this reason, when the Companions asked the Prophet ﷺ: “Shall we not rely on what is written and give up working?”, he said: “Work, for everyone is eased towards what he was created for.” And Allah holds us accountable for what we actually did, not just for what He knew.",
+ "advancedAnswer": "Accountability falls on the deed that a person carried out by his choice, not on prior knowledge. Allah's knowledge is an attribute that reveals, not one that compels: He knows a thing as it is, including that the servant will choose such and such by his will. And because this world is a place of testing, Allah made the deeds of His servants appear in reality so that reward is for what appeared from them, so that no one says: if I had been left, I would have done good. The well-known example (the teacher who expects a hard-working student to succeed) is an incomplete, approximate example; the teacher's knowledge is a guess, while Allah's knowledge is certain and all-encompassing, but the similarity is that knowledge alone does not compel.",
+ "visualExperience": {
+  "title": "The road of choices",
+  "scenarios": [
+   {"situation": "You found a purse of money dropped in the school yard.", "choices": [{"label": "I hand it to the teacher to return to its owner", "result": "An honest choice! This is your own deed, and its reward is written for you."}, {"label": "I take it for myself", "result": "This is a wrong choice, and you were the one who chose it. The good thing is that you can put it right by returning it."}]},
+   {"situation": "Your friend is sad because he lost the game.", "choices": [{"label": "I laugh at him", "result": "This hurts his heart. You were the one who chose, and you can apologise."}, {"label": "I encourage him and say: you'll win next time", "result": "Wonderful! A kind word that you chose."}]},
+   {"situation": "It's prayer time and you are playing.", "choices": [{"label": "I stop playing and pray, then carry on", "result": "A good choice! Allah knows you will choose this, but you are the one who did it."}, {"label": "I put it off until its time runs out", "result": "A lovely chance was lost. Next time you can choose better."}]}
+  ],
+  "ending": "In every situation you were the one choosing. Allah knows what you will choose, but His knowledge did not push you and did not stop you. That is why your deeds are your deeds, and the reward is just."
+ },
+ "examples": [
+  {"title": "The teacher and the student", "text": "An expert teacher expects the hard-working student to succeed, but his expectation does not make the student succeed; the student's effort is what succeeds. (And Allah's knowledge is far greater than the teacher's expectation.)"},
+  {"title": "Sunrise", "text": "We know that the sun will rise tomorrow, but our knowing is not what makes it rise."}
+ ],
+ "activities": [
+  {"statement": "Allah's knowledge of what I will do forces me to do it.", "explain": "Knowledge is not compulsion; you choose, and Allah knows your choice."},
+  {"question": "When the Companions asked: shall we not give up working and rely on what is written? What did the Prophet ﷺ say?", "options": ["“Give up working”", "“Work, for everyone is eased towards what he was created for”", "“Do not ask”"], "explain": "Destiny does not cancel work, but pushes us towards it."},
+  {"prompt": "Spot the wrong sentence:", "sentences": ["Allah holds us accountable for what we did by our choice.", "We don't know what was written for us, so we work and strive.", "There's no point in du'a and working because everything is written."], "explain": "Du'a and working are also among the causes that Allah decreed."}
+ ],
+ "reflectionQuestion": "Think of a lovely choice you made this week. How did you feel when you chose it?",
+ "parentGuide": {
+  "whyAsk": "An older child learns that “everything is written”, and notices an apparent conflict with accountability; the question may be the start of healthy critical thinking.",
+  "whatTheyWant": "To resolve the apparent conflict between Allah's knowledge and His justice.",
+  "suggestedAnswers": {
+   "4-6": "Allah knows everything, but you are the one who chooses to be kind.",
+   "7-9": "Allah's knowledge is not compulsion. You choose, and Allah knows what you will choose. And we don't know what is written, so we work.",
+   "10-12": "Accountability is for the deed that occurs by the servant's choice, not for prior knowledge. Allah's knowledge reveals and does not compel, and making deeds appear in reality establishes the proof."
+  },
+  "deeperExplanation": "This issue is one of the destiny issues that needs patience. Scholars mention the levels of destiny: Allah's eternal knowledge, its writing in the Preserved Tablet, His effective will, and His creation of everything, together with affirming the servant's will and real ability. Comparisons (the teacher, the sun) are always limited, so alert the child to that. If the conversation gets long and more complicated, it is fine to say: “This is what we know, and some of Allah's wisdom is bigger than our minds, and that doesn't worry us because we know that Allah is just and merciful.”",
+  "analogies": [
+   "The teacher's expectation that a hard-working student will succeed (making clear its limits).",
+   "Our knowing that the sun will rise does not make it rise."
+  ],
+  "followUps": [
+   {"q": "Can I change what is written by du'a?", "a": "Du'a itself is part of Allah's decree, and it may be a cause of much good that Allah wrote for the one who makes du'a. So always make du'a."}
+  ],
+  "avoid": [
+   "Dodging with “This is a question that is not allowed.”",
+   "Relying on one comparison as if it were a complete proof."
+  ],
+  "extraResources": [
+   "The explanation of the hadith of Ali, may Allah be pleased with him, “Work, for everyone is eased towards what he was created for” in Fath al-Bari."
+  ]
+ },
+ "references": [
+  {"translation": "“Do you not know that Allah knows what is in the heaven and earth? Indeed, that is in a Record. Indeed that, for Allah, is easy.”", "source": "Surat al-Hajj, verse 70"},
+  {"translation": "“And say, ‘The truth is from your Lord, so whoever wills – let him believe; and whoever wills – let him disbelieve.’”", "source": "Surat al-Kahf, verse 29"},
+  {"translation": "“And your Lord is not ever unjust to His servants.”", "source": "Surah Fussilat, verse 46"},
+  {"translation": "They said: “O Messenger of Allah, shall we not rely on what is written for us and give up working?” He said: “Work, for everyone is eased towards what he was created for.”", "source": "Sahih al-Bukhari (4949) and Sahih Muslim (2647)"}
+ ]
+}

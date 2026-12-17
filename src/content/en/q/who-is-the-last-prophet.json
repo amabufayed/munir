@@ -1,0 +1,58 @@
+{
+ "title": "Who is the last of the prophets?",
+ "keywords": ["seal of the prophets", "muhammad", "last prophet", "the prophet muhammad", "the messenger", "khatam"],
+ "introduction": {
+  "munir": "I'll tell you a lovely parable the Prophet ﷺ gave about a beautiful house… that was missing just one small thing!",
+  "warmUp": "Allah sent many prophets through history, one prophet after another.",
+  "thinkFirst": {
+   "prompt": "Who do you think is the last of the prophets?",
+   "options": ["Muhammad ﷺ", "Moses, peace be upon him", "There is no last one"],
+   "reply": "Come, let's build the house and find out!"
+  }
+ },
+ "simpleAnswer": "The last of the prophets is our Prophet Muhammad ﷺ. There is no prophet after him, and his message is for all people.",
+ "intermediateAnswer": "Allah said: “Muhammad is not the father of any of your men, but he is the Messenger of Allah and the seal of the prophets.” And the Prophet ﷺ likened himself and the prophets before him to a beautiful house that a man built and perfected except for the place of one brick, and people would look at it in wonder and say: if only this brick were put in! He said: “So I am the brick, and I am the seal of the prophets.”",
+ "advancedAnswer": "The sealing of prophethood means that the message is complete, so there is no need for a prophet after him. Signs of this include: that Allah took on Himself the preservation of the Qur'an, “Indeed, it is We who sent down the Reminder, and indeed, We will be its guardian”; that the message is universal, “And We have not sent you except to all of mankind”; and that the religion is complete, “This day I have perfected for you your religion.” The Muslim believes in all the prophets before him, loves them and honours them, and does not make a distinction between any of them in belief.",
+ "visualExperience": {
+  "title": "The parable of the house and the last brick",
+  "ending": "The house is complete! This is how the Prophet ﷺ likened himself: he is the last brick in the beautiful building of prophethood, and he is the seal of the prophets, with no prophet after him."
+ },
+ "examples": [
+  {"title": "The last page", "text": "When a book is complete, its last page comes. And the message of Muhammad ﷺ completed the messages of the prophets."},
+  {"title": "The brick", "text": "A house is complete with its last brick, so it needs no more building after that."}
+ ],
+ "activities": [
+  {"question": "What did the Prophet ﷺ liken himself to in the hadith?", "options": ["The last brick in the house", "A star", "A tree"], "explain": "“So I am the brick, and I am the seal of the prophets.”"},
+  {"prompt": "Put these prophets in order of their time:", "items": ["Noah, peace be upon him", "Abraham, peace be upon him", "Moses, peace be upon him", "Jesus, peace be upon him", "Muhammad ﷺ"], "explain": "This is their order in time, and Muhammad ﷺ is their seal."},
+  {"statement": "The Muslim believes in all the prophets and loves them.", "explain": "We believe in all the prophets and do not make a distinction between any of them in belief."}
+ ],
+ "reflectionQuestion": "If the Prophet ﷺ is the last of the prophets, how do we preserve what he taught us and pass it on to others?",
+ "parentGuide": {
+  "whyAsk": "The child hears about many prophets, so he asks who the last was, or asks: will a new prophet come?",
+  "whatTheyWant": "A clear picture of the chain of prophethood and the status of our Prophet ﷺ.",
+  "suggestedAnswers": {
+   "4-6": "The last of the prophets is our Prophet Muhammad ﷺ, and there is no prophet after him.",
+   "7-9": "Muhammad ﷺ is the seal of the prophets, like the last brick that completed the beautiful house.",
+   "10-12": "The sealing of prophethood means the completion of the message, the preservation of the Qur'an and the universality of the call, together with belief in all the prophets."
+  },
+  "deeperExplanation": "The hadith of the brick is agreed upon, and it is a wonderful educational parable that can be acted out with toy blocks. It is good to link the question to love of the Prophet ﷺ and knowing his character.",
+  "analogies": [
+   "The house and the last brick (from the hadith itself)."
+  ],
+  "followUps": [
+   {"q": "And what about Jesus, peace be upon him, who will descend at the end of time?", "a": "His descent is established in authentic hadiths, and he does not descend with a new prophethood or a new law, but rules by the law of Islam."}
+  ],
+  "avoid": [
+   "Comparing between the prophets in a way that belittles any of them."
+  ],
+  "extraResources": [
+   "At-Tirmidhi's “ash-Shama'il al-Muhammadiyyah”, or al-Mubarakpuri's “ar-Raheeq al-Makhtum”, for the family."
+  ]
+ },
+ "references": [
+  {"translation": "“Muhammad is not the father of any of your men, but he is the Messenger of Allah and the seal of the prophets. And ever is Allah, of all things, Knowing.”", "source": "Surat al-Ahzab, verse 40"},
+  {"translation": "“Indeed, it is We who sent down the Reminder, and indeed, We will be its guardian.”", "source": "Surat al-Hijr, verse 9"},
+  {"translation": "“And We have not sent you except to all of mankind as a bringer of good tidings and a warner.”", "source": "Surah Saba, verse 28"},
+  {"translation": "“The likeness of me and the prophets before me is that of a man who built a house and made it good and beautiful except for the place of one brick in a corner. People began to walk around it and wonder at it and say: ‘If only this brick were put in!’ He said: ‘So I am the brick, and I am the seal of the prophets.’”", "source": "Sahih al-Bukhari (3535) and Sahih Muslim (2286), from the hadith of Abu Hurayrah, may Allah be pleased with him"}
+ ]
+}

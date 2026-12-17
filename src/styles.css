@@ -421,3 +421,11 @@ details.fold summary { cursor: pointer; font-weight: 700; padding: .6rem 0; font
 .listen-btn:hover, .listen-btn.is-on { background: var(--gold); }
 .munir--speaking .munir-mouth { animation: talk .3s ease-in-out infinite; transform-box: fill-box; transform-origin: 50% 20%; }
 @keyframes talk { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(1.45); } }
+
+/* ===== زر اللغة ===== */
+.lang-switch { border: 2px solid var(--line); background: #fff; font-weight: 700; }
+.lang-switch:hover { border-color: var(--teal); }
+
+/* مراجع النسخة الإنجليزية: النص العربي للآية/الحديث يبقى كما هو ويتبعه المعنى بالإنجليزية */
+.ref-ar{display:block;font-size:1.1em;line-height:1.9;text-align:right;margin:.25rem 0}
+.ref-tr{display:block;font-style:italic}

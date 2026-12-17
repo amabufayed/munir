@@ -3,6 +3,7 @@ import type { VisualExperience } from '../content/types';
 import Icon from '../components/Icon';
 import { MunirSays } from '../components/ui';
 import { phrases, pick } from '../content/phrases';
+import { t } from '../lib/i18n';
 
 /**
  * التجارب البصرية التفاعلية القابلة لإعادة الاستخدام.
@@ -33,7 +34,7 @@ function Chain({ v }: { v: Extract<VisualExperience, { kind: 'chain' }> }) {
   const [fallen, setFallen] = useState(0);
   const n = v.steps.length;
   return (
-    <Frame title={v.title} hint="اضغط على الزر لتدفع القطع واحدة بعد أخرى. كل قطعة تسقط لأن شيئًا قبلها دفعها.">
+    <Frame title={v.title} hint={t('اضغط على الزر لتدفع القطع واحدة بعد أخرى. كل قطعة تسقط لأن شيئًا قبلها دفعها.')}>
       <div className="chain" role="list">
         {v.steps.map((s, i) => (
           <div key={i} role="listitem" className={`chain__item ${i < fallen ? 'is-fallen' : ''}`}>
@@ -45,14 +46,14 @@ function Chain({ v }: { v: Extract<VisualExperience, { kind: 'chain' }> }) {
       </div>
       <div className="visual__controls">
         <button type="button" className="btn btn--primary" onClick={() => setFallen((f) => Math.min(n, f + 1))} disabled={fallen >= n}>
-          {fallen === 0 ? 'ادفع القطعة الأولى' : 'التالي'}
+          {fallen === 0 ? t('ادفع القطعة الأولى') : t('التالي')}
         </button>
         <button type="button" className="btn btn--ghost" onClick={() => setFallen(0)} disabled={fallen === 0}>
-          أعد التجربة
+          {t('أعد التجربة')}
         </button>
       </div>
       <p className="sr-only" aria-live="polite">
-        سقطت {fallen} من {n}
+        {t('سقطت {a} من {b}', { a: fallen, b: n })}
       </p>
       <Ending show={fallen >= n} pose="point">
         {v.ending}
@@ -88,7 +89,7 @@ function RevealCards({ v }: { v: Extract<VisualExperience, { kind: 'revealCards'
         })}
       </div>
       <Ending show={all} pose="discover">
-        {pick(['اكتشفت كل البطاقات!', 'رائع! فتحت كل الأبواب.'], v.cards.length)}
+        {pick([t('اكتشفت كل البطاقات!'), t('رائع! فتحت كل الأبواب.')], v.cards.length)}
       </Ending>
     </Frame>
   );
@@ -163,7 +164,7 @@ function InvisibleLab({ v }: { v: Extract<VisualExperience, { kind: 'invisibleLa
   const tried = Object.keys(on).length;
   const item = v.items[active];
   return (
-    <Frame title={v.title} hint="اختر تجربة، ثم شغّلها. هل ترى الشيء نفسه؟ أم ترى أثره فقط؟">
+    <Frame title={v.title} hint={t('اختر تجربة، ثم شغّلها. هل ترى الشيء نفسه؟ أم ترى أثره فقط؟')}>
       <div className="tabs" role="tablist">
         {v.items.map((it, i) => (
           <button key={it.id} role="tab" type="button" aria-selected={i === active} className={`tab ${i === active ? 'is-on' : ''}`} onClick={() => setActive(i)}>
@@ -174,7 +175,7 @@ function InvisibleLab({ v }: { v: Extract<VisualExperience, { kind: 'invisibleLa
       <div className="inv-stage" role="tabpanel">
         <InvisibleScene id={item.id} on={!!on[active]} />
         <button type="button" className="btn btn--primary" onClick={() => setOn((o) => ({ ...o, [active]: !o[active] }))}>
-          {on[active] ? 'أوقف التجربة' : 'شغّل التجربة'}
+          {on[active] ? t('أوقف التجربة') : t('شغّل التجربة')}
         </button>
         {on[active] && <p className="inv-fact">{item.fact}</p>}
       </div>
@@ -187,14 +188,14 @@ function InvisibleLab({ v }: { v: Extract<VisualExperience, { kind: 'invisibleLa
 
 // ===== 4. المجموعة الشمسية =====
 const PLANETS = [
-  { name: 'عطارد', r: 4, orbit: 38, color: '#B8A99A', fact: 'عطارد أقرب الكواكب إلى الشمس، وأصغر كواكب المجموعة الشمسية.' },
-  { name: 'الزهرة', r: 6, orbit: 52, color: '#E8C27A', fact: 'الزهرة أشد الكواكب حرارة؛ لأن غلافها الجوي السميك يحبس الحرارة.' },
-  { name: 'الأرض', r: 6.5, orbit: 68, color: '#4E9BD1', fact: 'الأرض بيتنا، وهي الكوكب الوحيد المعروف حتى الآن أن فيه حياة.' },
-  { name: 'المريخ', r: 5, orbit: 84, color: '#D7714E', fact: 'يبدو المريخ أحمر لأن تربته غنية بأكسيد الحديد (الصدأ).' },
-  { name: 'المشتري', r: 12, orbit: 106, color: '#D9B48F', fact: 'المشتري أكبر كواكب المجموعة الشمسية، ويمكن أن تتسع داخله كواكب كثيرة بحجم الأرض.' },
-  { name: 'زحل', r: 10, orbit: 128, color: '#E6CF8B', fact: 'لزحل حلقات جميلة تتكون من قطع كثيرة من الجليد والصخور.' },
-  { name: 'أورانوس', r: 8, orbit: 146, color: '#9AD6D6', fact: 'أورانوس يدور وهو مائل جدًّا، كأنه يتدحرج على جانبه.' },
-  { name: 'نبتون', r: 8, orbit: 162, color: '#5A7FD6', fact: 'نبتون أبعد الكواكب الثمانية عن الشمس، وفيه رياح شديدة السرعة.' },
+  { name: t('عطارد'), r: 4, orbit: 38, color: '#B8A99A', fact: t('عطارد أقرب الكواكب إلى الشمس، وأصغر كواكب المجموعة الشمسية.') },
+  { name: t('الزهرة'), r: 6, orbit: 52, color: '#E8C27A', fact: t('الزهرة أشد الكواكب حرارة؛ لأن غلافها الجوي السميك يحبس الحرارة.') },
+  { name: t('الأرض'), r: 6.5, orbit: 68, color: '#4E9BD1', fact: t('الأرض بيتنا، وهي الكوكب الوحيد المعروف حتى الآن أن فيه حياة.') },
+  { name: t('المريخ'), r: 5, orbit: 84, color: '#D7714E', fact: t('يبدو المريخ أحمر لأن تربته غنية بأكسيد الحديد (الصدأ).') },
+  { name: t('المشتري'), r: 12, orbit: 106, color: '#D9B48F', fact: t('المشتري أكبر كواكب المجموعة الشمسية، ويمكن أن تتسع داخله كواكب كثيرة بحجم الأرض.') },
+  { name: t('زحل'), r: 10, orbit: 128, color: '#E6CF8B', fact: t('لزحل حلقات جميلة تتكون من قطع كثيرة من الجليد والصخور.') },
+  { name: t('أورانوس'), r: 8, orbit: 146, color: '#9AD6D6', fact: t('أورانوس يدور وهو مائل جدًّا، كأنه يتدحرج على جانبه.') },
+  { name: t('نبتون'), r: 8, orbit: 162, color: '#5A7FD6', fact: t('نبتون أبعد الكواكب الثمانية عن الشمس، وفيه رياح شديدة السرعة.') },
 ];
 function SolarSystem({ v }: { v: Extract<VisualExperience, { kind: 'solarSystem' }> }) {
   const [sel, setSel] = useState<number | null>(null);
@@ -205,14 +206,14 @@ function SolarSystem({ v }: { v: Extract<VisualExperience, { kind: 'solarSystem'
   };
   const info =
     sel === -1
-      ? 'الشمس نجم، وضوؤها يصل إلى الأرض في نحو ثماني دقائق. والنجوم التي نراها ليلًا شموس بعيدة جدًّا.'
+      ? t('الشمس نجم، وضوؤها يصل إلى الأرض في نحو ثماني دقائق. والنجوم التي نراها ليلًا شموس بعيدة جدًّا.')
       : sel !== null
         ? PLANETS[sel].fact
-        : 'اضغط على الشمس أو على أي كوكب لتتعرف إليه.';
+        : t('اضغط على الشمس أو على أي كوكب لتتعرف إليه.');
   return (
-    <Frame title={v.title} hint="المسافات والأحجام في الرسم ليست بمقياسها الحقيقي؛ فالكون أوسع بكثير مما يتسع له أي رسم.">
+    <Frame title={v.title} hint={t('المسافات والأحجام في الرسم ليست بمقياسها الحقيقي؛ فالكون أوسع بكثير مما يتسع له أي رسم.')}>
       <div className="solar">
-        <svg viewBox="-180 -180 360 360" className="solar__svg" role="group" aria-label="المجموعة الشمسية">
+        <svg viewBox="-180 -180 360 360" className="solar__svg" role="group" aria-label={t('المجموعة الشمسية')}>
           <rect x="-180" y="-180" width="360" height="360" fill="#19324D" rx="24" />
           {[[-150, -140], [120, -150], [150, 120], [-140, 150], [40, -170], [-170, 20]].map(([x, y], i) => (
             <circle key={i} cx={x} cy={y} r={1.5} fill="#F3C969" className="twinkle" style={{ animationDelay: `${i * 0.4}s` }} />
@@ -220,7 +221,7 @@ function SolarSystem({ v }: { v: Extract<VisualExperience, { kind: 'solarSystem'
           {PLANETS.map((p) => (
             <circle key={p.name} r={p.orbit} fill="none" stroke="#ffffff" strokeOpacity="0.15" />
           ))}
-          <g role="button" tabIndex={0} aria-label="الشمس" onClick={() => choose(-1)} onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && choose(-1)} className="solar__body">
+          <g role="button" tabIndex={0} aria-label={t('الشمس')} onClick={() => choose(-1)} onKeyDown={(e) => (e.key === 'Enter' || e.key === ' ') && choose(-1)} className="solar__body">
             <circle r={22} fill="#F3C969" />
             <circle r={30} fill="#F3C969" opacity="0.25" />
           </g>
@@ -251,9 +252,9 @@ function SolarSystem({ v }: { v: Extract<VisualExperience, { kind: 'solarSystem'
           })}
         </svg>
         <div className="solar__info" aria-live="polite">
-          <strong>{sel === -1 ? 'الشمس' : sel !== null ? PLANETS[sel].name : 'استكشف!'}</strong>
+          <strong>{sel === -1 ? t('الشمس') : sel !== null ? PLANETS[sel].name : t('استكشف!')}</strong>
           <p>{info}</p>
-          <p className="muted">اكتشفت {seen.length} من 9</p>
+          <p className="muted">{t('اكتشفت {a} من {b}', { a: seen.length, b: 9 })}</p>
         </div>
       </div>
       <Ending show={seen.length >= 4} pose="discover">
@@ -267,23 +268,23 @@ function SolarSystem({ v }: { v: Extract<VisualExperience, { kind: 'solarSystem'
 function CosmicTimeline({ v }: { v: Extract<VisualExperience, { kind: 'cosmicTimeline' }> }) {
   const [i, setI] = useState(0);
   const n = v.stages.length;
-  const t = n > 1 ? i / (n - 1) : 1;
+  const p = n > 1 ? i / (n - 1) : 1;
   return (
-    <Frame title={v.title} hint="حرّك المؤشر لتسافر عبر مراحل قصة الكون كما يصفها العلماء.">
+    <Frame title={v.title} hint={t('حرّك المؤشر لتسافر عبر مراحل قصة الكون كما يصفها العلماء.')}>
       <svg viewBox="0 0 320 160" className="timeline-scene" aria-hidden="true">
-        <rect width="320" height="160" rx="18" fill={t < 0.2 ? '#0E1B2C' : '#19324D'} />
-        <circle cx="160" cy="80" r={6 + t * 10} fill="#F3C969" opacity={i === 0 ? 1 : 0.15} />
-        {t > 0.15 &&
-          Array.from({ length: Math.round(8 + t * 26) }).map((_, k) => (
+        <rect width="320" height="160" rx="18" fill={p < 0.2 ? '#0E1B2C' : '#19324D'} />
+        <circle cx="160" cy="80" r={6 + p * 10} fill="#F3C969" opacity={i === 0 ? 1 : 0.15} />
+        {p > 0.15 &&
+          Array.from({ length: Math.round(8 + p * 26) }).map((_, k) => (
             <circle key={k} cx={(k * 97) % 310 + 5} cy={(k * 53) % 150 + 5} r={k % 3 === 0 ? 1.8 : 1} fill="#FFF9EF" opacity={0.8} />
           ))}
-        {t > 0.35 && <ellipse cx="80" cy="50" rx="34" ry="10" fill="#7A6BB0" opacity="0.6" transform="rotate(-20 80 50)" />}
-        {t > 0.6 && <circle cx="240" cy="60" r="16" fill="#F3C969" />}
-        {t > 0.8 && <circle cx="270" cy="110" r="9" fill="#4E9BD1" />}
-        {t > 0.95 && <circle cx="267" cy="106" r="3" fill="#6B8F71" />}
+        {p > 0.35 && <ellipse cx="80" cy="50" rx="34" ry="10" fill="#7A6BB0" opacity="0.6" transform="rotate(-20 80 50)" />}
+        {p > 0.6 && <circle cx="240" cy="60" r="16" fill="#F3C969" />}
+        {p > 0.8 && <circle cx="270" cy="110" r="9" fill="#4E9BD1" />}
+        {p > 0.95 && <circle cx="267" cy="106" r="3" fill="#6B8F71" />}
       </svg>
       <label className="range">
-        <span className="sr-only">مراحل قصة الكون</span>
+        <span className="sr-only">{t('مراحل قصة الكون')}</span>
         <input type="range" min={0} max={n - 1} value={i} onChange={(e) => setI(Number(e.target.value))} aria-valuetext={v.stages[i].label} />
       </label>
       <div className="timeline-steps" aria-live="polite">
@@ -301,18 +302,18 @@ function CosmicTimeline({ v }: { v: Extract<VisualExperience, { kind: 'cosmicTim
 function Growth({ v }: { v: Extract<VisualExperience, { kind: 'growth' }> }) {
   const [s, setS] = useState(0);
   const n = v.stages.length;
-  const t = n > 1 ? s / (n - 1) : 1;
+  const p = n > 1 ? s / (n - 1) : 1;
   return (
-    <Frame title={v.title} hint="اضغط «التالي» وراقب ما يحدث خطوة بخطوة.">
+    <Frame title={v.title} hint={t('اضغط «التالي» وراقب ما يحدث خطوة بخطوة.')}>
       <svg viewBox="0 0 300 180" className="growth-scene" aria-hidden="true">
-        <rect width="300" height="180" rx="18" fill={v.mode === 'rain' && t < 0.3 ? '#F4E7CF' : '#DCEBF4'} />
-        {v.mode === 'rain' && t >= 0.25 && (
+        <rect width="300" height="180" rx="18" fill={v.mode === 'rain' && p < 0.3 ? '#F4E7CF' : '#DCEBF4'} />
+        {v.mode === 'rain' && p >= 0.25 && (
           <g>
             <path d="M70 50 A16 16 0 0 1 100 40 A14 14 0 0 1 130 46 A12 12 0 0 1 124 66 H76 A10 10 0 0 1 70 50 Z" fill="#C9D6E0" />
             <path d="M170 44 A14 14 0 0 1 196 36 A12 12 0 0 1 222 42 A10 10 0 0 1 216 60 H176 A9 9 0 0 1 170 44 Z" fill="#C9D6E0" />
           </g>
         )}
-        {v.mode === 'rain' && t >= 0.5 && (
+        {v.mode === 'rain' && p >= 0.5 && (
           <g stroke="#7FB8D8" strokeWidth="3" strokeLinecap="round" className="rain-drops">
             {[80, 95, 110, 180, 195, 210].map((x) => (
               <path key={x} d={`M${x} 74 l-3 10`} />
@@ -320,29 +321,29 @@ function Growth({ v }: { v: Extract<VisualExperience, { kind: 'growth' }> }) {
           </g>
         )}
         {v.mode === 'seed' && <circle cx="250" cy="36" r="16" fill="#F3C969" />}
-        <path d="M0 120 H300 V180 H0 Z" fill={v.mode === 'rain' && t < 0.6 ? '#C9A97A' : '#A98B5F'} />
-        {v.mode === 'rain' && t < 0.6 && <path d="M40 140 l20 8 l-10 10 M200 136 l14 12 l18 -4" stroke="#8B6B44" strokeWidth="2" fill="none" />}
+        <path d="M0 120 H300 V180 H0 Z" fill={v.mode === 'rain' && p < 0.6 ? '#C9A97A' : '#A98B5F'} />
+        {v.mode === 'rain' && p < 0.6 && <path d="M40 140 l20 8 l-10 10 M200 136 l14 12 l18 -4" stroke="#8B6B44" strokeWidth="2" fill="none" />}
         {/* البذرة والجذور */}
         <ellipse cx="150" cy="140" rx="8" ry="5" fill="#7A5232" />
-        {t > 0.2 && (
+        {p > 0.2 && (
           <g stroke="#E9DCC0" strokeWidth="2" fill="none" strokeLinecap="round">
             <path d="M150 145 Q146 158 140 166" />
             <path d="M150 145 Q156 160 164 168" />
             <path d="M150 145 V170" />
           </g>
         )}
-        {t > 0.4 && <path d={`M150 136 V${120 - t * 60}`} stroke="#6B8F71" strokeWidth="5" strokeLinecap="round" />}
-        {t > 0.4 && <path d="M150 112 Q132 106 128 92 Q146 92 150 112 Z" fill="#6B8F71" />}
-        {t > 0.6 && <path d="M150 98 Q168 92 172 78 Q154 78 150 98 Z" fill="#86AD8B" />}
-        {t > 0.85 && (
+        {p > 0.4 && <path d={`M150 136 V${120 - p * 60}`} stroke="#6B8F71" strokeWidth="5" strokeLinecap="round" />}
+        {p > 0.4 && <path d="M150 112 Q132 106 128 92 Q146 92 150 112 Z" fill="#6B8F71" />}
+        {p > 0.6 && <path d="M150 98 Q168 92 172 78 Q154 78 150 98 Z" fill="#86AD8B" />}
+        {p > 0.85 && (
           <g>
             {[0, 72, 144, 216, 288].map((a) => (
-              <ellipse key={a} cx="150" cy={54 - (t - 0.85) * 20} rx="5" ry="9" fill="#EF927E" transform={`rotate(${a} 150 ${62 - (t - 0.85) * 20})`} />
+              <ellipse key={a} cx="150" cy={54 - (p - 0.85) * 20} rx="5" ry="9" fill="#EF927E" transform={`rotate(${a} 150 ${62 - (p - 0.85) * 20})`} />
             ))}
-            <circle cx="150" cy={62 - (t - 0.85) * 20} r="5" fill="#F3C969" />
+            <circle cx="150" cy={62 - (p - 0.85) * 20} r="5" fill="#F3C969" />
           </g>
         )}
-        {v.mode === 'rain' && t > 0.85 && (
+        {v.mode === 'rain' && p > 0.85 && (
           <g fill="#6B8F71">
             <path d="M40 120 q6 -14 12 0z" />
             <path d="M80 120 q6 -18 12 0z" />
@@ -359,10 +360,10 @@ function Growth({ v }: { v: Extract<VisualExperience, { kind: 'growth' }> }) {
       </p>
       <div className="visual__controls">
         <button type="button" className="btn btn--ghost" onClick={() => setS((x) => Math.max(0, x - 1))} disabled={s === 0}>
-          السابق
+          {t('السابق')}
         </button>
         <button type="button" className="btn btn--primary" onClick={() => setS((x) => Math.min(n - 1, x + 1))} disabled={s === n - 1}>
-          التالي
+          {t('التالي')}
         </button>
       </div>
       <Ending show={s === n - 1} pose="discover">
@@ -374,11 +375,11 @@ function Growth({ v }: { v: Extract<VisualExperience, { kind: 'growth' }> }) {
 
 // ===== 7. يوم الصلوات الخمس =====
 const PRAYERS = [
-  { name: 'الفجر', when: 'قبل شروق الشمس، حين يبدأ ضوء الصباح يظهر في الأفق والشمس لم تطلع بعد.', x: 30, y: 152, sky: '#3B4F7A' },
-  { name: 'الظهر', when: 'بعد أن تتجاوز الشمس منتصف السماء.', x: 160, y: 30, sky: '#8CC7E8' },
-  { name: 'العصر', when: 'بعد الظهر، حين يطول ظل الأشياء.', x: 230, y: 60, sky: '#A9D3EA' },
-  { name: 'المغرب', when: 'بعد غروب الشمس مباشرة، حين يختفي قرصها.', x: 290, y: 150, sky: '#E9A07E' },
-  { name: 'العشاء', when: 'حين يذهب ضوء الغروب ويحل الليل.', x: 290, y: 150, sky: '#19324D' },
+  { name: t('الفجر'), when: t('قبل شروق الشمس، حين يبدأ ضوء الصباح يظهر في الأفق والشمس لم تطلع بعد.'), x: 30, y: 152, sky: '#3B4F7A' },
+  { name: t('الظهر'), when: t('بعد أن تتجاوز الشمس منتصف السماء.'), x: 160, y: 30, sky: '#8CC7E8' },
+  { name: t('العصر'), when: t('بعد الظهر، حين يطول ظل الأشياء.'), x: 230, y: 60, sky: '#A9D3EA' },
+  { name: t('المغرب'), when: t('بعد غروب الشمس مباشرة، حين يختفي قرصها.'), x: 290, y: 150, sky: '#E9A07E' },
+  { name: t('العشاء'), when: t('حين يذهب ضوء الغروب ويحل الليل.'), x: 290, y: 150, sky: '#19324D' },
 ];
 function DayCycle({ v }: { v: Extract<VisualExperience, { kind: 'dayCycle' }> }) {
   const [i, setI] = useState(0);
@@ -386,7 +387,7 @@ function DayCycle({ v }: { v: Extract<VisualExperience, { kind: 'dayCycle' }> })
   const p = PRAYERS[i];
   const night = i === 4 || i === 0;
   return (
-    <Frame title={v.title} hint="اضغط على كل صلاة لترى موعدها في يومك.">
+    <Frame title={v.title} hint={t('اضغط على كل صلاة لترى موعدها في يومك.')}>
       <svg viewBox="0 0 320 170" className="day-scene" aria-hidden="true">
         <rect width="320" height="170" rx="18" fill={p.sky} style={{ transition: 'fill .6s' }} />
         {night && [[40, 30], [90, 20], [250, 40], [200, 15], [140, 50]].map(([x, y], k) => <circle key={k} cx={x} cy={y} r="1.6" fill="#FFF9EF" />)}
@@ -421,7 +422,7 @@ function DayCycle({ v }: { v: Extract<VisualExperience, { kind: 'dayCycle' }> })
         ))}
       </div>
       <p className="day-info" aria-live="polite">
-        <strong>صلاة {p.name}:</strong> {p.when}
+        <strong>{t('صلاة {name}:', { name: p.name })}</strong> {p.when}
       </p>
       <Ending show={seen.length === 5} pose="happy">
         {v.ending}
@@ -445,7 +446,7 @@ function SortLab({ v }: { v: Extract<VisualExperience, { kind: 'sortLab' }> }) {
     }
   };
   return (
-    <Frame title={v.title} hint="ضع كل بطاقة في السلة المناسبة.">
+    <Frame title={v.title} hint={t('ضع كل بطاقة في السلة المناسبة.')}>
       <div className="sort">
         <ul className="sort__pool">
           {remaining.map(({ it, i }) => (
@@ -492,11 +493,11 @@ function ChoicePath({ v }: { v: Extract<VisualExperience, { kind: 'choicePath' }
   const [done, setDone] = useState(false);
   const sc = v.scenarios[k];
   return (
-    <Frame title={v.title} hint="اقرأ الموقف، واختر ماذا ستفعل، ثم انظر إلى أين يأخذك اختيارك.">
+    <Frame title={v.title} hint={t('اقرأ الموقف، واختر ماذا ستفعل، ثم انظر إلى أين يأخذك اختيارك.')}>
       {!done && (
         <div className="choice">
           <p className="choice__sit">
-            <span className="chip">موقف {k + 1} من {v.scenarios.length}</span> {sc.situation}
+            <span className="chip">{t('موقف {a} من {b}', { a: k + 1, b: v.scenarios.length })}</span> {sc.situation}
           </p>
           <div className="choice__paths">
             {sc.choices.map((c, i) => (
@@ -523,7 +524,7 @@ function ChoicePath({ v }: { v: Extract<VisualExperience, { kind: 'choicePath' }
                   } else setDone(true);
                 }}
               >
-                {k + 1 < v.scenarios.length ? 'الموقف التالي' : 'انتهيت'}
+                {k + 1 < v.scenarios.length ? t('الموقف التالي') : t('انتهيت')}
               </button>
             </div>
           )}
@@ -539,7 +540,7 @@ function ChoicePath({ v }: { v: Extract<VisualExperience, { kind: 'choicePath' }
             setDone(false);
           }}
         >
-          أعد التجربة
+          {t('أعد التجربة')}
         </button>
       )}
       <Ending show={done} pose="point">
@@ -556,8 +557,8 @@ function BuildHouse({ v }: { v: Extract<VisualExperience, { kind: 'buildHouse' }
   const cols = 6;
   const gap = { r: 1, c: 4 };
   return (
-    <Frame title={v.title} hint="بيتٌ جميل بُني لبنة لبنة… لكن بقي فيه مكان فارغ واحد. هل تكمله؟">
-      <svg viewBox="0 0 300 200" className="house-scene" role="img" aria-label={placed ? 'اكتمل البيت باللبنة الأخيرة' : 'بيت ينقصه لبنة واحدة'}>
+    <Frame title={v.title} hint={t('بيتٌ جميل بُني لبنة لبنة… لكن بقي فيه مكان فارغ واحد. هل تكمله؟')}>
+      <svg viewBox="0 0 300 200" className="house-scene" role="img" aria-label={placed ? t('اكتمل البيت باللبنة الأخيرة') : t('بيت ينقصه لبنة واحدة')}>
         <rect width="300" height="200" rx="18" fill="#FBEFD3" />
         <path d="M40 70 L150 18 L260 70 Z" fill="#EF927E" />
         {Array.from({ length: rows }).map((_, r) =>
@@ -589,11 +590,11 @@ function BuildHouse({ v }: { v: Extract<VisualExperience, { kind: 'buildHouse' }
       <div className="visual__controls">
         {!placed ? (
           <button type="button" className="btn btn--primary" onClick={() => setPlaced(true)}>
-            ضع اللبنة الأخيرة
+            {t('ضع اللبنة الأخيرة')}
           </button>
         ) : (
           <button type="button" className="btn btn--ghost" onClick={() => setPlaced(false)}>
-            أعد التجربة
+            {t('أعد التجربة')}
           </button>
         )}
       </div>
@@ -610,7 +611,7 @@ function Whisper({ v }: { v: Extract<VisualExperience, { kind: 'whisper' }> }) {
   const n = v.levels.length;
   const strength = n > 1 ? 1 - i / (n - 1) : 1;
   return (
-    <Frame title={v.title} hint="حرّك المؤشر: من الصوت العالي إلى الهمس… ثم إلى الكلام الذي في القلب.">
+    <Frame title={v.title} hint={t('حرّك المؤشر: من الصوت العالي إلى الهمس… ثم إلى الكلام الذي في القلب.')}>
       <svg viewBox="0 0 300 150" className="whisper-scene" aria-hidden="true">
         <rect width="300" height="150" rx="18" fill="#EAF4F3" />
         <circle cx="70" cy="75" r="26" fill="#EDB98F" />
@@ -626,11 +627,11 @@ function Whisper({ v }: { v: Extract<VisualExperience, { kind: 'whisper' }> }) {
         </g>
       </svg>
       <label className="range">
-        <span className="sr-only">قوة الصوت</span>
+        <span className="sr-only">{t('قوة الصوت')}</span>
         <input type="range" min={0} max={n - 1} value={i} onChange={(e) => setI(Number(e.target.value))} aria-valuetext={v.levels[i]} />
       </label>
       <p className="growth-caption" aria-live="polite">
-        <strong>{v.levels[i]}</strong> — والله يسمعه ويعلمه.
+        <strong>{v.levels[i]}</strong> {t('— والله يسمعه ويعلمه.')}
       </p>
       <Ending show={i === n - 1} pose="reflect">
         {v.ending}
@@ -643,7 +644,7 @@ function Whisper({ v }: { v: Extract<VisualExperience, { kind: 'whisper' }> }) {
 function Stations({ v }: { v: Extract<VisualExperience, { kind: 'stations' }> }) {
   const [i, setI] = useState(0);
   return (
-    <Frame title={v.title} hint="انتقل بين المحطات بهدوء، واقرأ كل محطة.">
+    <Frame title={v.title} hint={t('انتقل بين المحطات بهدوء، واقرأ كل محطة.')}>
       <ol className="stations">
         {v.stations.map((s, k) => (
           <li key={k} className={`station ${k === i ? 'is-on' : ''} ${k < i ? 'is-past' : ''}`}>
@@ -661,10 +662,10 @@ function Stations({ v }: { v: Extract<VisualExperience, { kind: 'stations' }> })
         <p>{v.stations[i].text}</p>
         <div className="visual__controls">
           <button type="button" className="btn btn--ghost" onClick={() => setI(Math.max(0, i - 1))} disabled={i === 0}>
-            المحطة السابقة
+            {t('المحطة السابقة')}
           </button>
           <button type="button" className="btn btn--primary" onClick={() => setI(Math.min(v.stations.length - 1, i + 1))} disabled={i === v.stations.length - 1}>
-            المحطة التالية
+            {t('المحطة التالية')}
           </button>
         </div>
       </div>

@@ -12,6 +12,7 @@ import { phrases, pick } from '../content/phrases';
 import { actions } from '../lib/storage';
 import { MunirSays } from '../components/ui';
 import Icon from '../components/Icon';
+import { quote, t } from '../lib/i18n';
 
 type Feedback = { ok: boolean; text: string } | null;
 
@@ -42,12 +43,12 @@ function FeedbackBox({ fb, explain }: { fb: Feedback; explain?: string }) {
 }
 
 const typeLabel: Record<Activity['type'], string> = {
-  mcq: 'اختر الإجابة الصحيحة',
-  trueFalse: 'صح أم خطأ؟',
-  match: 'طابِق',
-  order: 'رتّب',
-  spotError: 'اكتشف الخطأ',
-  pickImage: 'اختر الصورة الصحيحة',
+  mcq: t('اختر الإجابة الصحيحة'),
+  trueFalse: t('صح أم خطأ؟'),
+  match: t('طابِق'),
+  order: t('رتّب'),
+  spotError: t('اكتشف الخطأ'),
+  pickImage: t('اختر الصورة الصحيحة'),
 };
 
 export function ActivityCard({ activity, index }: { activity: Activity; index: number }) {
@@ -123,7 +124,7 @@ function TrueFalse({ a }: { a: TrueFalseActivity }) {
   const [chosen, setChosen] = useState<boolean | null>(null);
   return (
     <div>
-      <p className="activity__q">«{a.statement}»</p>
+      <p className="activity__q">{quote(a.statement)}</p>
       <div className="options options--row">
         {[true, false].map((v) => (
           <button
@@ -136,7 +137,7 @@ function TrueFalse({ a }: { a: TrueFalseActivity }) {
               answer(v === a.answer);
             }}
           >
-            {v ? '✓ صح' : '✗ خطأ'}
+            {v ? t('✓ صح') : t('✗ خطأ')}
           </button>
         ))}
       </div>
@@ -172,9 +173,9 @@ function Match({ a }: { a: MatchActivity }) {
   return (
     <div>
       <p className="activity__q">{a.prompt}</p>
-      <p className="activity__hint">اختر من العمود الأول، ثم ما يناسبه من العمود الثاني.</p>
+      <p className="activity__hint">{t('اختر من العمود الأول، ثم ما يناسبه من العمود الثاني.')}</p>
       <div className="match">
-        <ul className="match__col" aria-label="العمود الأول">
+        <ul className="match__col" aria-label={t('العمود الأول')}>
           {a.pairs.map((p, i) => (
             <li key={i}>
               <button
@@ -189,7 +190,7 @@ function Match({ a }: { a: MatchActivity }) {
             </li>
           ))}
         </ul>
-        <ul className="match__col" aria-label="العمود الثاني">
+        <ul className="match__col" aria-label={t('العمود الثاني')}>
           {rights.map((p) => (
             <li key={p.i}>
               <button
@@ -229,17 +230,17 @@ function Order({ a }: { a: OrderActivity }) {
   return (
     <div>
       <p className="activity__q">{a.prompt}</p>
-      <p className="activity__hint">استخدم الأسهم لتحريك كل بطاقة إلى مكانها الصحيح.</p>
+      <p className="activity__hint">{t('استخدم الأسهم لتحريك كل بطاقة إلى مكانها الصحيح.')}</p>
       <ol className="order-list">
         {list.map((x, k) => (
           <li key={x.i} className={`order-item ${fb?.ok ? 'is-ok' : ''}`}>
             <span className="order-item__n">{k + 1}</span>
             <span className="order-item__t">{x.t}</span>
             <span className="order-item__btns">
-              <button type="button" onClick={() => move(k, -1)} disabled={k === 0 || fb?.ok} aria-label={`حرّك «${x.t}» إلى الأعلى`}>
+              <button type="button" onClick={() => move(k, -1)} disabled={k === 0 || fb?.ok} aria-label={t('حرّك {x} إلى الأعلى', { x: quote(x.t) })}>
                 ▲
               </button>
-              <button type="button" onClick={() => move(k, 1)} disabled={k === list.length - 1 || fb?.ok} aria-label={`حرّك «${x.t}» إلى الأسفل`}>
+              <button type="button" onClick={() => move(k, 1)} disabled={k === list.length - 1 || fb?.ok} aria-label={t('حرّك {x} إلى الأسفل', { x: quote(x.t) })}>
                 ▼
               </button>
             </span>
@@ -248,7 +249,7 @@ function Order({ a }: { a: OrderActivity }) {
       </ol>
       {!fb?.ok && (
         <button type="button" className="btn btn--primary" onClick={() => answer(list.every((x, k) => x.i === k))}>
-          تحقّق من الترتيب
+          {t('تحقّق من الترتيب')}
         </button>
       )}
       <FeedbackBox fb={fb} explain={a.explain} />

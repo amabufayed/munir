@@ -1,0 +1,67 @@
+{
+ "title": "Will we meet those we love in Paradise?",
+ "keywords": ["meet", "paradise", "those we love", "my family", "i miss", "reunion", "loved ones"],
+ "introduction": {
+  "munir": "I know that missing someone you love hurts the heart. But I have some lovely news for you from the Qur'an!",
+  "warmUp": "Paradise is a home with everything that makes the heart happy.",
+  "thinkFirst": {
+   "prompt": "What is the loveliest thing you wish for in Paradise?",
+   "options": ["To be with my family and loved ones", "To play a lot", "To see what I've never seen before"],
+   "reply": "All these are lovely wishes! And Allah told us that in Paradise is whatever souls desire."
+  }
+ },
+ "simpleAnswer": "Yes, Allah told us that He gathers the believers with their believing families in Paradise. There is no parting and no sadness there, and the joy lasts.",
+ "intermediateAnswer": "Allah said about Paradise that the believers enter it “along with whoever was righteous among their fathers, their spouses and their descendants”, and He said: “And those who believed and whose descendants followed them in faith – We will join with them their descendants.” And the Prophet ﷺ said: “A person is with those he loves.” So if we love Allah, His Messenger and the righteous, and do good, we hope to be with them. And in Paradise is whatever souls desire and eyes delight in.",
+ "advancedAnswer": "Part of Allah's mercy is that He raises the believing descendants to the rank of their fathers in Paradise so that their eyes are cooled, without reducing anything from the reward of the fathers. And meeting in Paradise is linked to faith and good deeds, so striving for good and praying for one another are among the greatest means of being together there. We do not give a firm judgement of Paradise for a particular person except those whom revelation testified for, but we think well of Allah and hope for His vast mercy.",
+ "visualExperience": {
+  "title": "Deeds that bring us together with those we love",
+  "hint": "Tap each card to discover a deed through which we hope Allah will gather us in Paradise.",
+  "cards": [
+   {"front": "Du'a", "back": "We pray for our loved ones, living and dead: “O Allah, gather us in Paradise.”"},
+   {"front": "Loving the righteous", "back": "“A person is with those he loves.”"},
+   {"front": "Charity on behalf of the deceased", "back": "Giving charity on behalf of someone who has died benefits him by Allah's permission."},
+   {"front": "Being dutiful to parents", "back": "One of the deeds most loved by Allah."}
+  ]
+ },
+ "examples": [
+  {"title": "The family", "text": "We pray: “Our Lord, grant us from among our spouses and offspring comfort to our eyes.”"},
+  {"title": "A du'a for grandpa", "text": "Today you can make du'a for your grandfather or grandmother, and your du'a reaches them by Allah's permission."}
+ ],
+ "activities": [
+  {"question": "What did the Prophet ﷺ say about whoever loves the righteous?", "options": ["“A person is with those he loves”", "“His love won't benefit him”", "He said nothing"], "explain": "Sincere love of the righteous, together with good deeds, is a reason for being together with them."},
+  {"statement": "In Paradise there is parting and sadness as in this world.", "explain": "There is no sadness and no parting in Paradise."},
+  {"question": "What deed can you do now for someone you love?", "options": [{"label": "Make du'a for him"}, {"label": "Just wait"}, {"label": "Close the door"}], "explain": "Du'a is a gift that reaches him by Allah's permission."}
+ ],
+ "reflectionQuestion": "Who is the person you'd like to pray for now? You can pray for them in your heart.",
+ "parentGuide": {
+  "whyAsk": "Often after losing a dear person (grandfather, grandmother, friend), or because of the child's fear of being separated from his parents.",
+  "whatTheyWant": "Hope and reassurance, and a practical way of dealing with longing.",
+  "suggestedAnswers": {
+   "4-6": "Yes, Allah gathers the believers with their families in Paradise, and there is no parting there.",
+   "7-9": "Allah promised to join the believers with their believing families, and the Prophet ﷺ said: “A person is with those he loves.” And we can pray for them now.",
+   "10-12": "Allah raises the believing descendants to the rank of their fathers by His mercy. Meeting is linked to faith and deeds, and we don't judge for a particular person, but we think well of Allah."
+  },
+  "deeperExplanation": "It is useful to turn longing into action: a daily du'a, a small charity in the name of the deceased, or remembering his lovely qualities. If the deceased was not Muslim the matter needs special wisdom: we do not make a firm judgement about a particular fate, and we tell the child that Allah is just and merciful and knows everything, without going into details that would hurt him.",
+  "analogies": [
+   "Being reunited after a long journey."
+  ],
+  "followUps": [
+   {"q": "Will my grandpa recognise me in Paradise?", "a": "In Paradise is whatever souls desire, and among the greatest things that make the heart happy is meeting loved ones. And Allah knows the details best."},
+   {"q": "And if he wasn't Muslim?", "a": "Allah is the Most Just of the just and the Most Merciful of the merciful, and He knows everything about every person. We do not judge anyone, and we leave his matter to Allah."}
+  ],
+  "avoid": [
+   "Firm promises about a particular person.",
+   "Ignoring the child's sadness or saying “Don't cry.”"
+  ],
+  "extraResources": [
+   "The tafsir of verse 21 of Surat at-Tur, and verse 23 of Surat ar-Ra'd."
+  ]
+ },
+ "references": [
+  {"translation": "“And those who believed and whose descendants followed them in faith – We will join with them their descendants, and We will not deprive them of anything of their deeds.”", "source": "Surat at-Tur, verse 21"},
+  {"translation": "“Gardens of perpetual residence which they will enter, along with whoever was righteous among their fathers, their spouses and their descendants.”", "source": "Surat ar-Ra'd, verse 23"},
+  {"translation": "“And therein is whatever the souls desire and eyes delight in, and you will abide therein eternally.”", "source": "Surat az-Zukhruf, verse 71"},
+  {"translation": "“A person is with those he loves.”", "source": "Sahih al-Bukhari (6168) and Sahih Muslim (2640), from the hadith of Abdullah ibn Mas'ud, may Allah be pleased with him"},
+  {"translation": "“When a person dies, his deeds come to an end except for three: ongoing charity, knowledge that is benefited from, or a righteous child who prays for him.”", "source": "Sahih Muslim (1631), from the hadith of Abu Hurayrah, may Allah be pleased with him"}
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "title": "Why do children get sick?",
+ "keywords": ["illness", "sick", "children", "germs", "medicine", "hospital", "pain"],
+ "introduction": {
+  "munir": "I got ill once with a cold, and my nose was as red as a tomato! Illness is not nice, but come, let's understand it.",
+  "warmUp": "Did you know that you have a little army inside your body defending you?",
+  "thinkFirst": {
+   "prompt": "Does illness mean that a child did something bad?",
+   "options": ["No, illness affects everyone", "Yes, always", "I don't know"],
+   "reply": "It's true that illness affects everyone, even the prophets. Come, let's get to know the body's army!"
+  }
+ },
+ "simpleAnswer": "Our bodies are affected by tiny germs, by the cold and by other things, so sometimes we get ill. Illness is not a punishment for a child. And Allah put soldiers in our bodies who defend us, and made a cure for every disease, and doctors help us.",
+ "intermediateAnswer": "Allah created bodies strong but able to be affected: by germs and viruses, by accidents, and sometimes by illnesses a person is born with. And He created in our bodies an immune system that fights germs, and the Prophet ﷺ said: “Allah has not sent down a disease except that He sent down a cure for it.” Illness is not evidence that Allah does not love the sick person; the prophets and the righteous fell ill. And for an adult believer who is patient, Allah wipes away some of his sins through illness and raises his rank.",
+ "advancedAnswer": "Diseases are part of the nature of this worldly life, which Allah made a place of trial, not a place of perfection. A child who is not yet accountable does not become ill as a “punishment” for a sin; the pen is lifted from him. In children's illness there are wisdoms that Allah knows, among them ones we can recognise: a test of patience and mercy for the parents, a push for people towards research, medicine and caring for the sick, and a great reward that is not lost. We are commanded to take the means: prevention and treatment, together with trust in Allah and du'a. And no one has the right to be certain of the wisdom behind a particular illness.",
+ "visualExperience": {
+  "title": "The body's army and the helpers",
+  "hint": "Tap to get to know those who help you when you are ill.",
+  "cards": [
+   {"front": "Defence cells", "back": "White blood cells fight germs inside your body."},
+   {"front": "Fever", "back": "A raised temperature is sometimes a way the body resists infection."},
+   {"front": "Medicine", "back": "“Allah has not sent down a disease except that He sent down a cure for it.”"},
+   {"front": "Family and doctors", "back": "The care of your parents and doctors is part of Allah's mercy to you."},
+   {"front": "Cleanliness", "back": "Washing our hands protects us from many germs."}
+  ]
+ },
+ "examples": [
+  {"title": "Washing hands", "text": "We take the means: we wash our hands, eat healthy food and sleep well."},
+  {"title": "Visiting the doctor", "text": "Going to the doctor is not weak faith, but taking the means that Islam commands."},
+  {"title": "Visiting the sick", "text": "Visiting your sick friend makes him happy, and it is one of the rights of a Muslim."}
+ ],
+ "activities": [
+  {"statement": "If a child gets ill, it means Allah does not love him.", "explain": "Illness affects everyone, even the prophets who are the most beloved of people to Allah."},
+  {"question": "Which of these protects us from many germs?", "options": [{"label": "Washing hands"}, {"label": "Eating lots of sweets"}, {"label": "Staying up late"}], "explain": "Cleanliness is an important means of prevention."},
+  {"question": "What did the Prophet ﷺ say about diseases and medicine?", "options": ["“Allah has not sent down a disease except that He sent down a cure for it”", "There is no treatment for diseases", "Medicine is forbidden"], "explain": "So we seek treatment, look for a cure and trust in Allah."}
+ ],
+ "reflectionQuestion": "Do you know anyone who is ill now? How can you cheer him up or pray for him?",
+ "parentGuide": {
+  "whyAsk": "After he, one of his siblings or friends has been ill, or after visiting a hospital; and behind it may be the question: “Is it my fault?”",
+  "whatTheyWant": "To be free of guilt or fear, and to understand illness in a simple way.",
+  "suggestedAnswers": {
+   "4-6": "Our bodies sometimes get ill because of tiny germs, not because you did something bad. And Allah gave us medicine and doctors.",
+   "7-9": "Illness is part of life and affects all people, even the prophets. Allah put immunity in our bodies and a cure for every disease, and we take the means and pray.",
+   "10-12": "This world is a place of trial, not of perfection, and a child who is not yet accountable does not become ill as a punishment. There are wisdoms in illness that Allah knows; we take the means and do not claim the wisdom of a particular illness."
+  },
+  "deeperExplanation": "If the child has a chronic or serious illness, then the priority is emotional support: acknowledging his feelings, not making him responsible for his illness, and stressing Allah's love and mercy. A child psychologist can be consulted when needed. Avoid telling the child that his illness is “an expiation for his sins”, as he is not yet accountable at all; it is better to talk about reward, mercy and people's du'a for him.",
+  "analogies": [
+   "The body's army (the immune system)."
+  ],
+  "followUps": [
+   {"q": "Why didn't Allah cure me when I made du'a?", "a": "Allah hears you, and responds in the way that is best for you, and the cure may come later, or through the medicine He sent to you. See the question “Why aren't all our du'as answered?”"},
+   {"q": "Will I die if I get ill?", "a": "Most illnesses are recovered from by Allah's permission, and we look after you and go to the doctor."}
+  ],
+  "avoid": [
+   "“You got ill because you didn't listen” — it links illness with sin.",
+   "“Illness is an expiation for your sins” with a child who is not accountable.",
+   "Frightening the child about diseases in order to prevent them."
+  ],
+  "extraResources": [
+   "The Book of Medicine in Sahih al-Bukhari."
+  ]
+ },
+ "references": [
+  {"translation": "“Allah has not sent down a disease except that He sent down a cure for it.”", "source": "Sahih al-Bukhari (5678), from the hadith of Abu Hurayrah, may Allah be pleased with him"},
+  {"translation": "“No fatigue, illness, worry, sadness, harm or distress befalls a Muslim, even a thorn that pricks him, except that Allah expiates some of his sins for it.”", "source": "Sahih al-Bukhari (5641) and Sahih Muslim (2573)", "note": "This is concerning the accountable adult; as for a child, he has reward and mercy."},
+  {"translation": "“The pen has been lifted from three… and from the boy until he reaches puberty…”", "source": "Sunan Abi Dawud (4403), and al-Albani graded it authentic"},
+  {"text": "White blood cells are part of the immune system that resists infection, and fever is a common defensive response.", "source": "General biology and medical books"}
+ ]
+}

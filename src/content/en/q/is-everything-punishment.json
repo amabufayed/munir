@@ -1,0 +1,67 @@
+{
+ "title": "Is everything that happens to us a punishment from Allah?",
+ "keywords": ["punishment", "penalty", "trial", "test", "hardship", "anger of allah", "sin"],
+ "introduction": {
+  "munir": "I once heard someone say to a child: “Your toy broke because you're bad!” Is that true? Come, let's think carefully.",
+  "warmUp": "The hard things in our lives have different names: a test, a reminder, a raising of rank…",
+  "thinkFirst": {
+   "prompt": "Did hardships strike the prophets, who are the most beloved of people to Allah?",
+   "options": ["Yes, many", "No, never", "I don't know"],
+   "reply": "Yes! And this teaches us something very important about hardships."
+  }
+ },
+ "simpleAnswer": "No. Not everything hard that happens to us is a punishment. The prophets are the most beloved of people to Allah, and many hardships struck them. Hard things may be a test from which we learn, be patient and receive a reward.",
+ "intermediateAnswer": "The Prophet ﷺ said: “The people most severely tested are the prophets, then the best, then the next best.” If hardships were always a punishment, the prophets would have been the furthest from them! Hardships have many wisdoms: testing patience, raising ranks, teaching us mercy for others, and sometimes reminding us to return to Allah. And only Allah knows the wisdom of every hardship, so we do not judge anyone that his hardship is a punishment.",
+ "advancedAnswer": "The Qur'an mentions that testing is a general rule: “And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient”, and it mentions that some hardships are because of sins: “And whatever strikes you of disaster – it is for what your hands have earned; but He pardons much.” So a hardship may be: a trial to raise rank, an expiation for the accountable, or a warning. The right approach is that a person holds himself to account when a hardship strikes, so he repents and is patient, and does not judge others that their hardship is a punishment; that is presuming on Allah and harsh. And a child who is not yet accountable is not punished for a sin.",
+ "visualExperience": {
+  "title": "True or false statements about hardships?",
+  "bins": ["A true statement", "A false statement"],
+  "items": [
+   {"label": "Many hardships struck the prophets", "why": "“The people most severely tested are the prophets.”"},
+   {"label": "Everyone who gets ill is a bad person", "why": "Illness strikes the righteous too."},
+   {"label": "Patience in the face of hardship has a great reward", "why": "“And give good tidings to the patient.”"},
+   {"label": "If I lose the match, Allah is angry with me", "why": "Losing is a natural part of play and of life."},
+   {"label": "Only Allah knows the wisdom of every hardship", "why": "We think well of Allah and are not certain without knowledge."},
+   {"label": "When a hardship strikes someone else, I say: this is his punishment", "why": "We do not judge people; we show them mercy and pray for them."}
+  ]
+ },
+ "examples": [
+  {"title": "The school exam", "text": "An exam is not a punishment for the student, but a chance for him to show what he learned and to rise."},
+  {"title": "The tree and the wind", "text": "A strong wind makes a tree's roots deeper and stronger."}
+ ],
+ "activities": [
+  {"question": "Who are the people most severely tested, as the Prophet ﷺ told us?", "options": ["The prophets", "Only the wicked", "No one"], "explain": "“The people most severely tested are the prophets, then the best, then the next best.”"},
+  {"prompt": "Spot the mistake:", "sentences": ["A hardship may be a test of patience.", "Every hardship is evidence of Allah's anger.", "We are patient and say: Indeed we belong to Allah, and indeed to Him we will return."], "explain": "Not every hardship is evidence of anger; the prophets are the most beloved of people to Allah and the most tested."},
+  {"prompt": "Put in order what the believer does when a hardship strikes him:", "items": ["He says: Indeed we belong to Allah, and to Him we return", "He is patient and does not complain angrily", "He prays to Allah and takes the means", "He thinks well of Allah"], "explain": "These are steps that make the hardship good for the believer by Allah's permission."}
+ ],
+ "reflectionQuestion": "Remember a hard situation you went through. What did you learn from it?",
+ "parentGuide": {
+  "whyAsk": "He may have heard a phrase linking hardship with punishment, or something painful happened to him and he fears he is the cause.",
+  "whatTheyWant": "To be free of guilt, and a balanced understanding of hardships.",
+  "suggestedAnswers": {
+   "4-6": "No. Hard things happen to everyone, even the prophets. And it isn't because you are bad.",
+   "7-9": "Hardships may be a test, a raising of rank or a reminder. The prophets are the most tested of people. And we don't judge anyone.",
+   "10-12": "Testing is a general rule, and some hardships are because of sins. The approach: we hold ourselves to account, repent and are patient, and do not judge others. And a child who is not yet accountable is not punished."
+  },
+  "deeperExplanation": "One of the most serious upbringing mistakes is using hardships as a tool of discipline: “Your hand broke because you disobeyed your mother.” This distorts the picture of Allah in the child's mind and produces anxiety and a chronic feeling of guilt. The right way is to teach the child to say “Indeed we belong to Allah…”, to be patient and to think well of Allah, and that the outcome is for the righteous.",
+  "analogies": [
+   "The school exam.",
+   "The wind that strengthens the tree's roots."
+  ],
+  "followUps": [
+   {"q": "How do I know whether a hardship is a punishment or a test?", "a": "We don't need to know; we do the same thing in both cases: we are patient, ask forgiveness and think well of Allah."}
+  ],
+  "avoid": [
+   "“This is your Lord's punishment for you.”",
+   "Gloating over other people's hardships."
+  ],
+  "extraResources": [
+   "The book “Uddat as-Sabirin” (“The Provision of the Patient”) by Ibn al-Qayyim (for parents)."
+  ]
+ },
+ "references": [
+  {"translation": "“The people most severely tested are the prophets, then the best, then the next best…”", "source": "Sunan at-Tirmidhi (2398), who said: hasan sahih, from the hadith of Sa'd ibn Abi Waqqas, may Allah be pleased with him"},
+  {"translation": "“And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient, who, when disaster strikes them, say, ‘Indeed we belong to Allah, and indeed to Him we will return.’”", "source": "Surat al-Baqarah, verses 155–156"},
+  {"translation": "“And whatever strikes you of disaster – it is for what your hands have earned; but He pardons much.”", "source": "Surat ash-Shura, verse 30"}
+ ]
+}

@@ -11,7 +11,8 @@
     "preview": "vite preview",
     "assets": "tsx scripts/make-assets.tsx",
     "voice": "tsx scripts/gen-voice.ts",
-    "check:content": "tsx scripts/check-content.ts"
+    "check:content": "tsx scripts/check-content.ts",
+    "check:en": "tsx scripts/check-en.ts"
   },
   "dependencies": {
     "@fontsource-variable/baloo-bhaijaan-2": "^5.3.1",

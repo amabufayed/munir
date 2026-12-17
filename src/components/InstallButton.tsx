@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { t } from '../lib/i18n';
 
 interface InstallEvent extends Event {
   prompt: () => Promise<void>;
@@ -25,7 +26,7 @@ export default function InstallButton() {
       window.removeEventListener('appinstalled', onInstalled);
     };
   }, []);
-  if (installed) return <span className="chip">✓ تم تثبيت مُنير</span>;
+  if (installed) return <span className="chip">{t('✓ تم تثبيت مُنير')}</span>;
   if (!evt) return null;
   return (
     <button
@@ -37,7 +38,7 @@ export default function InstallButton() {
         setEvt(null);
       }}
     >
-      ثبّت مُنير على جهازك
+      {t('ثبّت مُنير على جهازك')}
     </button>
   );
 }

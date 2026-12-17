@@ -6,3 +6,4 @@ dist
 voice/*.wav
 scripts/tts-*.mjs
 *.log
+.skel

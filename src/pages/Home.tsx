@@ -6,9 +6,10 @@ import { categories } from '../content/categories';
 import { journeys, questionBySlug, questions } from '../content';
 import { phrases, pick } from '../content/phrases';
 import { useStore } from '../lib/storage';
+import { t } from '../lib/i18n';
 
 export default function Home() {
-  usePageMeta('', 'مُنير منصة تعليمية إسلامية تفاعلية مجانية تساعد الأطفال من 4 إلى 12 سنة على اكتشاف إجابات أسئلتهم الكبرى، وتساعد الوالدين على الحوار معهم.');
+  usePageMeta('', t('مُنير منصة تعليمية إسلامية تفاعلية مجانية تساعد الأطفال من 4 إلى 12 سنة على اكتشاف إجابات أسئلتهم الكبرى، وتساعد الوالدين على الحوار معهم.'));
   const nav = useNavigate();
   const { visits, lastVisited, completed, age } = useStore();
   const [q, setQ] = useState('');
@@ -34,18 +35,18 @@ export default function Home() {
       <section className="hero">
         <div className="container hero__grid">
           <div>
-            <h1>أهلًا بك في عالم مُنير!</h1>
-            <p className="hero__sub">هنا نكتشف معًا أجمل الأسئلة وأروع الإجابات.</p>
+            <h1>{t('أهلًا بك في عالم مُنير!')}</h1>
+            <p className="hero__sub">{t('هنا نكتشف معًا أجمل الأسئلة وأروع الإجابات.')}</p>
             <div className="hero__actions">
               <Link to="/explore" className="btn btn--primary btn--lg">
-                هيا نكتشف!
+                {t('هيا نكتشف!')}
               </Link>
               <Link to="/parents" className="btn btn--ghost btn--lg">
-                دليل الوالدين
+                {t('دليل الوالدين')}
               </Link>
             </div>
             <form className="ask-box" onSubmit={submit} role="search">
-              <label htmlFor="ask">ما السؤال الذي يدور في بالك؟</label>
+              <label htmlFor="ask">{t('ما السؤال الذي يدور في بالك؟')}</label>
               <div className="ask-row">
                 <input
                   id="ask"
@@ -53,14 +54,14 @@ export default function Home() {
                   onChange={(e) => setQ(e.target.value)}
                   onFocus={() => setPose('listen')}
                   onBlur={() => setPose('welcome')}
-                  placeholder="مثلًا: لماذا لا نرى الله؟"
+                  placeholder={t('مثلًا: لماذا لا نرى الله؟')}
                   autoComplete="off"
                 />
                 <button type="submit" className="btn btn--gold">
-                  اسأل مُنير
+                  {t('اسأل مُنير')}
                 </button>
               </div>
-              <div className="suggest" aria-label="أسئلة يقترحها مُنير">
+              <div className="suggest" aria-label={t('أسئلة يقترحها مُنير')}>
                 {suggested.slice(0, 3).map((s) => (
                   <Link key={s.slug} to={`/q/${s.slug}`}>
                     {s.title}
@@ -72,13 +73,13 @@ export default function Home() {
           <div className="hero__stage" onMouseEnter={() => setPose('happy')} onMouseLeave={() => setPose('welcome')}>
             <div className="hero__sun" aria-hidden="true" />
             <div className="hero__munir">
-              <Munir pose={pose} size={260} title="مُنير يرحّب بك" />
+              <Munir pose={pose} size={260} title={t('مُنير يرحّب بك')} />
             </div>
           </div>
         </div>
         <div className="container">
           <div className="bubble" style={{ maxWidth: 640, marginInline: 'auto', marginTop: '1rem' }}>
-            <span className="sr-only">مُنير يقول: </span>
+            <span className="sr-only">{t('مُنير يقول:')} </span>
             {greet}
             <div><ListenButton text={greet} /></div>
           </div>
@@ -90,28 +91,28 @@ export default function Home() {
           <div className="continue">
             <div>
               <h2 id="cont" style={{ fontSize: '1.3rem', margin: 0 }}>
-                {lastDone ? 'أكملت آخر رحلة. هل نبدأ رحلة جديدة؟' : 'تابع من حيث توقفت'}
+                {lastDone ? t('أكملت آخر رحلة. هل نبدأ رحلة جديدة؟') : t('تابع من حيث توقفت')}
               </h2>
               <p style={{ margin: 0 }}>{last.title}</p>
             </div>
             <Link to={`/q/${last.slug}`} className="btn btn--primary">
-              {lastDone ? 'راجع الرحلة' : 'أكمل الرحلة'}
+              {lastDone ? t('راجع الرحلة') : t('أكمل الرحلة')}
             </Link>
           </div>
         </section>
       )}
 
       <section className="section container" aria-labelledby="age-h">
-        <SectionTitle kicker="للبداية" id="age-h">
-          كم عمرك؟
+        <SectionTitle kicker={t('للبداية')} id="age-h">
+          {t('كم عمرك؟')}
         </SectionTitle>
-        <p className="muted">نختار لك مستوى الشرح الأنسب. يمكنك تغييره في أي وقت، وكل المحتوى متاح للجميع.</p>
+        <p className="muted">{t('نختار لك مستوى الشرح الأنسب. يمكنك تغييره في أي وقت، وكل المحتوى متاح للجميع.')}</p>
         <AgePicker />
       </section>
 
       <section className="section container" aria-labelledby="cats-h">
-        <SectionTitle kicker="التصنيفات" id="cats-h">
-          اختر عالمًا لتستكشفه
+        <SectionTitle kicker={t('التصنيفات')} id="cats-h">
+          {t('اختر عالمًا لتستكشفه')}
         </SectionTitle>
         <div className="grid grid--cats">
           {categories.map((c) => (
@@ -121,8 +122,8 @@ export default function Home() {
       </section>
 
       <section className="section container" aria-labelledby="sug-h">
-        <SectionTitle kicker="مُنير يقترح" id="sug-h">
-          أسئلة مناسبة لك
+        <SectionTitle kicker={t('مُنير يقترح')} id="sug-h">
+          {t('أسئلة مناسبة لك')}
         </SectionTitle>
         <div className="grid grid--qs">
           {suggested.map((s) => (
@@ -132,8 +133,8 @@ export default function Home() {
       </section>
 
       <section className="section container" aria-labelledby="jr-h">
-        <SectionTitle kicker="رحلات" id="jr-h">
-          رحلات تعليمية مقترحة
+        <SectionTitle kicker={t('رحلات')} id="jr-h">
+          {t('رحلات تعليمية مقترحة')}
         </SectionTitle>
         <div className="grid grid--journeys">
           {journeys.map((j) => (
@@ -153,11 +154,11 @@ export default function Home() {
       <section className="section container">
         <div className="cta-parents">
           <div>
-            <h2>للأب والأم</h2>
-            <p style={{ margin: 0 }}>إجابات مقترحة لكل سؤال، وما ينبغي تجنبه، وأدلة موثقة، ودليل «كيف أجيب عن أسئلة طفلي؟».</p>
+            <h2>{t('للأب والأم')}</h2>
+            <p style={{ margin: 0 }}>{t('إجابات مقترحة لكل سؤال، وما ينبغي تجنبه، وأدلة موثقة، ودليل «كيف أجيب عن أسئلة طفلي؟».')}</p>
           </div>
           <Link to="/parents" className="btn btn--gold">
-            افتح دليل الوالدين
+            {t('افتح دليل الوالدين')}
           </Link>
         </div>
       </section>

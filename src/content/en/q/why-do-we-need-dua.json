@@ -1,0 +1,67 @@
+{
+ "title": "Why do we need du'a?",
+ "keywords": ["du'a", "we pray to allah", "ask allah", "etiquette of du'a", "worship"],
+ "introduction": {
+  "munir": "Did you know that Allah loves us to ask from Him? People get annoyed if we ask them too much, but Allah loves that!",
+  "warmUp": "Du'a is words between you and Allah, which you can say at any time and in any language.",
+  "thinkFirst": {
+   "prompt": "Does Allah need our du'a?",
+   "options": ["No, we are the ones who need Him", "Yes, He needs it", "I don't know"],
+   "reply": "Well done! Allah is free of need of everything, and we are the ones in need of Him."
+  }
+ },
+ "simpleAnswer": "We need du'a because we are weak and Allah is strong, and because Allah loves us to ask from Him. Du'a makes us close to Allah, and calms our hearts.",
+ "intermediateAnswer": "The Prophet ﷺ said: “Du'a is worship.” So when we make du'a we admit that Allah is the One who is able to do everything, and that we need Him. And Allah said: “O mankind, you are those in need of Allah, while Allah is the Free of need, the Praiseworthy.” Du'a changes our state: it calms our hearts, teaches us patience and hope, and makes us feel that Allah is with us in everything.",
+ "advancedAnswer": "Du'a gathers the reality of servitude: need of Allah, trust in His power and generosity, and turning to Him alone. It is one of the causes that Allah decreed for good to come about, so it does not contradict destiny but is part of destiny. It has etiquette that raises the hope of acceptance: beginning by praising Allah and sending blessings on the Prophet ﷺ, a present heart, certainty, persistence, and choosing the times when du'a is answered. And the loveliest thing about du'a is that it is open to everyone at all times, with no intermediary and no appointment.",
+ "visualExperience": {
+  "title": "When do I make du'a to Allah?",
+  "scenarios": [
+   {"situation": "Tomorrow you have a test at school, and you are nervous.", "choices": [{"label": "I study and pray: O Lord, make it easy for me", "result": "Excellent! You combined work with du'a."}, {"label": "I only pray and don't study", "result": "Du'a is wonderful, but Allah loves us to take the means as well."}]},
+   {"situation": "You ate delicious food and are full.", "choices": [{"label": "I say: Praise be to Allah", "result": "Lovely! Thanking Him for a blessing is among the loveliest du'a and remembrance."}, {"label": "I get up without saying anything", "result": "That's okay, but next time remember to praise Allah."}]},
+   {"situation": "Your friend is ill in hospital.", "choices": [{"label": "I pray for him to be cured", "result": "Wonderful! And the angels pray for you the same as you prayed for your brother."}, {"label": "I do nothing because he is far away", "result": "Du'a reaches no matter how far the distance!"}]}
+  ],
+  "ending": "Du'a is not only for when we need something big; we can make du'a and thank Allah at every moment of our day."
+ },
+ "examples": [
+  {"title": "Before a test", "text": "“My Lord, expand for me my chest and ease for me my task” — the du'a of Allah's prophet Moses, peace be upon him."},
+  {"title": "After eating", "text": "We praise Allah for the blessing of food."},
+  {"title": "For your parents", "text": "“My Lord, have mercy upon them as they brought me up [when I was] small.”"}
+ ],
+ "activities": [
+  {"question": "What did the Prophet ﷺ say about du'a?", "options": ["“Du'a is worship”", "Du'a is for grown-ups only", "There's no need for du'a"], "explain": "Du'a is among the greatest acts of worship."},
+  {"prompt": "Put the etiquette of du'a in order:", "items": ["I praise Allah", "I send blessings on the Prophet ﷺ", "I ask for what I need with a present heart", "I am certain that Allah hears me"], "explain": "Part of the etiquette of du'a is to begin by praising Allah and sending blessings on the Prophet ﷺ."},
+  {"prompt": "Match the situation with the suitable du'a:", "pairs": [{"left": "Before a test", "right": "My Lord, make my task easy for me"}, {"left": "For my parents", "right": "My Lord, have mercy upon them as they brought me up when I was small"}, {"left": "After eating", "right": "Praise be to Allah"}]}
+ ],
+ "reflectionQuestion": "What du'a would you like to make your daily du'a?",
+ "parentGuide": {
+  "whyAsk": "The child sees his parents making du'a, or is asked to make du'a, and wonders about its use, especially since Allah knows everything.",
+  "whatTheyWant": "To understand the meaning of du'a and how it can be a personal relationship with Allah.",
+  "suggestedAnswers": {
+   "4-6": "We need Allah in everything, and Allah loves us to ask from Him, and du'a calms our hearts.",
+   "7-9": "“Du'a is worship.” We admit our need of Allah and His power, and we combine du'a with work.",
+   "10-12": "Du'a is the essence of servitude; it is part of destiny and not against it, and it has etiquette that raises the hope of acceptance."
+  },
+  "deeperExplanation": "The loveliest thing a child can learn is to make du'a in his own words, not only memorised du'as. Encourage him to talk to Allah about his day, his fears and his dreams. A family “du'a moment” can be set aside before bed.",
+  "analogies": [
+   "The child who turns to his parents, and Allah is more merciful and more able."
+  ],
+  "followUps": [
+   {"q": "If Allah knows what I want, why do I ask?", "a": "Because du'a is worship that Allah loves, because it brings you close to Him and calms your heart, and because Allah made it a cause of good."}
+  ],
+  "avoid": [
+   "Limiting du'a to memorised wording.",
+   "Mocking the child's simple du'as (“You pray for a toy?!”)."
+  ],
+  "extraResources": [
+   "The book “Hisn al-Muslim” by Sa'id al-Qahtani (documented daily du'as)."
+  ]
+ },
+ "references": [
+  {"translation": "“Du'a is worship.”", "source": "Sunan at-Tirmidhi (2969) and Sunan Abi Dawud (1479), from the hadith of an-Nu'man ibn Bashir, may Allah be pleased with him, and at-Tirmidhi graded it authentic"},
+  {"translation": "“O mankind, you are those in need of Allah, while Allah is the Free of need, the Praiseworthy.”", "source": "Surah Fatir, verse 15"},
+  {"translation": "“And your Lord said: Call on Me, and I will respond to you.”", "source": "Surah Ghafir, verse 60"},
+  {"translation": "“My Lord, expand for me my chest [with assurance] and ease for me my task.”", "source": "Surah Ta-Ha, verses 25–26"},
+  {"translation": "“And say: My Lord, have mercy upon them as they brought me up [when I was] small.”", "source": "Surat al-Isra, verse 24"},
+  {"translation": "“The du'a of a Muslim for his brother in his absence is answered. By his head is an angel appointed; every time he makes a du'a for his brother for good, the appointed angel says: Amen, and the same for you.”", "source": "Sahih Muslim (2733), from the hadith of Abu ad-Darda, may Allah be pleased with him"}
+ ]
+}

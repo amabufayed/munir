@@ -7,7 +7,7 @@ export default defineConfig({
   base: process.env.BASE_PATH || '/',
   plugins: [react()],
   build: {
-    target: 'es2020',
+    target: 'es2022',
     cssCodeSplit: true,
     assetsInlineLimit: 2048,
   },

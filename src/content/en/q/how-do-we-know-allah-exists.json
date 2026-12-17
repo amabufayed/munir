@@ -1,0 +1,71 @@
+{
+ "title": "How do we know that Allah exists?",
+ "keywords": ["existence of allah", "proof", "evidence", "does allah exist", "know allah", "fitrah", "how do we know"],
+ "introduction": {
+  "munir": "Imagine you found a beautiful drawing on the table. Would you say it drew itself? Of course not! Come on, let's be little detectives.",
+  "warmUp": "A clever detective knows who passed by from footprints, even without seeing them.",
+  "thinkFirst": {
+   "prompt": "If you see footprints on the sand, what do you conclude?",
+   "options": ["That someone walked here", "That the sand made the prints by itself", "Nothing"],
+   "reply": "Excellent! A trace points to whoever left it. And this is the start of the road to knowing Allah."
+  }
+ },
+ "simpleAnswer": "We know Allah exists because everything around us is made so carefully: the sun, the rain, the flowers, and you! And something made points to its Maker.",
+ "intermediateAnswer": "We know Allah in three ways that work together. First, the mind: everything that has a beginning needs Someone to bring it into being, and the universe has a beginning. Second, looking at the perfect order: the universe is organised with amazing precision. Third, the fitrah, a feeling inside every person that makes them turn to Allah and love Him. Then the Qur'an and the prophets came and taught us about Allah through His names and attributes.",
+ "advancedAnswer": "The Qur'an asks a powerful question to the mind: “Or were they created by nothing? Or are they the creators?” There are three possibilities: that we came from nothing with no cause, which the mind rejects; or that we created ourselves, which is impossible because we did not exist to do so; so the only one left is that we have a Creator. Add to this the evidence of design and care: fixed laws and a delicate balance that allows life. And the evidence of the fitrah: a deep sense of need for Allah that appears especially in hard times. These proofs strengthen one another.",
+ "visualExperience": {
+  "title": "The detective game: who made this?",
+  "hint": "Tap each card to discover what the trace tells us.",
+  "cards": [
+   {"front": "A beautiful drawing", "back": "It points to an artist, even if we haven't seen him."},
+   {"front": "A tidy house", "back": "It points to a skilled builder."},
+   {"front": "A six-sided honeycomb", "back": "The bee builds with a precision that her Creator taught her."},
+   {"front": "The sun rising every day", "back": "With an exact order that is never late, it points to a wise Creator."},
+   {"front": "Your eye that sees", "back": "An amazing device no human made. Allah created it."},
+   {"front": "Your love for Allah in your heart", "back": "This is the fitrah that Allah created us upon."}
+  ]
+ },
+ "examples": [
+  {"title": "A tree leaf", "text": "Every leaf has tiny veins that carry water like little pipes. Who arranged them like that?"},
+  {"title": "The rain", "text": "Water evaporates, becomes clouds, then falls as rain: a cycle that never stops and waters the whole earth."},
+  {"title": "Your body", "text": "Your heart beats without you telling it to, even while you sleep!"}
+ ],
+ "activities": [
+  {"question": "You saw footprints on the sand. What is the best conclusion?", "options": ["The sand drew them by itself", "Someone passed by here", "The prints appeared by chance"], "explain": "A trace points to whoever left it. And created things likewise point to the Creator."},
+  {"prompt": "Match the trace with what it points to:", "pairs": [{"left": "A drawing", "right": "An artist"}, {"left": "A house", "right": "A builder"}, {"left": "A cake", "right": "Whoever baked it"}, {"left": "The whole universe", "right": "Allah the Creator"}]},
+  {"question": "In the verse “Or were they created by nothing? Or are they the creators?”, which possibility is left that is correct?", "options": ["That we came from nothing", "That we created ourselves", "That we have a Creator, who is Allah"], "explain": "The first two are impossible for the mind, so what is left is that Allah created us."}
+ ],
+ "reflectionQuestion": "Choose one thing in your body or in nature that amazes you, and think: what does it tell you about Allah?",
+ "parentGuide": {
+  "whyAsk": "A child may hear from a classmate or a video that “Allah doesn't exist”, or discover that people believe different things, and so he looks for evidence.",
+  "whatTheyWant": "He wants reassurance that his faith is not mere imitation, and that it has a foundation he understands.",
+  "suggestedAnswers": {
+   "4-6": "Every beautiful thing around us has a maker. The sun, the moon, the flowers and you: who made them? Allah.",
+   "7-9": "Just as footprints show who walked, well-made creatures show the Creator. And in our hearts there is also a feeling that knows Allah.",
+   "10-12": "Either we came from nothing, or we created ourselves, or we have a Creator. The first two are impossible, so the third remains. To it we add the evidence of design and the fitrah."
+  },
+  "deeperExplanation": "Among the proofs scholars mention are the proof from creation (that things come into being), the proof from design and care, and the proof from the fitrah. Allah says: “The fitrah of Allah upon which He created people” (ar-Rum 30). It is useful for the child to know that faith rests on rational evidence that does not conflict with science, and that experimental science studies “how” things work, while the question of “who brought them into being and why” is answered by reason and revelation.",
+  "analogies": [
+   "Footprints on the sand.",
+   "A precise watch points to a skilled maker."
+  ],
+  "followUps": [
+   {"q": "Why are there people who don't believe in Allah?", "a": "Allah gave every person a mind and a choice. Some people didn't reflect, or the truth didn't reach them in the right way. We pray for them to be guided and treat them with good manners."},
+   {"q": "Does science prove that Allah exists?", "a": "Science shows us the perfection and order of creation, and this strengthens the evidence of reason. But experimental science studies created things, and it does not put Allah under a microscope."}
+  ],
+  "avoid": [
+   "Mocking someone who doesn't believe in front of the child.",
+   "Presenting exaggerated or inaccurate scientific claims as evidence.",
+   "Scaring the child instead of convincing him."
+  ],
+  "extraResources": [
+   "The explanation of verses 35–36 of Surat at-Tur in Ibn Kathir's or al-Sa'di's tafsir."
+  ]
+ },
+ "references": [
+  {"translation": "“Or were they created by nothing, or are they the creators? Or did they create the heavens and the earth? Rather, they are not certain.”", "source": "Surat at-Tur, verses 35–36"},
+  {"translation": "“Can there be doubt about Allah, the Creator of the heavens and the earth?”", "source": "Surat Ibrahim, verse 10"},
+  {"translation": "“The fitrah of Allah upon which He created people. There is no change in the creation of Allah.”", "source": "Surat ar-Rum, verse 30"},
+  {"text": "The eye contains a lens and a retina holding millions of light-sensitive cells.", "source": "General anatomy facts found in school biology books"}
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "title": "Does Allah love me?",
+ "keywords": ["loves me", "love of allah", "allah's love", "al-wadud", "mercy", "love"],
+ "introduction": {
+  "munir": "This is one of the loveliest questions I've ever heard! Did you know that one of Allah's names is “the Loving”?",
+  "warmUp": "Think of all the beautiful things around you right now: who gave them to you?",
+  "thinkFirst": {
+   "prompt": "How do we know that someone loves us?",
+   "options": ["From the gifts and care they give us", "We can never know", "Only if they say so"],
+   "reply": "Wonderful! And Allah has given us more than we can count. Let's discover some of it."
+  }
+ },
+ "simpleAnswer": "Allah is merciful and loving. He loves His believing servants and has mercy on them more than a mother has mercy on her child. He gave you your eyes, your family, your food and everything beautiful. And the more good you do, the closer you come to Allah.",
+ "intermediateAnswer": "Allah is “al-Wadud”, the Loving, who loves His righteous servants and is loved by them. The Prophet ﷺ told us that Allah is more merciful to His servants than a mother is to her child. And Allah loves lovely things that we can do: He loves those who do good, and He loves those who repent and return to Him when they make mistakes. So even when we make mistakes, Allah's door is always open to us.",
+ "advancedAnswer": "Allah's mercy has encompassed everything, and His blessings on all people cannot be counted. And Allah's special love for His servants is linked to faith and good deeds, as He said: “Indeed, Allah loves those who do good”, “Indeed, Allah loves those who repent and loves those who purify themselves.” Part of His mercy is that a mistake does not close the road: repentance wipes out what came before it, and Allah is delighted by His servant's repentance. And we must not understand sickness or hardship as a sign that Allah doesn't love us; the people most beloved to Allah, the prophets, were the ones most tested.",
+ "visualExperience": {
+  "title": "The garden of blessings",
+  "hint": "Tap each flower to discover one of Allah's blessings to you. Can you count them all?",
+  "cards": [
+   {"front": "Your eyes", "back": "They see the colours and the faces you love."},
+   {"front": "Your family", "back": "They love you and take care of you."},
+   {"front": "Your food", "back": "Provision that comes to you every day."},
+   {"front": "Water", "back": "Everything's life depends on it."},
+   {"front": "The sun", "back": "It warms us and makes the crops grow."},
+   {"front": "Your heart", "back": "It beats every moment, and in it is the love of Allah."}
+  ]
+ },
+ "examples": [
+  {"title": "A mother's mercy", "text": "The Prophet ﷺ saw a mother hugging her child tenderly, and he told us that Allah is more merciful to His servants than this mother is to her child."},
+  {"title": "The open door", "text": "If you make a mistake, then say “I seek Allah's forgiveness” and feel sorry, Allah loves those who repent."}
+ ],
+ "activities": [
+  {"question": "Which name of Allah means that He loves His righteous servants?", "options": ["The Loving", "The Compeller", "The Strong"], "explain": "“Al-Wadud”: the One who loves His righteous servants and is loved by them."},
+  {"prompt": "One of these sentences is not true. Which one?", "sentences": ["Allah is more merciful to us than our mothers.", "If I get sick, it means Allah doesn't love me.", "Allah loves those who repent."], "explain": "Sickness is not a sign that Allah doesn't love you; the prophets were the most beloved people to Allah, and they became ill and suffered."},
+  {"prompt": "Match the good deed with those whom Allah loves:", "pairs": [{"left": "Someone who is kind to people", "right": "Those who do good"}, {"left": "Someone who returns to Allah after a mistake", "right": "Those who repent"}, {"left": "Someone who keeps clean and pure", "right": "Those who purify themselves"}]}
+ ],
+ "reflectionQuestion": "Name in your mind three blessings that Allah gave you today. How would you like to thank Him for them?",
+ "parentGuide": {
+  "whyAsk": "He may ask after a mistake he made, or after hearing a phrase like “Allah doesn't love a boy who…”, or simply because he is looking for safety.",
+  "whatTheyWant": "Emotional security, and to know that his relationship with Allah is one of love and mercy, not only fear.",
+  "suggestedAnswers": {
+   "4-6": "Yes, Allah is merciful and loves His believing servants more than your mother loves you, and He gave you all these blessings.",
+   "7-9": "Allah is the Loving, the Merciful. He loves whoever does good, and if we make mistakes and return to Him, He is delighted by our repentance.",
+   "10-12": "Allah's mercy encompasses everything, and His special love is for those who believe and do good. Hardships are not evidence of a lack of love, and repentance is always an open door."
+  },
+  "deeperExplanation": "The Islamic approach to upbringing combines love, hope and fear, but a young child needs his relationship with Allah to be built first on love, mercy and gratitude. Avoid tying Allah's love to a passing behaviour of the child (“Allah doesn't love you because you hit your brother”), and replace it with “Allah loves those who apologise and put right their mistakes.”",
+  "analogies": [
+   "A mother's mercy for her child (from the authentic hadith), noting that Allah's mercy is greater."
+  ],
+  "followUps": [
+   {"q": "Does Allah love me if I make a mistake?", "a": "Allah loves for you to return to Him. Say “I seek Allah's forgiveness” and put right your mistake, and Allah loves those who repent."},
+   {"q": "Does Allah love everyone?", "a": "Allah's mercy covers all people in this world through their provision and health, and His special love is for those who believe and do good."}
+  ],
+  "avoid": [
+   "“Allah won't love you if…” as a discipline tool.",
+   "Linking sickness or loss to Allah's anger."
+  ],
+  "extraResources": [
+   "The explanation of Allah's names “al-Wadud” and “ar-Rahman ar-Rahim” in the books explaining the beautiful names."
+  ]
+ },
+ "references": [
+  {"translation": "“And He is the Forgiving, the Loving.”", "source": "Surat al-Buruj, verse 14"},
+  {"translation": "“Indeed, Allah loves those who repent and loves those who purify themselves.”", "source": "Surat al-Baqarah, verse 222"},
+  {"translation": "“And Allah loves those who do good.”", "source": "Surah Al Imran, verse 134"},
+  {"translation": "“And if you count the blessings of Allah, you could not enumerate them.”", "source": "Surat an-Nahl, verse 18"},
+  {"translation": "“Allah is more merciful to His servants than this woman is to her child.”", "source": "Sahih al-Bukhari (5999) and Sahih Muslim (2754), from the hadith of Umar ibn al-Khattab, may Allah be pleased with him"}
+ ]
+}

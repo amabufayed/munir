@@ -6,6 +6,7 @@ import { ageGroups, categoryBySlug, reviewStatusInfo } from '../content/categori
 import type { AgeGroup, Question, ReviewStatus } from '../content/types';
 import { actions, useStore } from '../lib/storage';
 import { hasVoice, speak, stopVoice, useVoice } from '../lib/voice';
+import { t } from '../lib/i18n';
 
 /** مُنير مع فقاعة كلام: الطريقة الوحيدة التي «يتحدث» بها مُنير في الموقع */
 export function MunirSays({
@@ -39,11 +40,11 @@ export function MunirSays({
         <Munir pose={pose} expression={expression} size={size} speaking={playing} />
       </div>
       <div className="bubble" aria-live={live ? 'polite' : undefined}>
-        <span className="sr-only">مُنير يقول: </span>
+        <span className="sr-only">{t('مُنير يقول:')} </span>
         {children}
         {available && (
           <button type="button" className={`listen-btn ${playing ? 'is-on' : ''}`} aria-pressed={playing} onClick={() => (playing ? stopVoice() : speak(id, lang, say!))}>
-            <span aria-hidden="true">{playing ? '⏹' : '🔊'}</span> {playing ? 'إيقاف' : 'استمع إلى مُنير'}
+            <span aria-hidden="true">{playing ? '⏹' : '🔊'}</span> {playing ? t('إيقاف') : t('استمع إلى مُنير')}
           </button>
         )}
       </div>
@@ -55,7 +56,7 @@ export function ReviewBadge({ status, withDesc = false }: { status: ReviewStatus
   const info = reviewStatusInfo[status];
   return (
     <span className={`review-badge review-badge--${info.tone}`} title={info.desc}>
-      <span aria-hidden="true">●</span> حالة المحتوى: {info.label}
+      <span aria-hidden="true">●</span> {t('حالة المحتوى:')} {info.label}
       {withDesc && <span className="review-badge__desc"> — {info.desc}</span>}
     </span>
   );
@@ -83,7 +84,7 @@ export function FavoriteButton({ slug, compact = false }: { slug: string; compac
           strokeWidth="2"
         />
       </svg>
-      <span className={compact ? 'sr-only' : ''}>{on ? 'في المفضلة' : 'أضف إلى المفضلة'}</span>
+      <span className={compact ? 'sr-only' : ''}>{on ? t('في المفضلة') : t('أضف إلى المفضلة')}</span>
     </button>
   );
 }
@@ -105,8 +106,8 @@ export function QuestionCard({ q }: { q: Question }) {
             </span>
           ))}
         </span>
-        {done && <span className="q-card__state q-card__state--done">✓ أكملتها</span>}
-        {started && <span className="q-card__state">بدأتها</span>}
+        {done && <span className="q-card__state q-card__state--done">{t('✓ أكملتها')}</span>}
+        {started && <span className="q-card__state">{t('بدأتها')}</span>}
       </Link>
       <FavoriteButton slug={q.slug} compact />
     </article>
@@ -121,7 +122,7 @@ export function CategoryCard({ slug, count }: { slug: Question['category']; coun
       <span className="cat-card__body">
         <span className="cat-card__title">{c.title}</span>
         <span className="cat-card__short">{c.short}</span>
-        <span className="cat-card__count">{count} أسئلة</span>
+        <span className="cat-card__count">{t('{n} أسئلة', { n: count })}</span>
       </span>
     </Link>
   );
@@ -130,7 +131,7 @@ export function CategoryCard({ slug, count }: { slug: Question['category']; coun
 export function AgePicker({ compact = false }: { compact?: boolean }) {
   const { age } = useStore();
   return (
-    <div className={`age-picker ${compact ? 'age-picker--compact' : ''}`} role="radiogroup" aria-label="اختر عمرك">
+    <div className={`age-picker ${compact ? 'age-picker--compact' : ''}`} role="radiogroup" aria-label={t('اختر عمرك')}>
       {ageGroups.map((g) => (
         <button
           key={g.id}
@@ -148,10 +149,10 @@ export function AgePicker({ compact = false }: { compact?: boolean }) {
   );
 }
 
-const SITE = 'مُنير';
+const SITE = t('مُنير');
 export function usePageMeta(title: string, description?: string) {
   useEffect(() => {
-    document.title = title ? `${title} | ${SITE}` : `${SITE} | كل سؤال بداية نور`;
+    document.title = title ? `${title} | ${SITE}` : `${SITE} | ${t('كل سؤال بداية نور')}`;
     if (description) {
       document.querySelector('meta[name="description"]')?.setAttribute('content', description);
     }
@@ -176,7 +177,7 @@ export function ListenButton({ text }: { text: string }) {
   if (!voice.ready || !hasVoice('ar', text)) return null;
   return (
     <button type="button" className={`listen-btn ${playing ? 'is-on' : ''}`} aria-pressed={playing} onClick={() => (playing ? stopVoice() : speak(id, 'ar', [text]))}>
-      <span aria-hidden="true">{playing ? '⏹' : '🔊'}</span> {playing ? 'إيقاف' : 'استمع إلى مُنير'}
+      <span aria-hidden="true">{playing ? '⏹' : '🔊'}</span> {playing ? t('إيقاف') : t('استمع إلى مُنير')}
     </button>
   );
 }

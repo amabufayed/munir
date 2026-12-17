@@ -1,0 +1,64 @@
+{
+ "title": "How did Allah create the universe?",
+ "keywords": ["how created", "be and it is", "six days", "creation of the heavens", "power", "gravity", "laws of the universe"],
+ "introduction": {
+  "munir": "When I make a paper model I need scissors, glue and a long time! So how did Allah create this enormous universe?",
+  "warmUp": "We make things from things that already exist. But Allah creates from nothing.",
+  "thinkFirst": {
+   "prompt": "Does Allah need tools and helpers like us?",
+   "options": ["Yes, like us", "No, Allah says to a thing: Be, and it is", "I don't know"],
+   "reply": "This is the great difference between what a human makes and what Allah creates."
+  }
+ },
+ "simpleAnswer": "Allah is able to do everything. When He wants something, He says to it: “Be”, and it is. He created the heavens and the earth by His power and wisdom.",
+ "intermediateAnswer": "Allah told us that when He wants something, He says to it “Be”, and it is, and that He created the heavens and the earth in six days, and no tiredness touched Him. Allah did not tell us all the details, but He gave us minds with which to study the universe and discover its laws, such as gravity and light, all of which are Allah's creation.",
+ "advancedAnswer": "Creation in the Qur'an combines two things: the divine command “Be”, which shows the perfection of power, and the ordering in stages, as in the mention of the six days, which teaches patience and precision. The length of these “days” is something the commentators differed over: are they like our days or longer stages? And Allah knows best. The laws of nature that science studies (such as gravity and the formation of stars) belong to “how” Allah runs His creation, and are not a substitute for the Creator. The scientist discovers the law, and Allah is the One who set it.",
+ "visualExperience": {
+  "title": "What a human makes and what Allah creates",
+  "hint": "Tap the cards and compare: what does a human need? And what about Allah?",
+  "cards": [
+   {"front": "A carpenter makes a chair", "back": "He needs wood that already exists, tools, time and effort."},
+   {"front": "A baker makes a cake", "back": "He needs flour and an oven, and he doesn't create the flour."},
+   {"front": "Allah creates the stars", "back": "He creates from nothing, and says to a thing: Be, and it is, and He doesn't get tired."},
+   {"front": "The laws of the universe", "back": "Gravity and light are laws that Allah set, and scientists discover them."}
+  ]
+ },
+ "examples": [
+  {"title": "Drawing and creating", "text": "You draw with a pencil on paper, but you didn't make the pencil, the paper or your hand! Only Allah creates from nothing."},
+  {"title": "The law of gravity", "text": "The scientist discovered gravity and did not invent it; Allah set it so that the Earth and the planets stay in order."}
+ ],
+ "activities": [
+  {"question": "What does Allah say to a thing when He wants to create it?", "options": ["Wait", "Be", "Go"], "explain": "“His command, when He intends a thing, is only that He says to it, ‘Be,’ and it is.”"},
+  {"statement": "Scientists invented the law of gravity.", "explain": "Scientists discovered gravity and described it, and Allah is the One who created it."},
+  {"question": "Which of these did Allah create alone, without any human making it?", "options": [{"label": "A chair"}, {"label": "A cake"}, {"label": "A mountain"}], "explain": "The mountains are Allah's creation."}
+ ],
+ "reflectionQuestion": "If you could ask an astronomer one question about the universe, what would you ask?",
+ "parentGuide": {
+  "whyAsk": "The child knows how things are made (tools, materials, time), so he asks about the “way” the universe was created.",
+  "whatTheyWant": "He is trying to picture the process of creation, and needs to know that Allah's power is not like ours.",
+  "suggestedAnswers": {
+   "4-6": "Allah is able to do everything; when He wants something, He says to it: Be, and it is.",
+   "7-9": "Allah created the heavens and the earth in six days by His power and wisdom, and He did not get tired. And He set laws that scientists study.",
+   "10-12": "Creation by the command “Be”, together with measure and order. The length of the six days is something the commentators differed over. And the scientific laws are Allah's ways in His creation."
+  },
+  "deeperExplanation": "It is important to teach the child that science and faith answer different questions: science answers about mechanisms, and revelation about purpose and the Creator. It is not wise to go into the details of the order of creation (the Earth before the sky or the reverse) with a young child, as it is a matter of study among the commentators.",
+  "analogies": [
+   "The difference between human making (from existing materials) and Allah's creation (from nothing)."
+  ],
+  "followUps": [
+   {"q": "Why did He create it in six days when He is able to do it in an instant?", "a": "Some scholars said: for a wisdom, among which is teaching us patience and precision. And Allah knows best all His wisdom."}
+  ],
+  "avoid": [
+   "Claiming to know details that revelation did not tell us.",
+   "Being certain about the length of the six days."
+  ],
+  "extraResources": [
+   "The tafsir of verse 38 of Surah Qaf, and verses 9–12 of Surah Fussilat."
+  ]
+ },
+ "references": [
+  {"translation": "“His command is only when He intends a thing that He says to it, ‘Be,’ and it is.”", "source": "Surah Ya-Sin, verse 82"},
+  {"translation": "“And We did create the heavens and the earth and what is between them in six days, and no fatigue touched Us.”", "source": "Surah Qaf, verse 38"},
+  {"text": "The disagreement over the length of the six days", "source": "Books of tafsir, such as the tafsir of at-Tabari and Ibn Kathir on verse 54 of Surat al-A'raf"}
+ ]
+}
