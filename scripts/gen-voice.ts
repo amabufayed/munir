@@ -2,7 +2,8 @@
 // الاستخدام:  npm run voice            (يولّد الناقص فقط؛ أضف  -- --lang en  للإنجليزية)
 //             npm run voice -- --list  (يكتب voice/script-ar.csv ويطبع عدد الحروف بلا توليد)
 //             npm run voice -- --limit 20   (يولّد 20 ملفًا فقط للتجربة)
-// المفتاح من متغير البيئة GEMINI_API_KEY فقط، ولا يُكتب في أي ملف.
+// المفتاح من متغير البيئة فقط ولا يُكتب في أي ملف:
+//   OPENROUTER_API_KEY (يُفضَّل إن وُجد)  أو  GEMINI_API_KEY (مباشرة من Google).
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -46,16 +47,46 @@ if (listOnly) {
   process.exit(0);
 }
 
+const orKey = process.env.OPENROUTER_API_KEY;
 const key = process.env.GEMINI_API_KEY;
-if (!key) {
-  console.error('لا يوجد GEMINI_API_KEY في متغيرات البيئة.');
+if (!orKey && !key) {
+  console.error('لا يوجد OPENROUTER_API_KEY ولا GEMINI_API_KEY في متغيرات البيئة.');
   process.exit(1);
 }
+console.log('المزوّد: ' + (orKey ? 'OpenRouter' : 'Google مباشرة'));
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 /** مدة معقولة للنص: نرفض الصوت الذي يطول بشكل غير طبيعي (الموديل قد يضيف كلامًا) */
 const maxSeconds = (text: string) => text.length * (lang === 'en' ? 0.1 : 0.14) + 3;
+async function synthOpenRouter(text: string): Promise<Buffer> {
+  for (let attempt = 0; attempt < 6; attempt++) {
+    const r = await fetch('https://openrouter.ai/api/v1/audio/speech', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${orKey}`, 'content-type': 'application/json' },
+      body: JSON.stringify({ model: process.env.OPENROUTER_TTS_MODEL || 'google/gemini-3.8-flash-tts', input: STYLE + text, voice: VOICE, response_format: 'pcm', provider: { only: ['google-ai-studio'] } }),
+    });
+    if (r.status === 402) throw new Error('رصيد OpenRouter غير كافٍ. اشحن الرصيد ثم أعد التشغيل، وسيكمل من حيث توقف.');
+    if (r.status === 401) throw new Error('مفتاح OpenRouter غير صالح.');
+    if (r.status === 429 || r.status >= 500) {
+      const wait = 10000 * (attempt + 1);
+      console.log(`  انتظار ${wait / 1000}ث (حالة ${r.status})`);
+      await sleep(wait);
+      continue;
+    }
+    if (!r.ok) throw new Error(`خطأ ${r.status}: ${(await r.text()).slice(0, 200)}`);
+    const pcm = Buffer.from(await r.arrayBuffer());
+    const secs = pcm.length / 48000;
+    if (secs > maxSeconds(text)) {
+      console.log(`  رُفض: ${secs.toFixed(1)}ث لنص من ${text.length} حرفًا، إعادة المحاولة`);
+      continue;
+    }
+    return pcm;
+  }
+  throw new Error('استُنفدت المحاولات');
+}
+
 async function synth(text: string): Promise<Buffer> {
+  if (orKey) return synthOpenRouter(text);
   for (let attempt = 0; attempt < 8; attempt++) {
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, {
       method: 'POST',
