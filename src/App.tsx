@@ -1,0 +1,36 @@
+import { useEffect } from 'react';
+import { BrowserRouter, Route, Routes } from 'react-router-dom';
+import Layout from './components/Layout';
+import Home from './pages/Home';
+import Explore from './pages/Explore';
+import CategoryPage from './pages/CategoryPage';
+import Lesson from './pages/Lesson';
+import { ParentsHome, ParentGuidePage, HowToAnswer } from './pages/Parents';
+import { Method, About, MyJourney, NotFound } from './pages/Static';
+import { actions } from './lib/storage';
+
+export default function App() {
+  useEffect(() => {
+    actions.countVisit();
+  }, []);
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+  return (
+    <BrowserRouter basename={base || undefined}>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="explore" element={<Explore />} />
+          <Route path="category/:slug" element={<CategoryPage />} />
+          <Route path="q/:slug" element={<Lesson />} />
+          <Route path="parents" element={<ParentsHome />} />
+          <Route path="parents/how-to-answer" element={<HowToAnswer />} />
+          <Route path="parents/:slug" element={<ParentGuidePage />} />
+          <Route path="method" element={<Method />} />
+          <Route path="about" element={<About />} />
+          <Route path="my-journey" element={<MyJourney />} />
+          <Route path="*" element={<NotFound />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
+}
