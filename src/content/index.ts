@@ -1,26 +1,15 @@
 import type { CategorySlug, Question } from './types';
-import { allahQuestions } from './questions/allah';
-import { creationQuestions } from './questions/creation';
-import { prophetsUnseenQuestions } from './questions/prophets-unseen';
-import { lifeQadarQuestions } from './questions/life-qadar';
-import { goodEvilWorshipQuestions } from './questions/goodevil-worship';
 import { lang, t } from '../lib/i18n';
 import { applyOverlay } from './overlay';
+import { files } from './data/files';
 
-/** المحتوى العربي الأصلي (المصدر الوحيد للحقيقة). لإضافة سؤال: أضفه في ملف التصنيف المناسب داخل content/questions. */
-export const questionsAr: Question[] = [
-  ...allahQuestions,
-  ...creationQuestions,
-  ...prophetsUnseenQuestions,
-  ...lifeQadarQuestions,
-  ...goodEvilWorshipQuestions,
-];
+const idNum = (id: string) => Number(id.replace(/\D/g, '')) || 0;
 
-/** طبقة الترجمة الإنجليزية: ملف JSON لكل سؤال باسم الـslug، يُحمَّل فقط في النسخة الإنجليزية */
-const overlays: Record<string, unknown> = lang === 'en' ? ((await import('./en/load')).default as Record<string, unknown>) : {};
+/** المحتوى العربي الأصلي (المصدر الوحيد للحقيقة): ملف JSON لكل سؤال في content/data/questions، تحرّره لوحة التحكم. */
+export const questionsAr: Question[] = (Object.values(files.questions) as Question[]).sort((a, b) => idNum(a.id) - idNum(b.id));
 
-/** الأسئلة بلغة الصفحة الحالية */
-export const questions: Question[] = lang === 'en' ? questionsAr.map((q) => applyOverlay(q, overlays[q.slug])) : questionsAr;
+/** الأسئلة بلغة الصفحة الحالية. الترجمة الإنجليزية ملف JSON لكل سؤال في content/en/q (إن غاب يُعرض الأصل العربي). */
+export const questions: Question[] = lang === 'en' ? questionsAr.map((q) => applyOverlay(q, files.en[q.slug])) : questionsAr;
 
 export const questionBySlug = (slug: string): Question | undefined => questions.find((q) => q.slug === slug);
 

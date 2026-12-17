@@ -1,37 +1,42 @@
 // يولّد ملفات صوت مُنير بـ Gemini TTS (الصوت Achird) ويحفظها في public/audio/<lang>/<hash>.mp3
-// الاستخدام:  npm run voice            (يولّد الناقص فقط)
+// الاستخدام:  npm run voice            (يولّد الناقص فقط؛ أضف  -- --lang en  للإنجليزية)
 //             npm run voice -- --list  (يكتب voice/script-ar.csv ويطبع عدد الحروف بلا توليد)
 //             npm run voice -- --limit 20   (يولّد 20 ملفًا فقط للتجربة)
 // المفتاح من متغير البيئة GEMINI_API_KEY فقط، ولا يُكتب في أي ملف.
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { collectArabicLines } from './voice-lines';
+import { collectLines, type VoiceLang } from './voice-lines';
 
 const MODEL = process.env.GEMINI_TTS_MODEL || 'gemini-3.8-flash-tts';
 const VOICE = process.env.GEMINI_TTS_VOICE || 'Achird';
-const STYLE =
-  "Read the transcript below aloud, in the voice of a warm, cheerful 9-year-old boy: clear and gentle, curious and friendly, speaking slowly and clearly, for a children's educational app. Arabic accent: neutral Modern Standard Arabic. Speak only the transcript, add no other words, and do not repeat it.\n\nTranscript:\n";
+const STYLES: Record<VoiceLang, string> = {
+  ar: "Read the transcript below aloud, in the voice of a warm, cheerful 9-year-old boy: clear and gentle, curious and friendly, speaking slowly and clearly, for a children's educational app. Arabic accent: neutral Modern Standard Arabic. Speak only the transcript, add no other words, and do not repeat it.\n\nTranscript:\n",
+  en: "Read the transcript below aloud, in the voice of a warm, cheerful 9-year-old boy: clear and gentle, curious and friendly, speaking slowly and clearly, for a children's educational app. Language: English with a neutral, easy-to-understand accent. Speak only the transcript, add no other words, and do not repeat it.\n\nTranscript:\n",
+};
 const args = process.argv.slice(2);
 const listOnly = args.includes('--list');
 const limit = args.includes('--limit') ? Number(args[args.indexOf('--limit') + 1]) : Infinity;
-const lang = 'ar' as const;
+const lang: VoiceLang = args.includes('--lang') && args[args.indexOf('--lang') + 1] === 'en' ? 'en' : 'ar';
+const STYLE = STYLES[lang];
 const dir = join('public', 'audio', lang);
 mkdirSync(dir, { recursive: true });
 mkdirSync('voice', { recursive: true });
 
-const lines = collectArabicLines();
+const lines = collectLines(lang);
 const chars = lines.reduce((n, l) => n + l.text.length, 0);
 const q = (s: string) => `"${s.replace(/"/g, '""')}"`;
-writeFileSync('voice/script-ar.csv', '﻿' + 'key,source,chars,text\n' + lines.map((l) => [l.key, l.source, l.text.length, q(l.text)].join(',')).join('\n') + '\n');
-console.log(`الجمل: ${lines.length} | الحروف: ${chars} | الملف: voice/script-ar.csv`);
+writeFileSync(`voice/script-${lang}.csv`, '﻿' + 'key,source,chars,text\n' + lines.map((l) => [l.key, l.source, l.text.length, q(l.text)].join(',')).join('\n') + '\n');
+console.log(`الجمل: ${lines.length} | الحروف: ${chars} | الملف: voice/script-${lang}.csv`);
 
 function writeIndex() {
   const have = readdirSync(dir).filter((f) => f.endsWith('.mp3')).map((f) => f.slice(0, -4));
   // نُدرج فقط ما يطابق جملة حالية، فلا يُعرض ملف قديم لنص تغيّر
   const valid = new Set(lines.map((l) => l.key));
   const ok = have.filter((k) => valid.has(k)).sort();
-  writeFileSync(join('public', 'audio', 'index.json'), JSON.stringify({ ar: ok, en: [] }));
+  const idxFile = join('public', 'audio', 'index.json');
+  const prev = existsSync(idxFile) ? JSON.parse(readFileSync(idxFile, 'utf8')) : { ar: [], en: [] };
+  writeFileSync(idxFile, JSON.stringify({ ar: prev.ar ?? [], en: prev.en ?? [], [lang]: ok }));
   return ok.length;
 }
 
@@ -48,7 +53,7 @@ if (!key) {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 /** مدة معقولة للنص: نرفض الصوت الذي يطول بشكل غير طبيعي (الموديل قد يضيف كلامًا) */
-const maxSeconds = (text: string) => text.length * 0.14 + 3;
+const maxSeconds = (text: string) => text.length * (lang === 'en' ? 0.1 : 0.14) + 3;
 async function synth(text: string): Promise<Buffer> {
   for (let attempt = 0; attempt < 8; attempt++) {
     const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, {

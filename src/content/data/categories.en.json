@@ -1,0 +1,42 @@
+{
+  "allah": {
+    "title": "Allah and faith",
+    "short": "Who is our Lord? And how do we know Him?",
+    "description": "Questions about Allah, glory be to Him: how we know Him, why we can't see Him, and whether He hears us and loves us."
+  },
+  "creation": {
+    "title": "Creation and the universe",
+    "short": "Stars, planets and everything around us",
+    "description": "A journey among stars, seeds and mountains to discover the beginning of the universe and the signs of Allah in it."
+  },
+  "prophets": {
+    "title": "Prophets and revelation",
+    "short": "Allah's messages to people",
+    "description": "Why did Allah send the prophets? And who is the last of them?"
+  },
+  "life-death": {
+    "title": "Life and death",
+    "short": "The human journey from the beginning to Paradise",
+    "description": "Questions that need a calm heart: why do we die? What comes after death? Will we meet those we love?"
+  },
+  "good-evil": {
+    "title": "Good, evil and trials",
+    "short": "When something sad happens",
+    "description": "Why do hardships and illnesses happen? And how do we understand them with mercy and calm?"
+  },
+  "qadar": {
+    "title": "Destiny and choice",
+    "short": "What do I choose? And what was written?",
+    "description": "Between what we choose and what we don't: how do we understand Allah's knowledge and our responsibility?"
+  },
+  "worship": {
+    "title": "Worship and our relationship with Allah",
+    "short": "Prayer, du'a and being close to Allah",
+    "description": "Why do we pray and make du'a? And what happens to our du'a?"
+  },
+  "unseen": {
+    "title": "The unseen and the invisible world",
+    "short": "Real things we can't see",
+    "description": "What is the unseen? And who are the angels? We learn what Allah told us, without imagining or exaggerating."
+  }
+}

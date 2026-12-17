@@ -1,64 +1,14 @@
 import type { AgeGroup, Category, CategorySlug, ReviewStatus } from './types';
-import { t } from '../lib/i18n';
+import { lang, t } from '../lib/i18n';
 
-export const categories: Category[] = [
-  {
-    slug: 'allah',
-    title: t('الله والإيمان'),
-    short: t('من هو ربنا؟ وكيف نعرفه؟'),
-    description: t('أسئلة عن الله سبحانه: كيف نعرفه، ولماذا لا نراه، وهل يسمعنا ويحبنا.'),
-    color: '#368F89',
-  },
-  {
-    slug: 'creation',
-    title: t('الخلق والكون'),
-    short: t('النجوم والكواكب وكل ما حولنا'),
-    description: t('رحلة بين النجوم والبذور والجبال لنكتشف بداية الكون وآيات الله فيه.'),
-    color: '#19324D',
-  },
-  {
-    slug: 'prophets',
-    title: t('الأنبياء والوحي'),
-    short: t('رسائل الله إلى الناس'),
-    description: t('لماذا أرسل الله الأنبياء؟ ومن هو خاتمهم؟'),
-    color: '#C99A2E',
-  },
-  {
-    slug: 'life-death',
-    title: t('الحياة والموت'),
-    short: t('رحلة الإنسان من البداية إلى الجنة'),
-    description: t('أسئلة تحتاج قلبًا هادئًا: لماذا نموت؟ وماذا بعد الموت؟ وهل نلتقي بمن نحب؟'),
-    color: '#6B8F71',
-  },
-  {
-    slug: 'good-evil',
-    title: t('الخير والشر والابتلاء'),
-    short: t('حين يحدث ما يحزننا'),
-    description: t('لماذا تحدث المصائب والأمراض؟ وكيف نفهمها برحمة وطمأنينة؟'),
-    color: '#EF927E',
-  },
-  {
-    slug: 'qadar',
-    title: t('القدر والاختيار'),
-    short: t('ماذا أختار؟ وماذا كُتب؟'),
-    description: t('بين ما نختاره وما لا نختاره: كيف نفهم علم الله ومسؤوليتنا؟'),
-    color: '#7A6BB0',
-  },
-  {
-    slug: 'worship',
-    title: t('العبادة والعلاقة بالله'),
-    short: t('الصلاة والدعاء وقربنا من الله'),
-    description: t('لماذا نصلي وندعو؟ وماذا يحدث لدعائنا؟'),
-    color: '#2F7FA8',
-  },
-  {
-    slug: 'unseen',
-    title: t('الغيب والعالم غير المرئي'),
-    short: t('أشياء حقيقية لا نراها'),
-    description: t('ما هو الغيب؟ ومن هم الملائكة؟ نتعلم ما أخبرنا الله به دون تخيّل أو مبالغة.'),
-    color: '#4A5B8C',
-  },
-];
+import catsAr from './data/categories.json';
+import catsEn from './data/categories.en.json';
+
+/** التصنيفات: ملف JSON تحرّره لوحة التحكم (ar) مع ترجمته (en). ترتيب الملف هو ترتيب العرض. */
+export const categories: Category[] = (catsAr as Category[]).map((c) => {
+  const e = (catsEn as Record<string, Partial<Category>>)[c.slug];
+  return lang === 'en' && e ? { ...c, ...e } : c;
+});
 
 export const categoryBySlug = (slug: string): Category | undefined =>
   categories.find((c) => c.slug === slug);

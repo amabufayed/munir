@@ -2,15 +2,8 @@
 
 export type AgeGroup = '4-6' | '7-9' | '10-12' | '12+';
 
-export type CategorySlug =
-  | 'allah'
-  | 'creation'
-  | 'prophets'
-  | 'life-death'
-  | 'good-evil'
-  | 'qadar'
-  | 'worship'
-  | 'unseen';
+/** معرّف التصنيف (يمكن إضافة تصنيفات جديدة من لوحة التحكم) */
+export type CategorySlug = string;
 
 export type ReviewStatus =
   | 'draft' // مسودة

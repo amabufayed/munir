@@ -6,7 +6,7 @@ import { ageGroups, categoryBySlug, reviewStatusInfo } from '../content/categori
 import type { AgeGroup, Question, ReviewStatus } from '../content/types';
 import { actions, useStore } from '../lib/storage';
 import { hasVoice, speak, stopVoice, useVoice } from '../lib/voice';
-import { t } from '../lib/i18n';
+import { lang as pageLang, t } from '../lib/i18n';
 
 /** مُنير مع فقاعة كلام: الطريقة الوحيدة التي «يتحدث» بها مُنير في الموقع */
 export function MunirSays({
@@ -30,7 +30,7 @@ export function MunirSays({
 }) {
   const voice = useVoice();
   const id = useId();
-  const lang = 'ar' as const;
+  const lang = pageLang;
   const available = !!say && voice.ready && say.some((t) => hasVoice(lang, t));
   const playing = voice.playing === id;
   useEffect(() => () => { if (voice.playing === id) stopVoice(); }, [voice.playing, id]);
@@ -174,9 +174,9 @@ export function ListenButton({ text }: { text: string }) {
   const id = useId();
   const playing = voice.playing === id;
   useEffect(() => () => { stopVoice(); }, [text]);
-  if (!voice.ready || !hasVoice('ar', text)) return null;
+  if (!voice.ready || !hasVoice(pageLang, text)) return null;
   return (
-    <button type="button" className={`listen-btn ${playing ? 'is-on' : ''}`} aria-pressed={playing} onClick={() => (playing ? stopVoice() : speak(id, 'ar', [text]))}>
+    <button type="button" className={`listen-btn ${playing ? 'is-on' : ''}`} aria-pressed={playing} onClick={() => (playing ? stopVoice() : speak(id, pageLang, [text]))}>
       <span aria-hidden="true">{playing ? '⏹' : '🔊'}</span> {playing ? t('إيقاف') : t('استمع إلى مُنير')}
     </button>
   );

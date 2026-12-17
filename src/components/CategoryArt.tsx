@@ -18,7 +18,7 @@ function Stars({ pts }: { pts: [number, number, number][] }) {
   );
 }
 
-const scenes: Record<CategorySlug, ReactNode> = {
+const scenes: Record<string, ReactNode> = {
   allah: (
     <g>
       <rect width="160" height="100" fill="#DDEFEC" />
@@ -122,10 +122,21 @@ const scenes: Record<CategorySlug, ReactNode> = {
   ),
 };
 
+/** رسم عام للتصنيفات الجديدة التي تُضاف من لوحة التحكم: سماء هادئة وكتاب مفتوح */
+const generic = (
+  <g>
+    <rect width="160" height="100" fill="#DDEFEC" />
+    <Stars pts={[[24, 20, 1.5], [60, 34, 1.1], [112, 16, 1.4], [138, 44, 1.2]]} />
+    <path d="M80 82 Q58 70 30 74 V54 Q58 50 80 62 Q102 50 130 54 V74 Q102 70 80 82 Z" fill={T} />
+    <path d="M80 62 V82" stroke="#2A736E" strokeWidth="2" />
+    <circle cx="80" cy="40" r="9" fill={Y} className="glow-pulse" />
+  </g>
+);
+
 export default function CategoryArt({ slug, className = '' }: { slug: CategorySlug; className?: string }) {
   return (
     <svg viewBox="0 0 160 100" className={`category-art ${className}`} aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMid slice">
-      {scenes[slug]}
+      {scenes[slug] ?? generic}
     </svg>
   );
 }

@@ -1,12 +1,25 @@
 // يستخرج كل الجمل التي يقولها مُنير بصوته، من المحتوى مباشرة (لا من نسخة يدوية).
 // آية القرآن والحديث لا تدخل هنا أبدًا: التسجيل الآلي قد يخطئ في نطقها، فتبقى نصًّا مكتوبًا.
-import { questions } from '../src/content';
+import { readFileSync } from 'node:fs';
+import { questionsAr } from '../src/content';
+import { applyOverlay } from '../src/content/overlay';
+import { en } from '../src/i18n/en';
+import type { Question } from '../src/content/types';
 import { phrases } from '../src/content/phrases';
 import { normalizeVoiceText, voiceKey } from '../src/lib/voiceKey';
 
 export interface VoiceLine { key: string; text: string; source: string }
 
-export function collectArabicLines(): VoiceLine[] {
+export type VoiceLang = 'ar' | 'en';
+
+/** الأسئلة بلغة معيّنة (الإنجليزية = المحتوى العربي + طبقة الترجمة) */
+export function questionsFor(lang: VoiceLang): Question[] {
+  return lang === 'ar' ? questionsAr : questionsAr.map((q) => applyOverlay(q, JSON.parse(readFileSync(`src/content/en/q/${q.slug}.json`, 'utf8'))));
+}
+
+export function collectLines(lang: VoiceLang = 'ar'): VoiceLine[] {
+  const tr = (s: string) => (lang === 'en' ? en[s] ?? s : s);
+  const questions = questionsFor(lang);
   const out = new Map<string, VoiceLine>();
   const add = (text: string, source: string) => {
     const t = normalizeVoiceText(text);
@@ -15,7 +28,7 @@ export function collectArabicLines(): VoiceLine[] {
     if (!out.has(key)) out.set(key, { key, text: t, source });
   };
   for (const [group, v] of Object.entries(phrases)) {
-    (Array.isArray(v) ? v : [v]).forEach((t, i) => add(t, `phrases.${group}[${i}]`));
+    (Array.isArray(v) ? v : [v]).forEach((t, i) => add(tr(t), `phrases.${group}[${i}]`));
   }
   for (const q of questions) {
     add(q.introduction.munir, `${q.slug}.intro`);
@@ -29,3 +42,6 @@ export function collectArabicLines(): VoiceLine[] {
   }
   return [...out.values()];
 }
+
+/** للتوافق مع الاستدعاءات القديمة */
+export const collectArabicLines = () => collectLines('ar');

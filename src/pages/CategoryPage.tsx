@@ -28,7 +28,7 @@ export default function CategoryPage() {
             <p style={{ margin: 0 }}>{cat.description}</p>
           </div>
           <div className="cat-hero__munir">
-            <Munir pose={poseFor[cat.slug]} size={110} />
+            <Munir pose={(poseFor as Record<string, Parameters<typeof Munir>[0]['pose']>)[cat.slug] ?? 'happy'} size={110} />
           </div>
         </div>
         <div className="grid grid--qs">
