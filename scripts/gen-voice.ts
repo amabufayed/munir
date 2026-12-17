@@ -6,6 +6,7 @@
 import { execFileSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { trimTail } from './trim-tail';
 import { collectLines, type VoiceLang } from './voice-lines';
 
 const MODEL = process.env.GEMINI_TTS_MODEL || 'gemini-3.8-flash-tts';
@@ -93,7 +94,7 @@ async function synth(text: string): Promise<Buffer> {
 
 function pcmToMp3(pcm: Buffer, out: string) {
   // الإخراج PCM 16-bit، 24kHz، أحادي. ffmpeg يحوّله إلى mp3 صغير.
-  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', 'pipe:0', '-codec:a', 'libmp3lame', '-b:a', '48k', out], { input: pcm });
+  execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-f', 's16le', '-ar', '24000', '-ac', '1', '-i', 'pipe:0', '-codec:a', 'libmp3lame', '-b:a', '48k', out], { input: trimTail(pcm).pcm });
 }
 
 let made = 0;
