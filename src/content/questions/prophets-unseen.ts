@@ -6,7 +6,7 @@ export const prophetsUnseenQuestions: Question[] = [
     slug: 'why-did-allah-send-prophets',
     title: 'لماذا أرسل الله الأنبياء؟',
     category: 'prophets',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['الانبياء', 'الرسل', 'النبي', 'لماذا ارسل', 'الرساله', 'الهدايه'],
     introduction: {
       munir: 'تخيل أنك في مدينة كبيرة لا تعرف طرقها. ماذا تحتاج؟ خريطة أو دليلًا يعرف الطريق! هيا نفهم دور الأنبياء.',
@@ -102,7 +102,7 @@ export const prophetsUnseenQuestions: Question[] = [
     slug: 'who-is-the-last-prophet',
     title: 'من هو خاتم الأنبياء؟',
     category: 'prophets',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['خاتم الانبياء', 'محمد', 'اخر نبي', 'النبي محمد', 'الرسول', 'خاتم النبيين'],
     introduction: {
       munir: 'سأحكي لك مثلًا جميلًا ضربه النبي ﷺ عن بيت جميل… ينقصه شيء واحد صغير!',
@@ -142,7 +142,7 @@ export const prophetsUnseenQuestions: Question[] = [
         prompt: 'رتّب هؤلاء الأنبياء حسب زمنهم:',
         items: ['نوح عليه السلام', 'إبراهيم عليه السلام', 'موسى عليه السلام', 'عيسى عليه السلام', 'محمد ﷺ'],
         explain: 'هذا ترتيبهم الزمني، ومحمد ﷺ خاتمهم.',
-        ages: ['7-9', '10-12'],
+        ages: ['7-9', '10-12', '12+'],
       },
       {
         id: 'q14-a3',
@@ -188,7 +188,7 @@ export const prophetsUnseenQuestions: Question[] = [
     slug: 'what-is-the-unseen',
     title: 'ما هو الغيب؟',
     category: 'unseen',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['الغيب', 'عالم الغيب', 'لا نراه', 'الايمان بالغيب', 'المستقبل', 'الجنه'],
     introduction: {
       munir: 'كلمة «الغيب» تبدو غامضة، أليس كذلك؟ لكنها ليست مخيفة أبدًا. تعال نفهمها معًا.',
@@ -236,7 +236,7 @@ export const prophetsUnseenQuestions: Question[] = [
         statement: 'يستطيع بعض الناس معرفة المستقبل بقراءة الفنجان أو النجوم.',
         answer: false,
         explain: 'الغيب لا يعلمه إلا الله، ومن ادّعى ذلك فقد ادّعى ما ليس له.',
-        ages: ['7-9', '10-12'],
+        ages: ['7-9', '10-12', '12+'],
       },
       {
         id: 'q15-a3',
@@ -280,7 +280,7 @@ export const prophetsUnseenQuestions: Question[] = [
     slug: 'are-angels-real',
     title: 'هل الملائكة موجودون؟',
     category: 'unseen',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['الملائكه', 'ملاك', 'جبريل', 'ملك الموت', 'الكرام الكاتبين', 'الحفظه'],
     introduction: {
       munir: 'الملائكة من أجمل ما أخبرنا الله عنه. هل تعرف أن بعضهم يكتب أعمالك الجميلة؟',

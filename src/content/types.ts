@@ -1,6 +1,6 @@
 // أنواع المحتوى التعليمي لمُنير. المحتوى منفصل تمامًا عن مكونات الواجهة.
 
-export type AgeGroup = '4-6' | '7-9' | '10-12';
+export type AgeGroup = '4-6' | '7-9' | '10-12' | '12+';
 
 export type CategorySlug =
   | 'allah'
@@ -107,7 +107,8 @@ export type VisualExperience =
 export interface ParentGuide {
   whyAsk: string;
   whatTheyWant: string;
-  suggestedAnswers: Record<AgeGroup, string>;
+  /** الإجابة لمن هم فوق 12 اختيارية، وإن غابت استُعملت إجابة 10-12 */
+  suggestedAnswers: Record<'4-6' | '7-9' | '10-12', string> & { '12+'?: string };
   deeperExplanation: string;
   analogies: string[];
   followUps: { q: string; a: string }[];

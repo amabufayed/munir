@@ -69,6 +69,7 @@ export const ageGroups: { id: AgeGroup; label: string; short: string; level: 'si
   { id: '4-6', label: 'من 4 إلى 6 سنوات', short: '4–6', level: 'simple', desc: 'نكتشف ونلعب' },
   { id: '7-9', label: 'من 7 إلى 9 سنوات', short: '7–9', level: 'intermediate', desc: 'نفهم ونربط' },
   { id: '10-12', label: 'من 10 إلى 12 سنة', short: '10–12', level: 'advanced', desc: 'نفكر ونتعمق' },
+  { id: '12+', label: 'أكبر من 12 سنة', short: '+12', level: 'advanced', desc: 'نتعمق ونناقش' },
 ];
 
 export const reviewStatusInfo: Record<ReviewStatus, { label: string; desc: string; tone: 'draft' | 'warn' | 'ok' }> = {

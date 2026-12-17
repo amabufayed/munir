@@ -6,7 +6,7 @@ export const creationQuestions: Question[] = [
     slug: 'where-did-universe-come-from',
     title: 'من أين جاء الكون؟',
     category: 'creation',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['الكون', 'بداية الكون', 'الانفجار العظيم', 'السماء', 'الفضاء', 'نشاه الكون'],
     introduction: {
       munir: 'كلما نظرت إلى السماء ليلًا أشعر أن الكون كبير جدًّا جدًّا! هل خطر في بالك يومًا أن تسأل: من أين جاء الكون؟',
@@ -53,7 +53,7 @@ export const creationQuestions: Question[] = [
         prompt: 'رتّب مراحل قصة الكون كما يصفها العلماء:',
         items: ['بداية الكون', 'تكوّن النجوم والمجرات', 'تكوّن الشمس', 'تكوّن الأرض'],
         explain: 'هذا ترتيب مبسط لتاريخ الكون كما يصفه العلماء.',
-        ages: ['7-9', '10-12'],
+        ages: ['7-9', '10-12', '12+'],
       },
       {
         id: 'q08-a3',
@@ -98,7 +98,7 @@ export const creationQuestions: Question[] = [
     slug: 'how-did-allah-create-universe',
     title: 'كيف خلق الله الكون؟',
     category: 'creation',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['كيف خلق', 'كن فيكون', 'ستة ايام', 'خلق السماوات', 'قدرة', 'الجاذبية', 'قوانين الكون'],
     introduction: {
       munir: 'أنا حين أصنع مجسمًا من الورق أحتاج إلى مقص وغراء ووقت طويل! فكيف خلق الله هذا الكون الضخم؟',
@@ -144,7 +144,7 @@ export const creationQuestions: Question[] = [
         statement: 'العلماء اخترعوا قانون الجاذبية.',
         answer: false,
         explain: 'العلماء اكتشفوا الجاذبية ووصفوها، والله هو الذي خلقها.',
-        ages: ['7-9', '10-12'],
+        ages: ['7-9', '10-12', '12+'],
       },
       {
         id: 'q09-a3',
@@ -190,7 +190,7 @@ export const creationQuestions: Question[] = [
     slug: 'who-created-stars',
     title: 'من خلق النجوم والكواكب؟',
     category: 'creation',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['النجوم', 'الكواكب', 'الشمس', 'القمر', 'المجموعه الشمسيه', 'الفضاء', 'الارض'],
     introduction: {
       munir: 'أحضرت عدستي المكبرة… لكنها لا تكفي للنجوم! تعال نركب سفينة الخيال ونزور المجموعة الشمسية.',
@@ -234,7 +234,7 @@ export const creationQuestions: Question[] = [
         options: ['الأرض', 'المشتري', 'عطارد'],
         answer: 1,
         explain: 'المشتري أكبر الكواكب.',
-        ages: ['7-9', '10-12'],
+        ages: ['7-9', '10-12', '12+'],
       },
       {
         id: 'q10-a3',
@@ -279,7 +279,7 @@ export const creationQuestions: Question[] = [
     slug: 'why-did-allah-create-us',
     title: 'لماذا خلقنا الله؟',
     category: 'creation',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['لماذا خلقنا', 'الغايه', 'الهدف من الحياه', 'العباده', 'سبب وجودنا', 'خليفه'],
     introduction: {
       munir: 'هذا سؤال كبير جدًّا، وأحب الأسئلة الكبيرة! لماذا نحن هنا؟',
@@ -338,7 +338,7 @@ export const creationQuestions: Question[] = [
           { left: '﴿ليبلوكم أيكم أحسن عملا﴾', right: 'لنختبر ونعمل أحسن الأعمال' },
           { left: '﴿إني جاعل في الأرض خليفة﴾', right: 'لنعمّر الأرض' },
         ],
-        ages: ['10-12'],
+        ages: ['10-12', '12+'],
       },
     ],
     reflectionQuestion: 'ما العمل الصغير الذي ستفعله غدًا وتنوي به أن يحبك الله؟',
@@ -376,7 +376,7 @@ export const creationQuestions: Question[] = [
     slug: 'signs-of-allah-power',
     title: 'كيف نعرف قدرة الله من مخلوقاته؟',
     category: 'creation',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['قدره الله', 'ايات الله', 'المخلوقات', 'الطبيعه', 'البذره', 'النحل', 'الابل', 'الجبال'],
     introduction: {
       munir: 'أخرجت عدستي المكبرة! في كل شيء صغير حولنا عجائب كبيرة. هيا نصير مستكشفين.',

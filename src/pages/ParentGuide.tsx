@@ -99,7 +99,7 @@ export default function ParentGuidePage() {
                 </button>
               ))}
             </div>
-            <blockquote className="pg-answer" role="tabpanel">{g.suggestedAnswers[activeAge]}</blockquote>
+            <blockquote className="pg-answer" role="tabpanel">{g.suggestedAnswers[activeAge] ?? g.suggestedAnswers['10-12']}</blockquote>
           </Section>
 
           <Section id="deeper" num={3} title="الشرح الأعمق للوالدين، مع أمثلة وتشبيهات">

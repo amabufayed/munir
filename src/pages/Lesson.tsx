@@ -40,7 +40,7 @@ function LessonBody({ slug }: { slug: string }) {
   const q = questionBySlug(slug)!;
   const cat = categoryBySlug(q.category)!;
   const { age, activitiesSolved, completed, reflections } = useStore();
-  const defaultLevel: Level = age === '10-12' ? 'advanced' : age === '7-9' ? 'intermediate' : 'simple';
+  const defaultLevel: Level = (age === '10-12' || age === '12+') ? 'advanced' : age === '7-9' ? 'intermediate' : 'simple';
   const [level, setLevel] = useState<Level>(defaultLevel);
   const [thought, setThought] = useState<number | null>(null);
   const [showOthers, setShowOthers] = useState(false);

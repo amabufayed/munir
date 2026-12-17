@@ -6,7 +6,7 @@ export const lifeQadarQuestions: Question[] = [
     slug: 'why-do-we-die',
     title: 'لماذا نموت؟',
     category: 'life-death',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['الموت', 'نموت', 'ليش نموت', 'مات', 'وفاه', 'فقدان', 'جدي مات'],
     introduction: {
       munir: 'هذا سؤال يحتاج قلبًا هادئًا. ربما سألته لأنك فقدت شخصًا تحبه، أو لأنك تفكر فقط. في الحالتين، سؤالك مهم، وأنا هنا معك.',
@@ -53,7 +53,7 @@ export const lifeQadarQuestions: Question[] = [
         prompt: 'رتّب محطات رحلة الإنسان:',
         items: ['الحياة الدنيا', 'الموت', 'يوم القيامة', 'الجنة للمؤمنين'],
         explain: 'هذه رحلة الإنسان كما أخبرنا الله.',
-        ages: ['7-9', '10-12'],
+        ages: ['7-9', '10-12', '12+'],
       },
       {
         id: 'q17-a3',
@@ -103,7 +103,7 @@ export const lifeQadarQuestions: Question[] = [
     slug: 'what-happens-after-death',
     title: 'ماذا يحدث بعد الموت؟',
     category: 'life-death',
-    ageGroups: ['7-9', '10-12'],
+    ageGroups: ['7-9', '10-12', '12+'],
     keywords: ['بعد الموت', 'القبر', 'البرزخ', 'البعث', 'يوم القيامه', 'الاخره', 'الروح'],
     introduction: {
       munir: 'هذا سؤال عن الغيب، لذلك لن نتخيل شيئًا من عندنا. سنتعلم فقط مما أخبرنا الله ورسوله ﷺ.',
@@ -195,7 +195,7 @@ export const lifeQadarQuestions: Question[] = [
     slug: 'will-we-meet-loved-ones',
     title: 'هل سنلتقي بمن نحب في الجنة؟',
     category: 'life-death',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['نلتقي', 'الجنه', 'من نحب', 'اهلي', 'اشتقت', 'لقاء', 'الاحبه'],
     introduction: {
       munir: 'أعرف أن الاشتياق لمن نحب يؤلم القلب. لكن عندي لك أخبارًا جميلة من القرآن!',
@@ -291,7 +291,7 @@ export const lifeQadarQuestions: Question[] = [
     slug: 'choice-or-destiny',
     title: 'هل نحن مخيرون أم مسيرون؟',
     category: 'qadar',
-    ageGroups: ['7-9', '10-12'],
+    ageGroups: ['7-9', '10-12', '12+'],
     keywords: ['مخير', 'مسير', 'القدر', 'الاختيار', 'الحريه', 'مكتوب', 'الاراده'],
     introduction: {
       munir: 'أحيانًا أسمع أحدهم يقول: «كل شيء مكتوب، فلماذا أتعب؟». هل هذا صحيح؟ تعال نفكر معًا!',
@@ -348,7 +348,7 @@ export const lifeQadarQuestions: Question[] = [
         statement: 'مشيئتنا حقيقية، لكنها لا تخرج عن مشيئة الله.',
         answer: true,
         explain: '﴿وما تشاؤون إلا أن يشاء الله رب العالمين﴾.',
-        ages: ['10-12'],
+        ages: ['10-12', '12+'],
       },
     ],
     reflectionQuestion: 'ما الاختيار الجميل الذي ستختاره غدًا؟',
@@ -384,7 +384,7 @@ export const lifeQadarQuestions: Question[] = [
     slug: 'if-allah-knows-future',
     title: 'إذا كان الله يعلم المستقبل، فلماذا نحاسب على أعمالنا؟',
     category: 'qadar',
-    ageGroups: ['7-9', '10-12'],
+    ageGroups: ['7-9', '10-12', '12+'],
     keywords: ['علم الله', 'المستقبل', 'الحساب', 'القدر', 'مكتوب', 'اللوح المحفوظ'],
     introduction: {
       munir: 'هذا من الأسئلة التي تحتاج عقلًا يفكر بهدوء، وأنا أحب هذا النوع من الأسئلة! هيا نخوض تجربة الاختيارات.',

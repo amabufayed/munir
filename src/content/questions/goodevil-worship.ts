@@ -6,7 +6,7 @@ export const goodEvilWorshipQuestions: Question[] = [
     slug: 'why-wars-and-disasters',
     title: 'لماذا تحدث الحروب والمصائب؟',
     category: 'good-evil',
-    ageGroups: ['7-9', '10-12'],
+    ageGroups: ['7-9', '10-12', '12+'],
     keywords: ['الحروب', 'الحرب', 'المصائب', 'الظلم', 'الزلازل', 'الكوارث', 'غزه', 'الاطفال المظلومين'],
     introduction: {
       munir: 'حين أرى أخبار الحروب أشعر بالحزن، وربما تشعر بذلك أنت أيضًا. مشاعرك مهمة، وسؤالك مهم. تعال نتحدث بهدوء.',
@@ -104,7 +104,7 @@ export const goodEvilWorshipQuestions: Question[] = [
     slug: 'why-do-children-get-sick',
     title: 'لماذا يمرض الأطفال؟',
     category: 'good-evil',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['المرض', 'مريض', 'الاطفال', 'الجراثيم', 'الدواء', 'المستشفى', 'الالم'],
     introduction: {
       munir: 'أنا مرضت مرة بالزكام، وكان أنفي أحمر مثل الطماطم! المرض ليس لطيفًا، لكن تعال نفهمه.',
@@ -208,7 +208,7 @@ export const goodEvilWorshipQuestions: Question[] = [
     slug: 'why-are-not-all-duas-answered',
     title: 'لماذا لا تتحقق جميع أدعيتنا؟',
     category: 'good-evil',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['الدعاء', 'استجابه', 'لم يستجب', 'دعيت', 'ما تحقق', 'امنيه'],
     introduction: {
       munir: 'مرة دعوت الله أن يأتي يوم ثلجي لألعب… ولم يأتِ! فهل يعني ذلك أن الله لم يسمعني؟',
@@ -304,7 +304,7 @@ export const goodEvilWorshipQuestions: Question[] = [
     slug: 'is-everything-punishment',
     title: 'هل كل ما يحدث لنا عقوبة من الله؟',
     category: 'good-evil',
-    ageGroups: ['7-9', '10-12'],
+    ageGroups: ['7-9', '10-12', '12+'],
     keywords: ['عقوبه', 'عقاب', 'ابتلاء', 'امتحان', 'مصيبه', 'غضب الله', 'ذنب'],
     introduction: {
       munir: 'سمعت مرة أحدهم يقول لطفل: «انكسرت لعبتك لأنك سيئ!». هل هذا صحيح؟ تعال نفكر جيدًا.',
@@ -361,7 +361,7 @@ export const goodEvilWorshipQuestions: Question[] = [
         prompt: 'رتّب ماذا يفعل المؤمن حين تصيبه مصيبة:',
         items: ['يقول: إنا لله وإنا إليه راجعون', 'يصبر ولا يتسخط', 'يدعو الله ويأخذ بالأسباب', 'يحسن الظن بالله'],
         explain: 'هذه خطوات تجعل المصيبة خيرًا للمؤمن بإذن الله.',
-        ages: ['10-12'],
+        ages: ['10-12', '12+'],
       },
     ],
     reflectionQuestion: 'تذكّر موقفًا صعبًا مررت به. ماذا تعلمت منه؟',
@@ -396,7 +396,7 @@ export const goodEvilWorshipQuestions: Question[] = [
     slug: 'why-do-we-pray',
     title: 'لماذا نصلي؟',
     category: 'worship',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['الصلاه', 'نصلي', 'الصلوات الخمس', 'الفجر', 'المسجد', 'الوضوء'],
     introduction: {
       munir: 'الصلاة موعدي الجميل مع الله خمس مرات كل يوم! هل تعرف لماذا نصلي؟',
@@ -486,7 +486,7 @@ export const goodEvilWorshipQuestions: Question[] = [
     slug: 'why-do-we-need-dua',
     title: 'لماذا نحتاج إلى الدعاء؟',
     category: 'worship',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['الدعاء', 'ندعو', 'نطلب من الله', 'اداب الدعاء', 'العباده'],
     introduction: {
       munir: 'هل تعرف أن الله يحب أن نطلب منه؟ الناس يتضايقون إذا طلبنا منهم كثيرًا، لكن الله يحب ذلك!',
@@ -550,7 +550,7 @@ export const goodEvilWorshipQuestions: Question[] = [
         prompt: 'رتّب آداب الدعاء:',
         items: ['أحمد الله', 'أصلي على النبي ﷺ', 'أطلب ما أحتاج بقلب حاضر', 'أوقن أن الله يسمعني'],
         explain: 'من آداب الدعاء أن نبدأ بحمد الله والصلاة على النبي ﷺ.',
-        ages: ['7-9', '10-12'],
+        ages: ['7-9', '10-12', '12+'],
       },
       {
         id: 'q27-a3',
@@ -596,7 +596,7 @@ export const goodEvilWorshipQuestions: Question[] = [
     slug: 'why-dont-i-see-dua-effect',
     title: 'لماذا لا أرى أثر دعائي مباشرة؟',
     category: 'worship',
-    ageGroups: ['4-6', '7-9', '10-12'],
+    ageGroups: ['4-6', '7-9', '10-12', '12+'],
     keywords: ['اثر الدعاء', 'الاستعجال', 'الصبر', 'متى يستجاب', 'دعوت ولم', 'تاخر'],
     introduction: {
       munir: 'زرعت مرة بذرة، وكنت أحفر التراب كل ساعة لأرى هل نبتت! هل تظن أن هذا ساعدها؟',
