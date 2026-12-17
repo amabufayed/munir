@@ -1,63 +1,126 @@
 {
- "title": "Why aren't all our du'as answered?",
- "keywords": ["du'a", "answer", "not answered", "i made du'a", "didn't happen", "wish"],
- "introduction": {
-  "munir": "Once I asked Allah for a snowy day so I could play… and it didn't come! Does that mean Allah didn't hear me?",
-  "warmUp": "The Prophet ﷺ told us that a du'a has three results, all of them lovely!",
-  "thinkFirst": {
-   "prompt": "If a small child asks his mother to let him play with a sharp knife, does she give it to him?",
-   "options": ["No, because she loves him and knows what harms him", "Yes, because he asked", "I don't know"],
-   "reply": "Well done! Sometimes refusing is mercy. And Allah is more merciful to us than our mothers."
-  }
- },
- "simpleAnswer": "Allah hears every du'a, and answers it in the best way: either He gives you what you asked for, or He keeps something bad away from you, or He saves a lovely gift for you in Paradise. So your du'a is never lost.",
- "intermediateAnswer": "The Prophet ﷺ told us that when a Muslim makes a du'a with no sin and no breaking of family ties in it, Allah gives him one of three things: either He hastens his du'a for him, or He stores it for him in the Hereafter, or He keeps away from him an evil like it. And we don't always know what is good for us, as Allah said: “And perhaps you hate a thing and it is good for you.” Allah knows best what benefits us and the right time.",
- "advancedAnswer": "Response in Islam is wider than “the exact request coming true”. Du'a is an act of worship in itself for which the one who makes it is rewarded, and it has three forms of response, as in the hadith. And response has causes and etiquette: sincerity, a present heart, lawful earnings, not being impatient, and asking for good. Allah may delay the response for a wisdom: so that the servant grows closer and more humble, or because the right time has not come. So a request not coming true is not evidence that He did not hear, or that He does not love.",
- "visualExperience": {
-  "title": "The three doors of the answer to a du'a",
-  "hint": "Every sincere du'a passes through one of these doors. Open them!",
-  "cards": [
-   {"front": "The first door", "back": "Allah gives you what you asked for in this world."},
-   {"front": "The second door", "back": "Allah keeps away from you an evil that was going to strike you, and you don't know it!"},
-   {"front": "The third door", "back": "Allah stores your du'a for you as a gift and reward in the Hereafter."}
-  ]
- },
- "examples": [
-  {"title": "Sweets before bed", "text": "Your mum keeps sweets from you before bed because she loves your teeth. Refusal is sometimes love."},
-  {"title": "The seed", "text": "A seed doesn't become a tree in a single day. Some answers take time."}
- ],
- "activities": [
-  {"prompt": "Match each door with what happens in it:", "pairs": [{"left": "Hastening", "right": "I get what I asked for"}, {"left": "Keeping away", "right": "Allah keeps an evil away from me"}, {"left": "Storing", "right": "A reward awaits me in the Hereafter"}]},
-  {"statement": "If my du'a doesn't come true, that means Allah didn't hear me.", "explain": "Allah hears every du'a, and answers it in the best way."},
-  {"question": "Why does a mother stop her small child from playing with a knife even though he asked?", "options": ["Because she doesn't love him", "Because she loves him and knows it would harm him", "For no reason"], "explain": "In the same way, Allah may keep something from us because He knows it would harm us."}
- ],
- "reflectionQuestion": "Remember something that didn't happen as you wanted, and later you discovered there was good in it. Has that happened to you?",
- "parentGuide": {
-  "whyAsk": "The child made du'a for something (a cure for his grandfather, success, a toy) and it didn't come true, so he feels disappointed or doubts the value of du'a.",
-  "whatTheyWant": "To be reassured that Allah hears him and loves him, and that du'a is not without benefit.",
-  "suggestedAnswers": {
-   "4-6": "Allah heard you, and He gives you the best: either what you asked for, or He keeps something bad away from you, or He saves a gift for you in Paradise.",
-   "7-9": "The Prophet ﷺ told us that du'a has three results, all of them good. And Allah knows what benefits us better than we do.",
-   "10-12": "Du'a is a rewarded act of worship, and response is wider than the request coming true. It has causes and etiquette, and the delay may be for a wisdom."
+  "title": "Why aren't all our du'as answered?",
+  "keywords": [
+    "du'a",
+    "answer",
+    "not answered",
+    "i made du'a",
+    "didn't happen",
+    "wish"
+  ],
+  "introduction": {
+    "munir": "Once I asked Allah for a snowy day so I could play… and it didn't come! Does that mean Allah didn't hear me?",
+    "warmUp": "The Prophet ﷺ told us that a du'a has three results, all of them lovely!",
+    "thinkFirst": {
+      "prompt": "If a small child asks his mother to let him play with a sharp knife, does she give it to him?",
+      "options": [
+        "No, because she loves him and knows what harms him",
+        "Yes, because he asked",
+        "I don't know"
+      ],
+      "reply": "Well done! Sometimes refusing is mercy. And Allah is more merciful to us than our mothers."
+    }
   },
-  "deeperExplanation": "The hadith of the three was reported by Imam Ahmad and others from the hadith of Abu Sa'id al-Khudri, may Allah be pleased with him, and a number of scholars graded it authentic. It is useful to share with the child a personal experience of a du'a that did not come true and then the good in it not coming true became clear, without exaggeration or invention.",
-  "analogies": [
-   "The mother and the knife.",
-   "The seed that needs time."
+  "simpleAnswer": "Allah hears every du'a, and answers it in the best way: either He gives you what you asked for, or He keeps something bad away from you, or He saves a lovely gift for you in Paradise. So your du'a is never lost.",
+  "intermediateAnswer": "The Prophet ﷺ told us that when a Muslim makes a du'a with no sin and no breaking of family ties in it, Allah gives him one of three things: either He hastens his du'a for him, or He stores it for him in the Hereafter, or He keeps away from him an evil like it. And we don't always know what is good for us, as Allah said: “And perhaps you hate a thing and it is good for you.” Allah knows best what benefits us and the right time.",
+  "advancedAnswer": "Response in Islam is wider than “the exact request coming true”. Du'a is an act of worship in itself for which the one who makes it is rewarded, and it has three forms of response, as in the hadith. And response has causes and etiquette: sincerity, a present heart, lawful earnings, not being impatient, and asking for good. Allah may delay the response for a wisdom: so that the servant grows closer and more humble, or because the right time has not come. So a request not coming true is not evidence that He did not hear, or that He does not love.",
+  "visualExperience": {
+    "title": "The three doors of the answer to a du'a",
+    "hint": "Every sincere du'a passes through one of these doors. Open them!",
+    "cards": [
+      {
+        "front": "The first door",
+        "back": "Allah gives you what you asked for in this world."
+      },
+      {
+        "front": "The second door",
+        "back": "Allah keeps away from you an evil that was going to strike you, and you don't know it!"
+      },
+      {
+        "front": "The third door",
+        "back": "Allah stores your du'a for you as a gift and reward in the Hereafter."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "title": "Sweets before bed",
+      "text": "Your mum keeps sweets from you before bed because she loves your teeth. Refusal is sometimes love."
+    },
+    {
+      "title": "The seed",
+      "text": "A seed doesn't become a tree in a single day. Some answers take time."
+    }
   ],
-  "followUps": [
-   {"q": "I prayed for my grandfather to be cured and he died, why?", "a": "Allah heard your du'a, and your reward is kept, and perhaps Allah eased things for your grandfather or prepared good for him. All people die when their appointed time ends, and your du'a for him now benefits him."}
+  "activities": [
+    {
+      "prompt": "Match each door with what happens in it:",
+      "pairs": [
+        {
+          "left": "Hastening",
+          "right": "I get what I asked for"
+        },
+        {
+          "left": "Keeping away",
+          "right": "Allah keeps an evil away from me"
+        },
+        {
+          "left": "Storing",
+          "right": "A reward awaits me in the Hereafter"
+        }
+      ]
+    },
+    {
+      "statement": "If my du'a doesn't come true, that means Allah didn't hear me.",
+      "explain": "Allah hears every du'a, and answers it in the best way."
+    },
+    {
+      "question": "Why does a mother stop her small child from playing with a knife even though he asked?",
+      "options": [
+        "Because she doesn't love him",
+        "Because she loves him and knows it would harm him",
+        "For no reason"
+      ],
+      "explain": "In the same way, Allah may keep something from us because He knows it would harm us."
+    }
   ],
-  "avoid": [
-   "“Allah didn't respond because you weren't good.”",
-   "Promising that every du'a will come true as asked."
-  ],
-  "extraResources": [
-   "The explanation of the hadith of Abu Sa'id on du'a in the books of hadith commentary, and “ad-Da' wa ad-Dawa'” by Ibn al-Qayyim (for parents)."
+  "reflectionQuestion": "Remember something that didn't happen as you wanted, and later you discovered there was good in it. Has that happened to you?",
+  "parentGuide": {
+    "whyAsk": "The child made du'a for something (a cure for his grandfather, success, a toy) and it didn't come true, so he feels disappointed or doubts the value of du'a.",
+    "whatTheyWant": "To be reassured that Allah hears him and loves him, and that du'a is not without benefit.",
+    "suggestedAnswers": {
+      "4-6": "Allah heard you, and He gives you the best: either what you asked for, or He keeps something bad away from you, or He saves a gift for you in Paradise.",
+      "7-9": "The Prophet ﷺ told us that du'a has three results, all of them good. And Allah knows what benefits us better than we do.",
+      "10-12": "Du'a is a rewarded act of worship, and response is wider than the request coming true. It has causes and etiquette, and the delay may be for a wisdom."
+    },
+    "deeperExplanation": "The hadith of the three was reported by Imam Ahmad and others from the hadith of Abu Sa'id al-Khudri, may Allah be pleased with him, and a number of scholars graded it authentic. It is useful to share with the child a personal experience of a du'a that did not come true and then the good in it not coming true became clear, without exaggeration or invention.",
+    "analogies": [
+      "The mother and the knife.",
+      "The seed that needs time."
+    ],
+    "followUps": [
+      {
+        "q": "I prayed for my grandfather to be cured and he died, why?",
+        "a": "Allah heard your du'a, and your reward is kept, and perhaps Allah eased things for your grandfather or prepared good for him. All people die when their appointed time ends, and your du'a for him now benefits him."
+      }
+    ],
+    "avoid": [
+      "“Allah didn't respond because you weren't good.”",
+      "Promising that every du'a will come true as asked."
+    ],
+    "extraResources": [
+      "The explanation of the hadith of Abu Sa'id on du'a in the books of hadith commentary, and “ad-Da' wa ad-Dawa'” by Ibn al-Qayyim (for parents)."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“No Muslim makes a du'a that has no sin and no breaking of family ties in it except that Allah gives him one of three things: either He hastens his du'a for him, or He stores it for him in the Hereafter, or He keeps away from him an evil like it.”",
+      "source": "Musnad of Imam Ahmad, from the hadith of Abu Sa'id al-Khudri, may Allah be pleased with him, and al-Albani graded it authentic",
+      "note": "Check the hadith number in the approved edition of the Musnad."
+    },
+    {
+      "translation": "“But perhaps you hate a thing and it is good for you; and perhaps you love a thing and it is bad for you. And Allah knows, while you know not.”",
+      "source": "Surat al-Baqarah, verse 216"
+    }
   ]
- },
- "references": [
-  {"translation": "“No Muslim makes a du'a that has no sin and no breaking of family ties in it except that Allah gives him one of three things: either He hastens his du'a for him, or He stores it for him in the Hereafter, or He keeps away from him an evil like it.”", "source": "Musnad of Imam Ahmad, from the hadith of Abu Sa'id al-Khudri, may Allah be pleased with him, and al-Albani graded it authentic", "note": "Check the hadith number in the approved edition of the Musnad."},
-  {"translation": "“But perhaps you hate a thing and it is good for you; and perhaps you love a thing and it is bad for you. And Allah knows, while you know not.”", "source": "Surat al-Baqarah, verse 216"}
- ]
 }

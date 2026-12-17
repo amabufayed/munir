@@ -1,5 +1,7 @@
 // يقرأ ملفات JSON للأسئلة (العربية) وطبقة الترجمة الإنجليزية.
 // في Vite (المتصفح والبناء) تُحلّ بـ import.meta.glob؛ وفي Node (سكربتات الفحص والبناء) تُقرأ من القرص.
+import { lang } from '../../lib/i18n';
+
 type Files = Record<string, unknown>;
 
 function fromDisk(dir: string): Files {
@@ -19,15 +21,21 @@ function fromGlob(mods: Record<string, unknown>): Files {
   return out;
 }
 
-function load(): { questions: Files; en: Files } {
+/** الترجمة الإنجليزية تُحمَّل عند الحاجة فقط (لا تثقل الصفحات العربية) */
+async function fromLazyGlob(mods: Record<string, () => Promise<unknown>>): Promise<Files> {
+  const out: Files = {};
+  await Promise.all(Object.entries(mods).map(async ([p, load]) => { out[p.split('/').pop()!.replace(/\.json$/, '')] = await load(); }));
+  return out;
+}
+
+async function load(): Promise<{ questions: Files; en: Files }> {
   try {
-    return {
-      questions: fromGlob(import.meta.glob('./questions/*.json', { eager: true, import: 'default' })),
-      en: fromGlob(import.meta.glob('../en/q/*.json', { eager: true, import: 'default' })),
-    };
+    const questions = fromGlob(import.meta.glob('./questions/*.json', { eager: true, import: 'default' }));
+    const en = lang === 'en' ? await fromLazyGlob(import.meta.glob('../en/q/*.json', { import: 'default' })) : {};
+    return { questions, en };
   } catch {
     return { questions: fromDisk('./questions/'), en: fromDisk('../en/q/') };
   }
 }
 
-export const files = load();
+export const files = await load();

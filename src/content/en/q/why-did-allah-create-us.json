@@ -1,71 +1,160 @@
 {
- "title": "Why did Allah create us?",
- "keywords": ["why created us", "purpose", "purpose of life", "worship", "reason for our existence", "vicegerent"],
- "introduction": {
-  "munir": "This is a very big question, and I love big questions! Why are we here?",
-  "warmUp": "Everything that is made has a purpose: the pen is for writing, and the chair is for sitting. So what is our purpose?",
-  "thinkFirst": {
-   "prompt": "What do you think Allah loves us to do in our lives?",
-   "options": ["To know Him, worship Him and do good", "To just play", "Nothing in particular"],
-   "reply": "Come, let's discover how many things in your day can become worship!"
-  }
- },
- "simpleAnswer": "Allah created us to know Him, love Him and worship Him, and to do good and look after the Earth. And if we do that, He admits us to Paradise.",
- "intermediateAnswer": "Allah said: “And I did not create the jinn and mankind except to worship Me.” Worship is not only prayer, but every deed that Allah loves when you do it seeking His pleasure: helping your mum, being truthful, studying, and removing something harmful from the road. Allah also made us successors on the Earth, to look after it and protect it. And Allah does not need our worship; we are the ones who benefit from it.",
- "advancedAnswer": "The texts bring together the purpose of creation in complementary meanings: worship in its all-encompassing sense, “except to worship Me”; the test to show the best of deeds, “that He may test you as to which of you is best in deed”; and vicegerency and the building of the Earth, “Indeed, I will make upon the earth a successor.” Allah is free of need of His servants; the benefit of worship returns to the human being, as calm, guidance and a sound life and afterlife. From here life gets meaning: every day is a chance for a lovely deed that is written for you.",
- "visualExperience": {
-  "title": "The worship lab: is this worship?",
-  "bins": ["Can be worship", "Not worship"],
-  "items": [
-   {"label": "I pray the Dhuhr prayer", "why": "Prayer is among the greatest acts of worship."},
-   {"label": "I help my mum tidy the house, intending to please Allah", "why": "Being dutiful to parents is worship."},
-   {"label": "I lie to get out of trouble", "why": "Allah does not love lying."},
-   {"label": "I study my lessons so that I can benefit people", "why": "Seeking knowledge with a good intention is worship."},
-   {"label": "I smile at my friend", "why": "A smile is charity, as the Prophet ﷺ taught us."},
-   {"label": "I make fun of a classmate", "why": "Mockery hurts hearts, and Allah does not love it."}
-  ]
- },
- "examples": [
-  {"title": "A smile", "text": "The Prophet ﷺ said: “Your smiling in the face of your brother is charity.”"},
-  {"title": "Planting a tree", "text": "Looking after the Earth and caring for it is part of the task of the human being, the successor."},
-  {"title": "Being dutiful to parents", "text": "Helping your parents is worship that Allah loves."}
- ],
- "activities": [
-  {"question": "Is worship only prayer?", "options": ["Yes, only prayer", "No, every good deed with a good intention is worship", "Worship is only for grown-ups"], "explain": "Worship is broad: everything Allah loves of words and deeds."},
-  {"statement": "Allah needs our worship.", "explain": "Allah is free of need of everything, and we are the ones who benefit from worship."},
-  {"prompt": "Match the verse with its meaning:", "pairs": [{"left": "“except to worship Me”", "right": "To worship Allah"}, {"left": "“that He may test you as to which of you is best in deed”", "right": "To be tested and do the best deeds"}, {"left": "“Indeed, I will make upon the earth a successor”", "right": "To build the Earth"}]}
- ],
- "reflectionQuestion": "What small deed will you do tomorrow, intending that Allah love you for it?",
- "parentGuide": {
-  "whyAsk": "The child begins to look for meaning in what he does, and may also ask when he feels bored or is asked to do what he doesn't like.",
-  "whatTheyWant": "He wants a meaning for his life, and wants to know what is asked of him in a way he is able to do.",
-  "suggestedAnswers": {
-   "4-6": "Allah created us to know Him, love Him, worship Him and do good, and then He admits us to Paradise.",
-   "7-9": "To worship Allah, and worship is every lovely deed that Allah loves when we intend it for Him: prayer, honesty and helping people.",
-   "10-12": "Worship in its all-encompassing sense, the test to show the best deed, and the building of the Earth. Allah is free of need of us, and worship is for our own benefit."
+  "title": "Why did Allah create us?",
+  "keywords": [
+    "why created us",
+    "purpose",
+    "purpose of life",
+    "worship",
+    "reason for our existence",
+    "vicegerent"
+  ],
+  "introduction": {
+    "munir": "This is a very big question, and I love big questions! Why are we here?",
+    "warmUp": "Everything that is made has a purpose: the pen is for writing, and the chair is for sitting. So what is our purpose?",
+    "thinkFirst": {
+      "prompt": "What do you think Allah loves us to do in our lives?",
+      "options": [
+        "To know Him, worship Him and do good",
+        "To just play",
+        "Nothing in particular"
+      ],
+      "reply": "Come, let's discover how many things in your day can become worship!"
+    }
   },
-  "deeperExplanation": "The well-known definition of worship by Ibn Taymiyyah is: “a comprehensive name for everything Allah loves and is pleased with, of inner and outer words and deeds.” This definition gives the child a broad, positive picture, and takes religion out of being a “list of prohibitions” and into being “opportunities for good”.",
-  "analogies": [
-   "Everything made has a purpose, and the human being was created for a great purpose."
+  "simpleAnswer": "Allah created us to know Him, love Him and worship Him, and to do good and look after the Earth. And if we do that, He admits us to Paradise.",
+  "intermediateAnswer": "Allah said: “And I did not create the jinn and mankind except to worship Me.” Worship is not only prayer, but every deed that Allah loves when you do it seeking His pleasure: helping your mum, being truthful, studying, and removing something harmful from the road. Allah also made us successors on the Earth, to look after it and protect it. And Allah does not need our worship; we are the ones who benefit from it.",
+  "advancedAnswer": "The texts bring together the purpose of creation in complementary meanings: worship in its all-encompassing sense, “except to worship Me”; the test to show the best of deeds, “that He may test you as to which of you is best in deed”; and vicegerency and the building of the Earth, “Indeed, I will make upon the earth a successor.” Allah is free of need of His servants; the benefit of worship returns to the human being, as calm, guidance and a sound life and afterlife. From here life gets meaning: every day is a chance for a lovely deed that is written for you.",
+  "visualExperience": {
+    "title": "The worship lab: is this worship?",
+    "bins": [
+      "Can be worship",
+      "Not worship"
+    ],
+    "items": [
+      {
+        "label": "I pray the Dhuhr prayer",
+        "why": "Prayer is among the greatest acts of worship."
+      },
+      {
+        "label": "I help my mum tidy the house, intending to please Allah",
+        "why": "Being dutiful to parents is worship."
+      },
+      {
+        "label": "I lie to get out of trouble",
+        "why": "Allah does not love lying."
+      },
+      {
+        "label": "I study my lessons so that I can benefit people",
+        "why": "Seeking knowledge with a good intention is worship."
+      },
+      {
+        "label": "I smile at my friend",
+        "why": "A smile is charity, as the Prophet ﷺ taught us."
+      },
+      {
+        "label": "I make fun of a classmate",
+        "why": "Mockery hurts hearts, and Allah does not love it."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "title": "A smile",
+      "text": "The Prophet ﷺ said: “Your smiling in the face of your brother is charity.”"
+    },
+    {
+      "title": "Planting a tree",
+      "text": "Looking after the Earth and caring for it is part of the task of the human being, the successor."
+    },
+    {
+      "title": "Being dutiful to parents",
+      "text": "Helping your parents is worship that Allah loves."
+    }
   ],
-  "followUps": [
-   {"q": "If Allah is free of need of us, why does He command us to worship?", "a": "Because worship benefits us: it calms our hearts, improves our character, and takes us to Paradise."},
-   {"q": "Is playing forbidden?", "a": "No, permissible play is one of a child's needs, and there can be a lot of good in it."}
+  "activities": [
+    {
+      "question": "Is worship only prayer?",
+      "options": [
+        "Yes, only prayer",
+        "No, every good deed with a good intention is worship",
+        "Worship is only for grown-ups"
+      ],
+      "explain": "Worship is broad: everything Allah loves of words and deeds."
+    },
+    {
+      "statement": "Allah needs our worship.",
+      "explain": "Allah is free of need of everything, and we are the ones who benefit from worship."
+    },
+    {
+      "prompt": "Match the verse with its meaning:",
+      "pairs": [
+        {
+          "left": "“except to worship Me”",
+          "right": "To worship Allah"
+        },
+        {
+          "left": "“that He may test you as to which of you is best in deed”",
+          "right": "To be tested and do the best deeds"
+        },
+        {
+          "left": "“Indeed, I will make upon the earth a successor”",
+          "right": "To build the Earth"
+        }
+      ]
+    }
   ],
-  "avoid": [
-   "Presenting worship as a burden or a punishment.",
-   "Making the child feel that play and joy are against religion."
-  ],
-  "extraResources": [
-   "Ibn Taymiyyah's treatise “al-Ubudiyyah” (for parents).",
-   "The hadith “Your smiling in the face of your brother is charity” in at-Tirmidhi (1956)."
+  "reflectionQuestion": "What small deed will you do tomorrow, intending that Allah love you for it?",
+  "parentGuide": {
+    "whyAsk": "The child begins to look for meaning in what he does, and may also ask when he feels bored or is asked to do what he doesn't like.",
+    "whatTheyWant": "He wants a meaning for his life, and wants to know what is asked of him in a way he is able to do.",
+    "suggestedAnswers": {
+      "4-6": "Allah created us to know Him, love Him, worship Him and do good, and then He admits us to Paradise.",
+      "7-9": "To worship Allah, and worship is every lovely deed that Allah loves when we intend it for Him: prayer, honesty and helping people.",
+      "10-12": "Worship in its all-encompassing sense, the test to show the best deed, and the building of the Earth. Allah is free of need of us, and worship is for our own benefit."
+    },
+    "deeperExplanation": "The well-known definition of worship by Ibn Taymiyyah is: “a comprehensive name for everything Allah loves and is pleased with, of inner and outer words and deeds.” This definition gives the child a broad, positive picture, and takes religion out of being a “list of prohibitions” and into being “opportunities for good”.",
+    "analogies": [
+      "Everything made has a purpose, and the human being was created for a great purpose."
+    ],
+    "followUps": [
+      {
+        "q": "If Allah is free of need of us, why does He command us to worship?",
+        "a": "Because worship benefits us: it calms our hearts, improves our character, and takes us to Paradise."
+      },
+      {
+        "q": "Is playing forbidden?",
+        "a": "No, permissible play is one of a child's needs, and there can be a lot of good in it."
+      }
+    ],
+    "avoid": [
+      "Presenting worship as a burden or a punishment.",
+      "Making the child feel that play and joy are against religion."
+    ],
+    "extraResources": [
+      "Ibn Taymiyyah's treatise “al-Ubudiyyah” (for parents).",
+      "The hadith “Your smiling in the face of your brother is charity” in at-Tirmidhi (1956)."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“And I did not create the jinn and mankind except to worship Me.”",
+      "source": "Surat adh-Dhariyat, verse 56"
+    },
+    {
+      "translation": "“Who created death and life to test you as to which of you is best in deed.”",
+      "source": "Surat al-Mulk, verse 2"
+    },
+    {
+      "translation": "“And when your Lord said to the angels, ‘Indeed, I will make upon the earth a successor.’”",
+      "source": "Surat al-Baqarah, verse 30"
+    },
+    {
+      "translation": "“Your smiling in the face of your brother is charity.”",
+      "source": "Sunan at-Tirmidhi (1956), and al-Albani graded it authentic"
+    },
+    {
+      "text": "Worship is a comprehensive name for everything Allah loves and is pleased with, of inner and outer words and deeds.",
+      "source": "Ibn Taymiyyah, the treatise “al-Ubudiyyah”"
+    }
   ]
- },
- "references": [
-  {"translation": "“And I did not create the jinn and mankind except to worship Me.”", "source": "Surat adh-Dhariyat, verse 56"},
-  {"translation": "“Who created death and life to test you as to which of you is best in deed.”", "source": "Surat al-Mulk, verse 2"},
-  {"translation": "“And when your Lord said to the angels, ‘Indeed, I will make upon the earth a successor.’”", "source": "Surat al-Baqarah, verse 30"},
-  {"translation": "“Your smiling in the face of your brother is charity.”", "source": "Sunan at-Tirmidhi (1956), and al-Albani graded it authentic"},
-  {"text": "Worship is a comprehensive name for everything Allah loves and is pleased with, of inner and outer words and deeds.", "source": "Ibn Taymiyyah, the treatise “al-Ubudiyyah”"}
- ]
 }

@@ -20,7 +20,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run check:content
+      - run: npm run check:content && npm run check:en
       - run: npm run build
         env:
           BASE_PATH: /munir/

@@ -1,71 +1,146 @@
 {
- "title": "Where did the universe come from?",
- "keywords": ["universe", "beginning of the universe", "big bang", "sky", "space", "origin of the universe"],
- "introduction": {
-  "munir": "Whenever I look at the sky at night, I feel the universe is so, so big! Have you ever wondered: where did the universe come from?",
-  "warmUp": "The universe has the stars, the planets and the galaxies, and it has our Earth, and it has you.",
-  "thinkFirst": {
-   "prompt": "Do you think the universe was always there, or did it have a beginning?",
-   "options": ["It had a beginning", "It was always there", "I don't know"],
-   "reply": "Scientists study this question too! Come, let's travel through time."
-  }
- },
- "simpleAnswer": "Allah created the whole universe: the sky, the stars and the Earth. Before that the universe did not exist, and then Allah created it.",
- "intermediateAnswer": "The Qur'an told us that Allah is “the Originator of the heavens and the earth”, meaning He created them without any earlier example. And scientists today, after studying the light of the stars and galaxies, see that the universe has a beginning, and that it has been expanding and growing for a very long time. Science tries to understand “how” the universe developed, and the Qur'an tells us “who” created it: Allah.",
- "advancedAnswer": "The strongest scientific model today for describing the history of the universe is known as the “Big Bang” model, and scientists estimate the age of the universe at about 13.8 billion years, based on evidence including the moving apart of galaxies and the cosmic background radiation. This is a scientific model with strong evidence, but like any scientific theory it can develop. We should not say that the Qur'an “states” this theory with its details, but it is lovely that science confirms that the universe has a beginning, and everything that has a beginning needs someone to bring it into being. Allah said: “Do those who disbelieved not see that the heavens and the earth were a joined entity, and We separated them?”, and the commentators have different views on the meaning of this verse.",
- "visualExperience": {
-  "title": "A journey through the time of the universe",
-  "stages": [
-   {"label": "The beginning", "text": "Allah created the universe, and scientists think it began very small and very hot."},
-   {"label": "The first light", "text": "After a long time, matter cooled and light spread out."},
-   {"label": "Stars and galaxies", "text": "Gases gathered and became stars, and the stars gathered into galaxies."},
-   {"label": "The sun", "text": "Our sun formed, a medium-sized star."},
-   {"label": "The Earth", "text": "The Earth formed around the sun, and became a suitable place for water and life."},
-   {"label": "Life and humans", "text": "Allah placed life on the Earth, and created the human being and honoured him."}
+  "title": "Where did the universe come from?",
+  "keywords": [
+    "universe",
+    "beginning of the universe",
+    "big bang",
+    "sky",
+    "space",
+    "origin of the universe"
   ],
-  "note": "These stages are a very simplified version of how scientists describe the history of the universe. The numbers and details are scientific estimates that can develop, but that Allah is the Creator is a firm truth of faith."
- },
- "examples": [
-  {"title": "The light of the stars", "text": "When you look at a faraway star, you see light that left it a long time ago, as if you were looking into the past!"},
-  {"title": "The spotted balloon", "text": "If you draw dots on a balloon and then blow it up, the dots move apart. Scientists compare the moving apart of galaxies to this."}
- ],
- "activities": [
-  {"statement": "Scientists see that the universe has a beginning.", "explain": "Yes, scientific evidence points to the universe having a beginning, and everything that has a beginning needs a creator."},
-  {"prompt": "Put the stages of the universe's story in order, as scientists describe them:", "items": ["The beginning of the universe", "Stars and galaxies form", "The sun forms", "The Earth forms"], "explain": "This is a simplified order of the history of the universe as scientists describe it."},
-  {"question": "Science answers “how” the universe developed. Who answers “who” created the universe?", "options": ["Chance", "Revelation and reason: Allah is the Creator", "Nobody knows"], "explain": "Reason points to the Creator, and revelation tells us about Him."}
- ],
- "reflectionQuestion": "When you look at the sky tonight, what will you say to yourself about Allah, who created it?",
- "parentGuide": {
-  "whyAsk": "The child learns about space at school and in documentaries, and hears about the “Big Bang”, so he wonders how it relates to creation.",
-  "whatTheyWant": "He wants to understand the story, and to be reassured that science does not contradict his faith.",
-  "suggestedAnswers": {
-   "4-6": "Allah created the sky, the stars and the Earth. Before that they did not exist.",
-   "7-9": "Scientists see that the universe has a beginning and that it is expanding. And Allah is the One who created it and made it beautiful.",
-   "10-12": "The Big Bang model is a strong scientific description of the history of the universe (its age is estimated at about 13.8 billion years). Science describes how the universe developed, and does not answer why it exists; and the beginning of the universe points to the need for a Creator."
+  "introduction": {
+    "munir": "Whenever I look at the sky at night, I feel the universe is so, so big! Have you ever wondered: where did the universe come from?",
+    "warmUp": "The universe has the stars, the planets and the galaxies, and it has our Earth, and it has you.",
+    "thinkFirst": {
+      "prompt": "Do you think the universe was always there, or did it have a beginning?",
+      "options": [
+        "It had a beginning",
+        "It was always there",
+        "I don't know"
+      ],
+      "reply": "Scientists study this question too! Come, let's travel through time."
+    }
   },
-  "deeperExplanation": "With an older child it is good to distinguish between: the truth of faith (Allah is the Creator), settled scientific facts (the universe is very vast and expanding), and models and theories (the details of how the universe began). It is a methodological mistake to link Qur'anic verses to a scientific theory with certainty, because a theory may change, and the commentators have several views on the verse about the joined entity being separated.",
-  "analogies": [
-   "The spotted balloon to illustrate expansion.",
-   "Starlight as a message arriving from the past."
+  "simpleAnswer": "Allah created the whole universe: the sky, the stars and the Earth. Before that the universe did not exist, and then Allah created it.",
+  "intermediateAnswer": "The Qur'an told us that Allah is “the Originator of the heavens and the earth”, meaning He created them without any earlier example. And scientists today, after studying the light of the stars and galaxies, see that the universe has a beginning, and that it has been expanding and growing for a very long time. Science tries to understand “how” the universe developed, and the Qur'an tells us “who” created it: Allah.",
+  "advancedAnswer": "The strongest scientific model today for describing the history of the universe is known as the “Big Bang” model, and scientists estimate the age of the universe at about 13.8 billion years, based on evidence including the moving apart of galaxies and the cosmic background radiation. This is a scientific model with strong evidence, but like any scientific theory it can develop. We should not say that the Qur'an “states” this theory with its details, but it is lovely that science confirms that the universe has a beginning, and everything that has a beginning needs someone to bring it into being. Allah said: “Do those who disbelieved not see that the heavens and the earth were a joined entity, and We separated them?”, and the commentators have different views on the meaning of this verse.",
+  "visualExperience": {
+    "title": "A journey through the time of the universe",
+    "stages": [
+      {
+        "label": "The beginning",
+        "text": "Allah created the universe, and scientists think it began very small and very hot."
+      },
+      {
+        "label": "The first light",
+        "text": "After a long time, matter cooled and light spread out."
+      },
+      {
+        "label": "Stars and galaxies",
+        "text": "Gases gathered and became stars, and the stars gathered into galaxies."
+      },
+      {
+        "label": "The sun",
+        "text": "Our sun formed, a medium-sized star."
+      },
+      {
+        "label": "The Earth",
+        "text": "The Earth formed around the sun, and became a suitable place for water and life."
+      },
+      {
+        "label": "Life and humans",
+        "text": "Allah placed life on the Earth, and created the human being and honoured him."
+      }
+    ],
+    "note": "These stages are a very simplified version of how scientists describe the history of the universe. The numbers and details are scientific estimates that can develop, but that Allah is the Creator is a firm truth of faith."
+  },
+  "examples": [
+    {
+      "title": "The light of the stars",
+      "text": "When you look at a faraway star, you see light that left it a long time ago, as if you were looking into the past!"
+    },
+    {
+      "title": "The spotted balloon",
+      "text": "If you draw dots on a balloon and then blow it up, the dots move apart. Scientists compare the moving apart of galaxies to this."
+    }
   ],
-  "followUps": [
-   {"q": "Is the Big Bang against Islam?", "a": "No. It is a scientific attempt to describe how the universe developed, and the Muslim believes that Allah is the One who created the universe and set its laws. But we do not attribute the details of a scientific theory to the Qur'an."},
-   {"q": "What was there before the universe?", "a": "There was Allah, and nothing else existed."}
+  "activities": [
+    {
+      "statement": "Scientists see that the universe has a beginning.",
+      "explain": "Yes, scientific evidence points to the universe having a beginning, and everything that has a beginning needs a creator."
+    },
+    {
+      "prompt": "Put the stages of the universe's story in order, as scientists describe them:",
+      "items": [
+        "The beginning of the universe",
+        "Stars and galaxies form",
+        "The sun forms",
+        "The Earth forms"
+      ],
+      "explain": "This is a simplified order of the history of the universe as scientists describe it."
+    },
+    {
+      "question": "Science answers “how” the universe developed. Who answers “who” created the universe?",
+      "options": [
+        "Chance",
+        "Revelation and reason: Allah is the Creator",
+        "Nobody knows"
+      ],
+      "explain": "Reason points to the Creator, and revelation tells us about Him."
+    }
   ],
-  "avoid": [
-   "Claiming that the Qur'an “got ahead” with the details of a particular scientific theory.",
-   "Mocking science or scientists.",
-   "Presenting estimated numbers as absolute certainty."
-  ],
-  "extraResources": [
-   "NASA's educational page on the age of the universe (NASA Science), in English.",
-   "The tafsir of verse 30 of Surat al-Anbiya in Ibn Ashur's “at-Tahrir wa at-Tanwir”."
+  "reflectionQuestion": "When you look at the sky tonight, what will you say to yourself about Allah, who created it?",
+  "parentGuide": {
+    "whyAsk": "The child learns about space at school and in documentaries, and hears about the “Big Bang”, so he wonders how it relates to creation.",
+    "whatTheyWant": "He wants to understand the story, and to be reassured that science does not contradict his faith.",
+    "suggestedAnswers": {
+      "4-6": "Allah created the sky, the stars and the Earth. Before that they did not exist.",
+      "7-9": "Scientists see that the universe has a beginning and that it is expanding. And Allah is the One who created it and made it beautiful.",
+      "10-12": "The Big Bang model is a strong scientific description of the history of the universe (its age is estimated at about 13.8 billion years). Science describes how the universe developed, and does not answer why it exists; and the beginning of the universe points to the need for a Creator."
+    },
+    "deeperExplanation": "With an older child it is good to distinguish between: the truth of faith (Allah is the Creator), settled scientific facts (the universe is very vast and expanding), and models and theories (the details of how the universe began). It is a methodological mistake to link Qur'anic verses to a scientific theory with certainty, because a theory may change, and the commentators have several views on the verse about the joined entity being separated.",
+    "analogies": [
+      "The spotted balloon to illustrate expansion.",
+      "Starlight as a message arriving from the past."
+    ],
+    "followUps": [
+      {
+        "q": "Is the Big Bang against Islam?",
+        "a": "No. It is a scientific attempt to describe how the universe developed, and the Muslim believes that Allah is the One who created the universe and set its laws. But we do not attribute the details of a scientific theory to the Qur'an."
+      },
+      {
+        "q": "What was there before the universe?",
+        "a": "There was Allah, and nothing else existed."
+      }
+    ],
+    "avoid": [
+      "Claiming that the Qur'an “got ahead” with the details of a particular scientific theory.",
+      "Mocking science or scientists.",
+      "Presenting estimated numbers as absolute certainty."
+    ],
+    "extraResources": [
+      "NASA's educational page on the age of the universe (NASA Science), in English.",
+      "The tafsir of verse 30 of Surat al-Anbiya in Ibn Ashur's “at-Tahrir wa at-Tanwir”."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“Originator of the heavens and the earth. When He decrees a matter, He only says to it, ‘Be,’ and it is.”",
+      "source": "Surat al-Baqarah, verse 117"
+    },
+    {
+      "translation": "“Do those who disbelieved not see that the heavens and the earth were a joined entity, and We separated them, and made from water every living thing?”",
+      "source": "Surat al-Anbiya, verse 30",
+      "note": "The commentators have different views on the meaning of the joining and separating, so the verse should not be read as pointing to a particular theory."
+    },
+    {
+      "text": "The age of the universe is estimated at about 13.8 billion years, according to measurements of the cosmic background radiation.",
+      "source": "NASA / data from the European Space Agency's Planck mission",
+      "note": "A scientific estimate that can be updated."
+    },
+    {
+      "text": "Distant galaxies are moving away from us, which is known as the expansion of the universe.",
+      "source": "Observations by Edwin Hubble (1929) and later measurements"
+    }
   ]
- },
- "references": [
-  {"translation": "“Originator of the heavens and the earth. When He decrees a matter, He only says to it, ‘Be,’ and it is.”", "source": "Surat al-Baqarah, verse 117"},
-  {"translation": "“Do those who disbelieved not see that the heavens and the earth were a joined entity, and We separated them, and made from water every living thing?”", "source": "Surat al-Anbiya, verse 30", "note": "The commentators have different views on the meaning of the joining and separating, so the verse should not be read as pointing to a particular theory."},
-  {"text": "The age of the universe is estimated at about 13.8 billion years, according to measurements of the cosmic background radiation.", "source": "NASA / data from the European Space Agency's Planck mission", "note": "A scientific estimate that can be updated."},
-  {"text": "Distant galaxies are moving away from us, which is known as the expansion of the universe.", "source": "Observations by Edwin Hubble (1929) and later measurements"}
- ]
 }

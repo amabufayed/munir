@@ -1,65 +1,119 @@
 {
- "title": "Why don't I see the effect of my du'a straight away?",
- "keywords": ["effect of du'a", "impatience", "patience", "when answered", "i made du'a but", "delay"],
- "introduction": {
-  "munir": "I once planted a seed, and I dug up the soil every hour to see if it had sprouted! Do you think that helped it?",
-  "warmUp": "Some lovely things happen in secret, slowly, before we see them.",
-  "thinkFirst": {
-   "prompt": "Does a seed sprout on the same day we plant it?",
-   "options": ["No, it needs time and works under the soil", "Yes, immediately", "I don't know"],
-   "reply": "Correct! And under the soil wonderful things are happening that we can't see. Let's watch them."
-  }
- },
- "simpleAnswer": "Some answers take time, like the seed that grows under the soil before we see it. Allah hears you, and gives you at the best time. So be patient and keep making du'a.",
- "intermediateAnswer": "The Prophet ﷺ said: “The du'a of any of you is answered as long as he doesn't hurry, saying: I made du'a but it wasn't answered.” Hurrying and giving up du'a makes us lose good. Allah knows the right time, and the answer may be working in secret: Allah changes your heart, or prepares the road for you, or keeps away from you an evil you can't see. And your continuing to make du'a is itself worship that you are rewarded for.",
- "advancedAnswer": "The delay of an answer has many wisdoms that scholars mention: that the servant grows in humility and closeness, that he learns patience and certainty, that the giving comes at its best time, or that the answer takes a different form from the one he imagined. It is a mistake for du'a to turn into a “deal” whose result we expect immediately; it is a relationship of trust in Allah. Allah's prophet Jacob, peace be upon him, was patient for many years over the loss of Joseph, and did not despair: “And do not despair of relief from Allah.”",
- "visualExperience": {
-  "title": "What happens under the soil",
-  "stages": [
-   "I made du'a to Allah, and it seems nothing changed…",
-   "But under the soil the roots began growing in secret.",
-   "A small stem appeared! The first sign.",
-   "The leaves grew bigger day after day.",
-   "And finally it flowered! The good was growing all the time."
+  "title": "Why don't I see the effect of my du'a straight away?",
+  "keywords": [
+    "effect of du'a",
+    "impatience",
+    "patience",
+    "when answered",
+    "i made du'a but",
+    "delay"
   ],
-  "ending": "Like the seed, the good may be growing in secret. Keep making du'a and don't hurry, for Allah hears you and knows the best time for you."
- },
- "examples": [
-  {"title": "The seed", "text": "Don't dig up the soil every day to see the seed; water it and be patient."},
-  {"title": "Jacob, peace be upon him", "text": "He was patient for many years over the loss of his son Joseph, and never stopped hoping in Allah."}
- ],
- "activities": [
-  {"question": "What did the Prophet ﷺ warn us about in du'a?", "options": ["Hurrying and giving up du'a", "Making du'a a lot", "Making du'a for others"], "explain": "“The du'a of any of you is answered as long as he doesn't hurry.”"},
-  {"statement": "If I don't see the effect of my du'a straight away, I should stop making du'a.", "explain": "We keep making du'a and are patient, and continuing is itself worship."},
-  {"question": "What do we do with a seed after planting it?", "options": [{"label": "We water it and are patient"}, {"label": "We dig up the soil every hour"}, {"label": "We forget it completely"}], "explain": "Du'a is the same: we keep going and are patient."}
- ],
- "reflectionQuestion": "Which du'a will you keep on with patiently, even if you don't see its result quickly?",
- "parentGuide": {
-  "whyAsk": "The child lives in a world of instant response (devices, games), so he expects the effect of du'a to come straight away.",
-  "whatTheyWant": "To understand the reason for the delay, and be reassured that his du'a is heard.",
-  "suggestedAnswers": {
-   "4-6": "Some lovely things take time, like a seed. Keep making du'a and Allah gives you at the best time.",
-   "7-9": "The Prophet ﷺ said that du'a is answered as long as we don't hurry. And the answer may be working in secret.",
-   "10-12": "The delay of an answer has wisdoms: more closeness, patience and certainty, and giving at the most suitable time. And du'a is a relationship of trust, not a deal."
+  "introduction": {
+    "munir": "I once planted a seed, and I dug up the soil every hour to see if it had sprouted! Do you think that helped it?",
+    "warmUp": "Some lovely things happen in secret, slowly, before we see them.",
+    "thinkFirst": {
+      "prompt": "Does a seed sprout on the same day we plant it?",
+      "options": [
+        "No, it needs time and works under the soil",
+        "Yes, immediately",
+        "I don't know"
+      ],
+      "reply": "Correct! And under the soil wonderful things are happening that we can't see. Let's watch them."
+    }
   },
-  "deeperExplanation": "A suggested activity: a family “du'a notebook”, in which the child writes his du'as and their dates, then comes back to it after months to see how things changed, noting that some answers are not seen in this world. This teaches patience and strengthens trust without exaggerated promises.",
-  "analogies": [
-   "The seed under the soil."
+  "simpleAnswer": "Some answers take time, like the seed that grows under the soil before we see it. Allah hears you, and gives you at the best time. So be patient and keep making du'a.",
+  "intermediateAnswer": "The Prophet ﷺ said: “The du'a of any of you is answered as long as he doesn't hurry, saying: I made du'a but it wasn't answered.” Hurrying and giving up du'a makes us lose good. Allah knows the right time, and the answer may be working in secret: Allah changes your heart, or prepares the road for you, or keeps away from you an evil you can't see. And your continuing to make du'a is itself worship that you are rewarded for.",
+  "advancedAnswer": "The delay of an answer has many wisdoms that scholars mention: that the servant grows in humility and closeness, that he learns patience and certainty, that the giving comes at its best time, or that the answer takes a different form from the one he imagined. It is a mistake for du'a to turn into a “deal” whose result we expect immediately; it is a relationship of trust in Allah. Allah's prophet Jacob, peace be upon him, was patient for many years over the loss of Joseph, and did not despair: “And do not despair of relief from Allah.”",
+  "visualExperience": {
+    "title": "What happens under the soil",
+    "stages": [
+      "I made du'a to Allah, and it seems nothing changed…",
+      "But under the soil the roots began growing in secret.",
+      "A small stem appeared! The first sign.",
+      "The leaves grew bigger day after day.",
+      "And finally it flowered! The good was growing all the time."
+    ],
+    "ending": "Like the seed, the good may be growing in secret. Keep making du'a and don't hurry, for Allah hears you and knows the best time for you."
+  },
+  "examples": [
+    {
+      "title": "The seed",
+      "text": "Don't dig up the soil every day to see the seed; water it and be patient."
+    },
+    {
+      "title": "Jacob, peace be upon him",
+      "text": "He was patient for many years over the loss of his son Joseph, and never stopped hoping in Allah."
+    }
   ],
-  "followUps": [
-   {"q": "How long must I wait?", "a": "We don't know, and Allah knows the right time best. What matters is that we don't give up du'a."}
+  "activities": [
+    {
+      "question": "What did the Prophet ﷺ warn us about in du'a?",
+      "options": [
+        "Hurrying and giving up du'a",
+        "Making du'a a lot",
+        "Making du'a for others"
+      ],
+      "explain": "“The du'a of any of you is answered as long as he doesn't hurry.”"
+    },
+    {
+      "statement": "If I don't see the effect of my du'a straight away, I should stop making du'a.",
+      "explain": "We keep making du'a and are patient, and continuing is itself worship."
+    },
+    {
+      "question": "What do we do with a seed after planting it?",
+      "options": [
+        {
+          "label": "We water it and are patient"
+        },
+        {
+          "label": "We dig up the soil every hour"
+        },
+        {
+          "label": "We forget it completely"
+        }
+      ],
+      "explain": "Du'a is the same: we keep going and are patient."
+    }
   ],
-  "avoid": [
-   "Promising a specific result at a specific time.",
-   "Belittling the child's wish to see the result."
-  ],
-  "extraResources": [
-   "The tafsir of the story of Jacob and Joseph, peace be upon them, in Surat Yusuf."
+  "reflectionQuestion": "Which du'a will you keep on with patiently, even if you don't see its result quickly?",
+  "parentGuide": {
+    "whyAsk": "The child lives in a world of instant response (devices, games), so he expects the effect of du'a to come straight away.",
+    "whatTheyWant": "To understand the reason for the delay, and be reassured that his du'a is heard.",
+    "suggestedAnswers": {
+      "4-6": "Some lovely things take time, like a seed. Keep making du'a and Allah gives you at the best time.",
+      "7-9": "The Prophet ﷺ said that du'a is answered as long as we don't hurry. And the answer may be working in secret.",
+      "10-12": "The delay of an answer has wisdoms: more closeness, patience and certainty, and giving at the most suitable time. And du'a is a relationship of trust, not a deal."
+    },
+    "deeperExplanation": "A suggested activity: a family “du'a notebook”, in which the child writes his du'as and their dates, then comes back to it after months to see how things changed, noting that some answers are not seen in this world. This teaches patience and strengthens trust without exaggerated promises.",
+    "analogies": [
+      "The seed under the soil."
+    ],
+    "followUps": [
+      {
+        "q": "How long must I wait?",
+        "a": "We don't know, and Allah knows the right time best. What matters is that we don't give up du'a."
+      }
+    ],
+    "avoid": [
+      "Promising a specific result at a specific time.",
+      "Belittling the child's wish to see the result."
+    ],
+    "extraResources": [
+      "The tafsir of the story of Jacob and Joseph, peace be upon them, in Surat Yusuf."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“The du'a of any of you is answered as long as he doesn't hurry, saying: I made du'a but it wasn't answered.”",
+      "source": "Sahih al-Bukhari (6340) and Sahih Muslim (2735), from the hadith of Abu Hurayrah, may Allah be pleased with him"
+    },
+    {
+      "translation": "“O my sons, go and find out about Joseph and his brother and do not despair of relief from Allah.”",
+      "source": "Surah Yusuf, verse 87"
+    },
+    {
+      "translation": "“And when My servants ask you about Me, indeed I am near. I respond to the call of the caller when he calls on Me.”",
+      "source": "Surat al-Baqarah, verse 186"
+    }
   ]
- },
- "references": [
-  {"translation": "“The du'a of any of you is answered as long as he doesn't hurry, saying: I made du'a but it wasn't answered.”", "source": "Sahih al-Bukhari (6340) and Sahih Muslim (2735), from the hadith of Abu Hurayrah, may Allah be pleased with him"},
-  {"translation": "“O my sons, go and find out about Joseph and his brother and do not despair of relief from Allah.”", "source": "Surah Yusuf, verse 87"},
-  {"translation": "“And when My servants ask you about Me, indeed I am near. I respond to the call of the caller when he calls on Me.”", "source": "Surat al-Baqarah, verse 186"}
- ]
 }

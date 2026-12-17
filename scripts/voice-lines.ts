@@ -1,6 +1,6 @@
 // يستخرج كل الجمل التي يقولها مُنير بصوته، من المحتوى مباشرة (لا من نسخة يدوية).
 // آية القرآن والحديث لا تدخل هنا أبدًا: التسجيل الآلي قد يخطئ في نطقها، فتبقى نصًّا مكتوبًا.
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { questionsAr } from '../src/content';
 import { applyOverlay } from '../src/content/overlay';
 import { en } from '../src/i18n/en';
@@ -14,7 +14,7 @@ export type VoiceLang = 'ar' | 'en';
 
 /** الأسئلة بلغة معيّنة (الإنجليزية = المحتوى العربي + طبقة الترجمة) */
 export function questionsFor(lang: VoiceLang): Question[] {
-  return lang === 'ar' ? questionsAr : questionsAr.map((q) => applyOverlay(q, JSON.parse(readFileSync(`src/content/en/q/${q.slug}.json`, 'utf8'))));
+  return lang === 'ar' ? questionsAr : questionsAr.filter((q) => existsSync(`src/content/en/q/${q.slug}.json`)).map((q) => applyOverlay(q, JSON.parse(readFileSync(`src/content/en/q/${q.slug}.json`, 'utf8'))));
 }
 
 export function collectLines(lang: VoiceLang = 'ar'): VoiceLine[] {

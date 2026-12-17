@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { Suspense, lazy, useEffect } from 'react';
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 import Layout from './components/Layout';
 import Home from './pages/Home';
@@ -9,6 +9,9 @@ import { ParentsHome, ParentGuidePage, HowToAnswer } from './pages/Parents';
 import { Method, About, MyJourney, NotFound } from './pages/Static';
 import { actions } from './lib/storage';
 import { routerBase } from './lib/i18n';
+
+// لوحة التحكم تُحمَّل عند الحاجة فقط حتى لا تثقل الموقع
+const AdminApp = lazy(() => import('./admin/AdminApp'));
 
 export default function App() {
   useEffect(() => {
@@ -27,6 +30,7 @@ export default function App() {
           <Route path="parents/:slug" element={<ParentGuidePage />} />
           <Route path="method" element={<Method />} />
           <Route path="about" element={<About />} />
+          <Route path="admin" element={<Suspense fallback={<p className="container">…</p>}><AdminApp /></Suspense>} />
           <Route path="my-journey" element={<MyJourney />} />
           <Route path="*" element={<NotFound />} />
         </Route>

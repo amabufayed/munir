@@ -1,63 +1,132 @@
 {
- "title": "Who created the stars and planets?",
- "keywords": ["stars", "planets", "sun", "moon", "solar system", "space", "earth"],
- "introduction": {
-  "munir": "I brought my magnifying glass… but it's not enough for the stars! Come, let's board the ship of imagination and visit the solar system.",
-  "warmUp": "Did you know that the sun is a star?",
-  "thinkFirst": {
-   "prompt": "In your opinion, what is the difference between a star and a planet?",
-   "options": ["A star shines by itself, and a planet reflects light", "There is no difference", "A planet is always bigger"],
-   "reply": "Let's find out on our journey!"
-  }
- },
- "simpleAnswer": "Allah created the stars, the planets, the sun and the moon, and decorated the sky with them, and made a path for each one to travel on.",
- "intermediateAnswer": "Allah created the sun as a star that shines by itself, and put planets around it that go round, among them our Earth. Allah said: “and each in an orbit is swimming”. The stars we see at night are very distant suns, and Allah decorated the sky with them, and made them signs by which people find their way at night.",
- "advancedAnswer": "In our galaxy alone there are billions of stars, and in the universe there are billions of galaxies (scientific estimates that develop with observations). A star is a huge ball of hot gas that produces light and heat, while a planet does not shine by itself but reflects the light of its star. The movement of the planets is so precise that we can calculate eclipses years before they happen. This vastness and order is among the signs of Allah: “The creation of the heavens and earth is greater than the creation of mankind.”",
- "visualExperience": {
-  "title": "A journey through the solar system",
-  "ending": "You saw how each planet travels its own path in a wonderful order! “And each in an orbit is swimming.”"
- },
- "examples": [
-  {"title": "The sun", "text": "The sun is a star near us, and without its light and heat neither plants nor animals could live."},
-  {"title": "Stars as a guide on the road", "text": "Travellers used to use the stars to find directions in the desert and at sea: “and by the stars they are guided.”"},
-  {"title": "The moon", "text": "The moon does not shine by itself, but reflects the light of the sun."}
- ],
- "activities": [
-  {"prompt": "Match each heavenly body with its description:", "pairs": [{"left": "The sun", "right": "A star that shines by itself"}, {"left": "The moon", "right": "Reflects the light of the sun"}, {"left": "The Earth", "right": "A planet with life"}]},
-  {"question": "What is the biggest planet in the solar system?", "options": ["Earth", "Jupiter", "Mercury"], "explain": "Jupiter is the biggest planet."},
-  {"statement": "The stars we see at night are very distant suns.", "explain": "True, and the sun is a star that is near us."}
- ],
- "reflectionQuestion": "Why do you think Allah made the sky beautiful with stars, and did not make it empty and black?",
- "parentGuide": {
-  "whyAsk": "Space captures children's imagination, and the question is an excellent way in to glorifying Allah and loving science together.",
-  "whatTheyWant": "Amazing facts, and a link between what he learns in science and what he knows about Allah.",
-  "suggestedAnswers": {
-   "4-6": "Allah created the stars, the moon and the sun, and decorated the sky with them.",
-   "7-9": "The sun is a star, and the Earth is a planet that goes round it. And Allah gave each heavenly body a path to travel in order.",
-   "10-12": "Stars are huge balls of gas that produce energy, and planets reflect light. The vastness of the universe and its precise order are among the greatest signs of Allah."
+  "title": "Who created the stars and planets?",
+  "keywords": [
+    "stars",
+    "planets",
+    "sun",
+    "moon",
+    "solar system",
+    "space",
+    "earth"
+  ],
+  "introduction": {
+    "munir": "I brought my magnifying glass… but it's not enough for the stars! Come, let's board the ship of imagination and visit the solar system.",
+    "warmUp": "Did you know that the sun is a star?",
+    "thinkFirst": {
+      "prompt": "In your opinion, what is the difference between a star and a planet?",
+      "options": [
+        "A star shines by itself, and a planet reflects light",
+        "There is no difference",
+        "A planet is always bigger"
+      ],
+      "reply": "Let's find out on our journey!"
+    }
   },
-  "deeperExplanation": "This question can be used in a family activity: going out at night to watch the moon and its phases and some bright stars. Take care to distinguish between settled astronomical facts and estimated numbers that keep being updated.",
-  "analogies": [
-   "The solar system as a big family around the sun, each member with its own path."
+  "simpleAnswer": "Allah created the stars, the planets, the sun and the moon, and decorated the sky with them, and made a path for each one to travel on.",
+  "intermediateAnswer": "Allah created the sun as a star that shines by itself, and put planets around it that go round, among them our Earth. Allah said: “and each in an orbit is swimming”. The stars we see at night are very distant suns, and Allah decorated the sky with them, and made them signs by which people find their way at night.",
+  "advancedAnswer": "In our galaxy alone there are billions of stars, and in the universe there are billions of galaxies (scientific estimates that develop with observations). A star is a huge ball of hot gas that produces light and heat, while a planet does not shine by itself but reflects the light of its star. The movement of the planets is so precise that we can calculate eclipses years before they happen. This vastness and order is among the signs of Allah: “The creation of the heavens and earth is greater than the creation of mankind.”",
+  "visualExperience": {
+    "title": "A journey through the solar system",
+    "ending": "You saw how each planet travels its own path in a wonderful order! “And each in an orbit is swimming.”"
+  },
+  "examples": [
+    {
+      "title": "The sun",
+      "text": "The sun is a star near us, and without its light and heat neither plants nor animals could live."
+    },
+    {
+      "title": "Stars as a guide on the road",
+      "text": "Travellers used to use the stars to find directions in the desert and at sea: “and by the stars they are guided.”"
+    },
+    {
+      "title": "The moon",
+      "text": "The moon does not shine by itself, but reflects the light of the sun."
+    }
   ],
-  "followUps": [
-   {"q": "Are there creatures on other planets?", "a": "Scientists do not know of life outside the Earth so far. And Allah knows best what He created in His vast universe."},
-   {"q": "Do stars fall?", "a": "What we call a “shooting star” is usually small pieces of rock burning up in the atmosphere, not stars."}
+  "activities": [
+    {
+      "prompt": "Match each heavenly body with its description:",
+      "pairs": [
+        {
+          "left": "The sun",
+          "right": "A star that shines by itself"
+        },
+        {
+          "left": "The moon",
+          "right": "Reflects the light of the sun"
+        },
+        {
+          "left": "The Earth",
+          "right": "A planet with life"
+        }
+      ]
+    },
+    {
+      "question": "What is the biggest planet in the solar system?",
+      "options": [
+        "Earth",
+        "Jupiter",
+        "Mercury"
+      ],
+      "explain": "Jupiter is the biggest planet."
+    },
+    {
+      "statement": "The stars we see at night are very distant suns.",
+      "explain": "True, and the sun is a star that is near us."
+    }
   ],
-  "avoid": [
-   "Exaggerating with inaccurate numbers.",
-   "Mixing up horoscopes and astrology with astronomy."
-  ],
-  "extraResources": [
-   "NASA Space Place for kids (in English).",
-   "Visiting a local planetarium or observatory if there is one."
+  "reflectionQuestion": "Why do you think Allah made the sky beautiful with stars, and did not make it empty and black?",
+  "parentGuide": {
+    "whyAsk": "Space captures children's imagination, and the question is an excellent way in to glorifying Allah and loving science together.",
+    "whatTheyWant": "Amazing facts, and a link between what he learns in science and what he knows about Allah.",
+    "suggestedAnswers": {
+      "4-6": "Allah created the stars, the moon and the sun, and decorated the sky with them.",
+      "7-9": "The sun is a star, and the Earth is a planet that goes round it. And Allah gave each heavenly body a path to travel in order.",
+      "10-12": "Stars are huge balls of gas that produce energy, and planets reflect light. The vastness of the universe and its precise order are among the greatest signs of Allah."
+    },
+    "deeperExplanation": "This question can be used in a family activity: going out at night to watch the moon and its phases and some bright stars. Take care to distinguish between settled astronomical facts and estimated numbers that keep being updated.",
+    "analogies": [
+      "The solar system as a big family around the sun, each member with its own path."
+    ],
+    "followUps": [
+      {
+        "q": "Are there creatures on other planets?",
+        "a": "Scientists do not know of life outside the Earth so far. And Allah knows best what He created in His vast universe."
+      },
+      {
+        "q": "Do stars fall?",
+        "a": "What we call a “shooting star” is usually small pieces of rock burning up in the atmosphere, not stars."
+      }
+    ],
+    "avoid": [
+      "Exaggerating with inaccurate numbers.",
+      "Mixing up horoscopes and astrology with astronomy."
+    ],
+    "extraResources": [
+      "NASA Space Place for kids (in English).",
+      "Visiting a local planetarium or observatory if there is one."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“It is not for the sun to reach the moon, nor does the night overtake the day, and each in an orbit is swimming.”",
+      "source": "Surah Ya-Sin, verse 40"
+    },
+    {
+      "translation": "“And We have certainly adorned the nearest heaven with lamps.”",
+      "source": "Surat al-Mulk, verse 5"
+    },
+    {
+      "translation": "“And landmarks. And by the stars they are guided.”",
+      "source": "Surat an-Nahl, verse 16"
+    },
+    {
+      "translation": "“The creation of the heavens and earth is greater than the creation of mankind, but most of the people do not know.”",
+      "source": "Surah Ghafir, verse 57"
+    },
+    {
+      "text": "The solar system has eight planets, the sun is a star, and its light reaches the Earth in about 8 minutes and 20 seconds.",
+      "source": "NASA Solar System Exploration"
+    }
   ]
- },
- "references": [
-  {"translation": "“It is not for the sun to reach the moon, nor does the night overtake the day, and each in an orbit is swimming.”", "source": "Surah Ya-Sin, verse 40"},
-  {"translation": "“And We have certainly adorned the nearest heaven with lamps.”", "source": "Surat al-Mulk, verse 5"},
-  {"translation": "“And landmarks. And by the stars they are guided.”", "source": "Surat an-Nahl, verse 16"},
-  {"translation": "“The creation of the heavens and earth is greater than the creation of mankind, but most of the people do not know.”", "source": "Surah Ghafir, verse 57"},
-  {"text": "The solar system has eight planets, the sun is a star, and its light reaches the Earth in about 8 minutes and 20 seconds.", "source": "NASA Solar System Exploration"}
- ]
 }

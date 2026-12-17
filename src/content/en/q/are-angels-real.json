@@ -1,70 +1,157 @@
 {
- "title": "Do angels exist?",
- "keywords": ["angels", "angel", "gabriel", "angel of death", "the noble scribes", "the guardians"],
- "introduction": {
-  "munir": "The angels are among the loveliest things Allah told us about. Did you know that some of them write down your beautiful deeds?",
-  "warmUp": "The angels are servants of Allah. We don't see them, and we know them from the Qur'an and the Sunnah.",
-  "thinkFirst": {
-   "prompt": "Do the angels disobey Allah?",
-   "options": ["Yes, sometimes", "No, they always obey Allah", "I don't know"],
-   "reply": "Come, let's get to know them from the Qur'an!"
-  }
- },
- "simpleAnswer": "Yes, the angels exist. Allah created them from light. They always obey Allah, and each one has a task. We don't see them, but Allah told us about them.",
- "intermediateAnswer": "Belief in the angels is one of the pillars of faith. Allah created them from light, as the Prophet ﷺ told us, and they are “those who do not disobey Allah in what He commands them but do what they are commanded.” They have tasks that Allah told us about: Gabriel brings down revelation to the prophets, some angels write down our deeds, some angels protect the human being by Allah's command, and the angel of death takes souls.",
- "advancedAnswer": "The angels are a great unseen world, and we know about them only what revelation told us: they were created from light, they have wings “two or three or four”, and only Allah knows their number. We do not imagine their forms or draw them. Belief in the angels bears fruit in awareness of Allah (because there is someone writing), calm (because there are protectors by Allah's command), and love of obedience (because they are a model of obedience).",
- "visualExperience": {
-  "title": "The tasks of the angels as the Qur'an told us",
-  "hint": "Tap each card to learn one task of the angels, and where we know it from.",
-  "cards": [
-   {"front": "Gabriel, peace be upon him", "back": "Brings down revelation from Allah to the prophets. (al-Baqarah 97)"},
-   {"front": "The noble scribes", "back": "They write down a person's deeds. (al-Infitar 10–12)"},
-   {"front": "The guardians", "back": "They protect the human being by Allah's command. (ar-Ra'd 11)"},
-   {"front": "The angel of death", "back": "Takes souls when the appointed time comes. (as-Sajdah 11)"}
-  ]
- },
- "examples": [
-  {"title": "Writing", "text": "When you smile, help, or say a kind word, it is written for you."},
-  {"title": "Protection", "text": "We recite the remembrances, and Allah protects us with His angels."}
- ],
- "activities": [
-  {"prompt": "Match the angel with his task as it appears in the Qur'an:", "pairs": [{"left": "Gabriel", "right": "Brings down revelation"}, {"left": "The noble scribes", "right": "Write down deeds"}, {"left": "The angel of death", "right": "Takes souls"}]},
-  {"question": "What did Allah create the angels from, as the Prophet ﷺ told us?", "options": ["Light", "Clay", "Fire"], "explain": "“The angels were created from light.”"},
-  {"statement": "We can draw the angels because we know what they look like.", "explain": "We know only what Allah told us about their forms, so we neither imagine nor draw them."}
- ],
- "reflectionQuestion": "If the angels write down your deeds, which beautiful deed would you like to be written for you today?",
- "parentGuide": {
-  "whyAsk": "The child hears about the angels in the Qur'an and the remembrances, or sees imaginary pictures of them in other cultures.",
-  "whatTheyWant": "To know the reality of the angels and their relationship with him.",
-  "suggestedAnswers": {
-   "4-6": "Yes, Allah created the angels from light, and they always obey Allah, and some of them write down our beautiful deeds.",
-   "7-9": "Belief in the angels is one of the pillars of faith. They have tasks: Gabriel with revelation, the scribes, the guardians, and the angel of death.",
-   "10-12": "An unseen world known only through revelation; they were created from light, are protected from disobedience, and we don't imagine their forms. Belief in them bears fruit in awareness and calm."
+  "title": "Do angels exist?",
+  "keywords": [
+    "angels",
+    "angel",
+    "gabriel",
+    "angel of death",
+    "the noble scribes",
+    "the guardians"
+  ],
+  "introduction": {
+    "munir": "The angels are among the loveliest things Allah told us about. Did you know that some of them write down your beautiful deeds?",
+    "warmUp": "The angels are servants of Allah. We don't see them, and we know them from the Qur'an and the Sunnah.",
+    "thinkFirst": {
+      "prompt": "Do the angels disobey Allah?",
+      "options": [
+        "Yes, sometimes",
+        "No, they always obey Allah",
+        "I don't know"
+      ],
+      "reply": "Come, let's get to know them from the Qur'an!"
+    }
   },
-  "deeperExplanation": "Avoid presenting the “angel of death” in a frightening way to young children; it is enough that he carries out Allah's command when the appointed time ends. And avoid the common pictures of angels (children with wings), which come from other cultures and are not from Islam. The name Michael appears in the Qur'an (al-Baqarah 98), while specifying the tasks of some angels such as Israfil and the blowing of the trumpet comes in the Sunnah and reports, and some of their details are a matter of study, so the activity here is limited to what appears in the Qur'an itself.",
-  "analogies": [
-   "We don't use comparisons for the forms of angels."
+  "simpleAnswer": "Yes, the angels exist. Allah created them from light. They always obey Allah, and each one has a task. We don't see them, but Allah told us about them.",
+  "intermediateAnswer": "Belief in the angels is one of the pillars of faith. Allah created them from light, as the Prophet ﷺ told us, and they are “those who do not disobey Allah in what He commands them but do what they are commanded.” They have tasks that Allah told us about: Gabriel brings down revelation to the prophets, some angels write down our deeds, some angels protect the human being by Allah's command, and the angel of death takes souls.",
+  "advancedAnswer": "The angels are a great unseen world, and we know about them only what revelation told us: they were created from light, they have wings “two or three or four”, and only Allah knows their number. We do not imagine their forms or draw them. Belief in the angels bears fruit in awareness of Allah (because there is someone writing), calm (because there are protectors by Allah's command), and love of obedience (because they are a model of obedience).",
+  "visualExperience": {
+    "title": "The tasks of the angels as the Qur'an told us",
+    "hint": "Tap each card to learn one task of the angels, and where we know it from.",
+    "cards": [
+      {
+        "front": "Gabriel, peace be upon him",
+        "back": "Brings down revelation from Allah to the prophets. (al-Baqarah 97)"
+      },
+      {
+        "front": "The noble scribes",
+        "back": "They write down a person's deeds. (al-Infitar 10–12)"
+      },
+      {
+        "front": "The guardians",
+        "back": "They protect the human being by Allah's command. (ar-Ra'd 11)"
+      },
+      {
+        "front": "The angel of death",
+        "back": "Takes souls when the appointed time comes. (as-Sajdah 11)"
+      }
+    ]
+  },
+  "examples": [
+    {
+      "title": "Writing",
+      "text": "When you smile, help, or say a kind word, it is written for you."
+    },
+    {
+      "title": "Protection",
+      "text": "We recite the remembrances, and Allah protects us with His angels."
+    }
   ],
-  "followUps": [
-   {"q": "Are there angels with me now?", "a": "Yes, Allah told us that with every person are angels who write down his deeds, and angels who protect him by Allah's command."},
-   {"q": "Do they write down my mistakes?", "a": "Allah is merciful; a good deed is written as ten, and repentance wipes out a sin. And a young child before puberty has no bad deeds written against him."}
+  "activities": [
+    {
+      "prompt": "Match the angel with his task as it appears in the Qur'an:",
+      "pairs": [
+        {
+          "left": "Gabriel",
+          "right": "Brings down revelation"
+        },
+        {
+          "left": "The noble scribes",
+          "right": "Write down deeds"
+        },
+        {
+          "left": "The angel of death",
+          "right": "Takes souls"
+        }
+      ]
+    },
+    {
+      "question": "What did Allah create the angels from, as the Prophet ﷺ told us?",
+      "options": [
+        "Light",
+        "Clay",
+        "Fire"
+      ],
+      "explain": "“The angels were created from light.”"
+    },
+    {
+      "statement": "We can draw the angels because we know what they look like.",
+      "explain": "We know only what Allah told us about their forms, so we neither imagine nor draw them."
+    }
   ],
-  "avoid": [
-   "Cartoon pictures of angels.",
-   "Threatening with the angels: “The angel will write it against you and you'll go to Hell.”"
-  ],
-  "extraResources": [
-   "The book “The World of the Righteous Angels” by Umar Sulayman al-Ashqar (for parents)."
+  "reflectionQuestion": "If the angels write down your deeds, which beautiful deed would you like to be written for you today?",
+  "parentGuide": {
+    "whyAsk": "The child hears about the angels in the Qur'an and the remembrances, or sees imaginary pictures of them in other cultures.",
+    "whatTheyWant": "To know the reality of the angels and their relationship with him.",
+    "suggestedAnswers": {
+      "4-6": "Yes, Allah created the angels from light, and they always obey Allah, and some of them write down our beautiful deeds.",
+      "7-9": "Belief in the angels is one of the pillars of faith. They have tasks: Gabriel with revelation, the scribes, the guardians, and the angel of death.",
+      "10-12": "An unseen world known only through revelation; they were created from light, are protected from disobedience, and we don't imagine their forms. Belief in them bears fruit in awareness and calm."
+    },
+    "deeperExplanation": "Avoid presenting the “angel of death” in a frightening way to young children; it is enough that he carries out Allah's command when the appointed time ends. And avoid the common pictures of angels (children with wings), which come from other cultures and are not from Islam. The name Michael appears in the Qur'an (al-Baqarah 98), while specifying the tasks of some angels such as Israfil and the blowing of the trumpet comes in the Sunnah and reports, and some of their details are a matter of study, so the activity here is limited to what appears in the Qur'an itself.",
+    "analogies": [
+      "We don't use comparisons for the forms of angels."
+    ],
+    "followUps": [
+      {
+        "q": "Are there angels with me now?",
+        "a": "Yes, Allah told us that with every person are angels who write down his deeds, and angels who protect him by Allah's command."
+      },
+      {
+        "q": "Do they write down my mistakes?",
+        "a": "Allah is merciful; a good deed is written as ten, and repentance wipes out a sin. And a young child before puberty has no bad deeds written against him."
+      }
+    ],
+    "avoid": [
+      "Cartoon pictures of angels.",
+      "Threatening with the angels: “The angel will write it against you and you'll go to Hell.”"
+    ],
+    "extraResources": [
+      "The book “The World of the Righteous Angels” by Umar Sulayman al-Ashqar (for parents)."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“They do not disobey Allah in what He commands them but do what they are commanded.”",
+      "source": "Surat at-Tahrim, verse 6"
+    },
+    {
+      "translation": "“Praise be to Allah, Creator of the heavens and the earth, who made the angels messengers having wings, two or three or four.”",
+      "source": "Surah Fatir, verse 1"
+    },
+    {
+      "translation": "“Say, ‘Whoever is an enemy to Gabriel – it is he who has brought it down upon your heart by permission of Allah.’”",
+      "source": "Surat al-Baqarah, verse 97"
+    },
+    {
+      "translation": "“And indeed, over you are guardians, noble and recording; they know whatever you do.”",
+      "source": "Surat al-Infitar, verses 10–12"
+    },
+    {
+      "translation": "“For each one are successive angels before and behind him who protect him by the command of Allah.”",
+      "source": "Surat ar-Ra'd, verse 11"
+    },
+    {
+      "translation": "“Say, ‘The angel of death will take you who has been entrusted with you.’”",
+      "source": "Surat as-Sajdah, verse 11"
+    },
+    {
+      "translation": "“The angels were created from light, and the jinn were created from a smokeless flame of fire, and Adam was created from what has been described to you.”",
+      "source": "Sahih Muslim (2996), from the hadith of Aisha, may Allah be pleased with her"
+    },
+    {
+      "translation": "“The pen has been lifted from three… and from the boy until he reaches puberty…”",
+      "source": "Sunan Abi Dawud (4403) and others, and al-Albani graded it authentic",
+      "note": "Evidence that a young child is not held accountable before puberty."
+    }
   ]
- },
- "references": [
-  {"translation": "“They do not disobey Allah in what He commands them but do what they are commanded.”", "source": "Surat at-Tahrim, verse 6"},
-  {"translation": "“Praise be to Allah, Creator of the heavens and the earth, who made the angels messengers having wings, two or three or four.”", "source": "Surah Fatir, verse 1"},
-  {"translation": "“Say, ‘Whoever is an enemy to Gabriel – it is he who has brought it down upon your heart by permission of Allah.’”", "source": "Surat al-Baqarah, verse 97"},
-  {"translation": "“And indeed, over you are guardians, noble and recording; they know whatever you do.”", "source": "Surat al-Infitar, verses 10–12"},
-  {"translation": "“For each one are successive angels before and behind him who protect him by the command of Allah.”", "source": "Surat ar-Ra'd, verse 11"},
-  {"translation": "“Say, ‘The angel of death will take you who has been entrusted with you.’”", "source": "Surat as-Sajdah, verse 11"},
-  {"translation": "“The angels were created from light, and the jinn were created from a smokeless flame of fire, and Adam was created from what has been described to you.”", "source": "Sahih Muslim (2996), from the hadith of Aisha, may Allah be pleased with her"},
-  {"translation": "“The pen has been lifted from three… and from the boy until he reaches puberty…”", "source": "Sunan Abi Dawud (4403) and others, and al-Albani graded it authentic", "note": "Evidence that a young child is not held accountable before puberty."}
- ]
 }

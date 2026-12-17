@@ -1,67 +1,141 @@
 {
- "title": "How do we know Allah's power from His creation?",
- "keywords": ["power of allah", "signs of allah", "creatures", "nature", "seed", "bee", "camel", "mountains"],
- "introduction": {
-  "munir": "I took out my magnifying glass! In every small thing around us there are great wonders. Let's become explorers.",
-  "warmUp": "The Qur'an invites us: “Then do they not look at the camels, how they are created?” That is, Allah loves us to look and reflect.",
-  "thinkFirst": {
-   "prompt": "Can a very small seed become a huge tree?",
-   "options": ["Yes, by Allah's permission", "No, that's impossible", "I don't know"],
-   "reply": "Let's watch the seed step by step!"
-  }
- },
- "simpleAnswer": "We look around and see wonders: a small seed becomes a tree, a bee makes honey, and mountains stand high. All this tells us that Allah is able to do everything.",
- "intermediateAnswer": "Allah commanded us to reflect on His creation: on the camels, how they were created, on the sky, how it was raised, on the mountains, how they were set up, and on the earth, how it was spread out. Reflecting lets us see power and wisdom: the seed has in it everything it needs to become a tree, and the bee builds perfect hexagonal homes, and makes honey in which there is healing for people.",
- "advancedAnswer": "Reflecting on creation is a Qur'anic act of worship: “Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding.” And the further science advances, the more we learn about the fine details of creation: the genetic code in the cell, the system of photosynthesis that turns sunlight into food, and the ecological balance between living things. This does not “prove” Allah experimentally, but it reveals the traces of knowledge, wisdom and power, and increases the believer in humility.",
- "visualExperience": {
-  "title": "The journey of the seed",
-  "stages": [
-   "A small seed in the soil, looking like nothing.",
-   "It drank water, and roots came out of it heading downwards.",
-   "A green stem came out heading towards the light!",
-   "The leaves appeared, and began making food from sunlight.",
-   "The plant grew big and flowered. Glory be to Allah!"
+  "title": "How do we know Allah's power from His creation?",
+  "keywords": [
+    "power of allah",
+    "signs of allah",
+    "creatures",
+    "nature",
+    "seed",
+    "bee",
+    "camel",
+    "mountains"
   ],
-  "ending": "Who told the roots to go down, and the stem to climb up to the light? It is Allah, who “gave each thing its form and then guided it”."
- },
- "examples": [
-  {"title": "The bee", "text": "It builds perfect hexagonal homes, and makes honey “in which there is healing for people”."},
-  {"title": "The mountains", "text": "Tall and great, they invite us to reflect on how they were set up."},
-  {"title": "The sea", "text": "In it are many creatures most of which we don't know, and delicious food comes out of it."}
- ],
- "activities": [
-  {"prompt": "Put the stages of a plant's growth in order:", "items": ["Seed", "Roots", "Small stem", "Leaves", "Flower"], "explain": "This is how a plant grows by Allah's permission."},
-  {"prompt": "Match the creature with one of its wonders:", "pairs": [{"left": "The bee", "right": "Makes honey"}, {"left": "The green leaf", "right": "Makes food from sunlight"}, {"left": "The seed", "right": "Becomes a big tree"}]},
-  {"question": "What does the Qur'an ask of us when it says: “Then do they not look at the camels, how they are created?”", "options": ["To reflect and think about Allah's creation", "To be afraid of camels", "Not to care about animals"], "explain": "Reflecting on creatures increases our knowledge of Allah."}
- ],
- "reflectionQuestion": "Go to the window or the garden, and choose something to look at closely for a whole minute. What did you discover?",
- "parentGuide": {
-  "whyAsk": "A child is an explorer by nature, and the question is a chance to turn the love of exploring into glorifying Allah.",
-  "whatTheyWant": "He wants amazing, concrete examples.",
-  "suggestedAnswers": {
-   "4-6": "Look at the tiny seed, how it becomes a tree! Allah is able to do everything.",
-   "7-9": "The Qur'an invites us to reflect on the camels, the sky, the mountains and the earth. In every creature there is wisdom that points to Allah's power.",
-   "10-12": "Reflection is a Qur'anic act of worship, and science reveals the fine details of creation such as the cell and photosynthesis, so the believer grows in certainty and humility."
+  "introduction": {
+    "munir": "I took out my magnifying glass! In every small thing around us there are great wonders. Let's become explorers.",
+    "warmUp": "The Qur'an invites us: “Then do they not look at the camels, how they are created?” That is, Allah loves us to look and reflect.",
+    "thinkFirst": {
+      "prompt": "Can a very small seed become a huge tree?",
+      "options": [
+        "Yes, by Allah's permission",
+        "No, that's impossible",
+        "I don't know"
+      ],
+      "reply": "Let's watch the seed step by step!"
+    }
   },
-  "deeperExplanation": "A suggested activity: plant a bean or lentil seed in damp cotton wool and watch it for a week, writing down observations. The child links observing with glorifying Allah, without exaggeration or inaccurate scientific claims.",
-  "analogies": [
-   "The seed as a small box that holds the whole map of the tree."
+  "simpleAnswer": "We look around and see wonders: a small seed becomes a tree, a bee makes honey, and mountains stand high. All this tells us that Allah is able to do everything.",
+  "intermediateAnswer": "Allah commanded us to reflect on His creation: on the camels, how they were created, on the sky, how it was raised, on the mountains, how they were set up, and on the earth, how it was spread out. Reflecting lets us see power and wisdom: the seed has in it everything it needs to become a tree, and the bee builds perfect hexagonal homes, and makes honey in which there is healing for people.",
+  "advancedAnswer": "Reflecting on creation is a Qur'anic act of worship: “Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding.” And the further science advances, the more we learn about the fine details of creation: the genetic code in the cell, the system of photosynthesis that turns sunlight into food, and the ecological balance between living things. This does not “prove” Allah experimentally, but it reveals the traces of knowledge, wisdom and power, and increases the believer in humility.",
+  "visualExperience": {
+    "title": "The journey of the seed",
+    "stages": [
+      "A small seed in the soil, looking like nothing.",
+      "It drank water, and roots came out of it heading downwards.",
+      "A green stem came out heading towards the light!",
+      "The leaves appeared, and began making food from sunlight.",
+      "The plant grew big and flowered. Glory be to Allah!"
+    ],
+    "ending": "Who told the roots to go down, and the stem to climb up to the light? It is Allah, who “gave each thing its form and then guided it”."
+  },
+  "examples": [
+    {
+      "title": "The bee",
+      "text": "It builds perfect hexagonal homes, and makes honey “in which there is healing for people”."
+    },
+    {
+      "title": "The mountains",
+      "text": "Tall and great, they invite us to reflect on how they were set up."
+    },
+    {
+      "title": "The sea",
+      "text": "In it are many creatures most of which we don't know, and delicious food comes out of it."
+    }
   ],
-  "followUps": [
-   {"q": "How does the seed know which way is up?", "a": "Roots respond to gravity and so grow downwards, and the stem grows towards the light. These are laws Allah placed in plants."}
+  "activities": [
+    {
+      "prompt": "Put the stages of a plant's growth in order:",
+      "items": [
+        "Seed",
+        "Roots",
+        "Small stem",
+        "Leaves",
+        "Flower"
+      ],
+      "explain": "This is how a plant grows by Allah's permission."
+    },
+    {
+      "prompt": "Match the creature with one of its wonders:",
+      "pairs": [
+        {
+          "left": "The bee",
+          "right": "Makes honey"
+        },
+        {
+          "left": "The green leaf",
+          "right": "Makes food from sunlight"
+        },
+        {
+          "left": "The seed",
+          "right": "Becomes a big tree"
+        }
+      ]
+    },
+    {
+      "question": "What does the Qur'an ask of us when it says: “Then do they not look at the camels, how they are created?”",
+      "options": [
+        "To reflect and think about Allah's creation",
+        "To be afraid of camels",
+        "Not to care about animals"
+      ],
+      "explain": "Reflecting on creatures increases our knowledge of Allah."
+    }
   ],
-  "avoid": [
-   "Claiming exciting scientific facts that are not documented."
-  ],
-  "extraResources": [
-   "The tafsir of verses 17–20 of Surat al-Ghashiyah, and verses 68–69 of Surat an-Nahl."
+  "reflectionQuestion": "Go to the window or the garden, and choose something to look at closely for a whole minute. What did you discover?",
+  "parentGuide": {
+    "whyAsk": "A child is an explorer by nature, and the question is a chance to turn the love of exploring into glorifying Allah.",
+    "whatTheyWant": "He wants amazing, concrete examples.",
+    "suggestedAnswers": {
+      "4-6": "Look at the tiny seed, how it becomes a tree! Allah is able to do everything.",
+      "7-9": "The Qur'an invites us to reflect on the camels, the sky, the mountains and the earth. In every creature there is wisdom that points to Allah's power.",
+      "10-12": "Reflection is a Qur'anic act of worship, and science reveals the fine details of creation such as the cell and photosynthesis, so the believer grows in certainty and humility."
+    },
+    "deeperExplanation": "A suggested activity: plant a bean or lentil seed in damp cotton wool and watch it for a week, writing down observations. The child links observing with glorifying Allah, without exaggeration or inaccurate scientific claims.",
+    "analogies": [
+      "The seed as a small box that holds the whole map of the tree."
+    ],
+    "followUps": [
+      {
+        "q": "How does the seed know which way is up?",
+        "a": "Roots respond to gravity and so grow downwards, and the stem grows towards the light. These are laws Allah placed in plants."
+      }
+    ],
+    "avoid": [
+      "Claiming exciting scientific facts that are not documented."
+    ],
+    "extraResources": [
+      "The tafsir of verses 17–20 of Surat al-Ghashiyah, and verses 68–69 of Surat an-Nahl."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“Then do they not look at the camels – how they are created? And at the sky – how it is raised? And at the mountains – how they are erected? And at the earth – how it is spread out?”",
+      "source": "Surat al-Ghashiyah, verses 17–20"
+    },
+    {
+      "translation": "“Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding.”",
+      "source": "Surah Al Imran, verse 190"
+    },
+    {
+      "translation": "“There emerges from their bellies a drink, varying in colours, in which there is healing for people.”",
+      "source": "Surat an-Nahl, verse 69"
+    },
+    {
+      "translation": "“He said, ‘Our Lord is the One who gave each thing its form and then guided it.’”",
+      "source": "Surah Ta-Ha, verse 50"
+    },
+    {
+      "text": "Roots grow downwards through gravitropism, the stem grows towards light through phototropism, and leaves make food through photosynthesis.",
+      "source": "School biology books"
+    }
   ]
- },
- "references": [
-  {"translation": "“Then do they not look at the camels – how they are created? And at the sky – how it is raised? And at the mountains – how they are erected? And at the earth – how it is spread out?”", "source": "Surat al-Ghashiyah, verses 17–20"},
-  {"translation": "“Indeed, in the creation of the heavens and the earth and the alternation of the night and the day are signs for those of understanding.”", "source": "Surah Al Imran, verse 190"},
-  {"translation": "“There emerges from their bellies a drink, varying in colours, in which there is healing for people.”", "source": "Surat an-Nahl, verse 69"},
-  {"translation": "“He said, ‘Our Lord is the One who gave each thing its form and then guided it.’”", "source": "Surah Ta-Ha, verse 50"},
-  {"text": "Roots grow downwards through gravitropism, the stem grows towards light through phototropism, and leaves make food through photosynthesis.", "source": "School biology books"}
- ]
 }

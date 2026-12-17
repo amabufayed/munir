@@ -1,69 +1,140 @@
 {
- "title": "Why do we die?",
- "keywords": ["death", "we die", "why do we die", "died", "passing away", "loss", "grandpa died"],
- "introduction": {
-  "munir": "This question needs a calm heart. Maybe you asked it because you lost someone you love, or maybe you are just thinking. Either way, your question is important, and I'm here with you.",
-  "warmUp": "Come, let's think of life as a journey with stations.",
-  "thinkFirst": {
-   "prompt": "Is death the end of everything?",
-   "options": ["Yes, the end of everything", "No, it is a move to another life", "I don't know"],
-   "reply": "We will discover together that death is not the end, but a door to another station in our journey."
-  }
- },
- "simpleAnswer": "Life in this world is a short journey, and then a person moves on to Allah. Death is not the end, but a move. And the believer who does good is awaited afterwards by the lasting bliss of Paradise, where there is no tiredness and no sadness.",
- "intermediateAnswer": "Allah made this worldly life a place of testing and work, and gave it an end: “Every soul will taste death.” If we stayed in this world forever, there would be no Hereafter in which we are rewarded for our deeds. Death is the soul's move to Allah, and then Allah raises people on the Day of Judgement. Being sad for those we love is natural, and the Prophet ﷺ wept when his son Ibrahim died, and said that the heart grieves and the eye weeps, and we say only what pleases our Lord.",
- "advancedAnswer": "Death in the Islamic view is not nothingness, but a move from the home of work to the barzakh and then the home of reward. Among its wisdoms: that worldly life is limited so that deeds have value, and that lifespans are in Allah's hands alone, with an appointed time that does not come early or late. Death is not a punishment; the prophets and the righteous died, and even the Prophet ﷺ died, and he was the most beloved of creation to Allah. The faith-based way of dealing with loss combines accepting natural sadness, patience, praying for the deceased, and hope of meeting loved ones in Paradise.",
- "visualExperience": {
-  "title": "The stations of the human journey",
-  "stations": [
-   {"label": "Before we are born", "text": "Allah created us in our mothers' wombs, and wrote a lifespan for each of us."},
-   {"label": "Worldly life", "text": "We live, learn, play and do good. This is the station of work."},
-   {"label": "Death and the barzakh", "text": "The soul moves to Allah, and we wait for the Day of Judgement. We know its details only as Allah told us."},
-   {"label": "The Day of Judgement", "text": "Allah raises all people, and rewards each person for his deeds with justice and mercy."},
-   {"label": "Paradise", "text": "The reward of the believers: lasting bliss, with no death and no sadness in it."}
+  "title": "Why do we die?",
+  "keywords": [
+    "death",
+    "we die",
+    "why do we die",
+    "died",
+    "passing away",
+    "loss",
+    "grandpa died"
   ],
-  "note": "We don't draw Paradise or the barzakh; they are part of the unseen that we believe in as Allah told us, without imagining."
- },
- "examples": [
-  {"title": "The traveller", "text": "A traveller knows that his journey will end and he will reach his home. This world is a journey, and the believer hopes to reach Paradise."},
-  {"title": "The seasons", "text": "Leaves fall in autumn, but the tree knows that spring is coming."}
- ],
- "activities": [
-  {"statement": "Being sad and crying for someone who has died is forbidden in Islam.", "explain": "Sadness is natural, and the Prophet ﷺ wept for his son Ibrahim. What matters is that we don't say what angers Allah."},
-  {"prompt": "Put the stations of the human journey in order:", "items": ["Worldly life", "Death", "The Day of Judgement", "Paradise for the believers"], "explain": "This is the human journey as Allah told us."},
-  {"question": "What can we do for someone we love if he dies?", "options": ["Forget him completely", "Pray for him, give charity on his behalf and remember his goodness", "Nothing"], "explain": "A du'a for the deceased reaches him and benefits him by Allah's permission."}
- ],
- "reflectionQuestion": "If this world is a short journey, what is the loveliest thing you would like to carry with you from it?",
- "parentGuide": {
-  "whyAsk": "Often after the death of a relative or a pet, after hearing news, or out of fear of losing parents.",
-  "whatTheyWant": "To understand, but most importantly to feel safe. Often behind the question is: “Will you die? And who will look after me?”",
-  "suggestedAnswers": {
-   "4-6": "All people live in this world for a time, and then go to Allah. The believers enter Paradise where there is no sadness. And I'm here with you, and I hope to live with you for a long time, God willing.",
-   "7-9": "This world is a place of work with an end, and death is a move to Allah, not the end of everything. Sadness is natural, and the Prophet ﷺ wept.",
-   "10-12": "Death is a move from the home of work to the home of reward, and lifespans are by an appointed time. Death is not a punishment; the prophets died. We deal with loss with patience, du'a and hope."
+  "introduction": {
+    "munir": "This question needs a calm heart. Maybe you asked it because you lost someone you love, or maybe you are just thinking. Either way, your question is important, and I'm here with you.",
+    "warmUp": "Come, let's think of life as a journey with stations.",
+    "thinkFirst": {
+      "prompt": "Is death the end of everything?",
+      "options": [
+        "Yes, the end of everything",
+        "No, it is a move to another life",
+        "I don't know"
+      ],
+      "reply": "We will discover together that death is not the end, but a door to another station in our journey."
+    }
   },
-  "deeperExplanation": "Child-development specialists recommend using clear words (“died”) instead of vague expressions (“slept” or “travelled”), which may cause a fear of sleep or an expectation of return. Practical reassurance matters (who will look after you), as does not hiding sadness completely, but modelling balanced sadness together with du'a. If signs of severe, continuing sadness or disturbance in sleep and eating appear for a long time, consult a specialist.",
-  "analogies": [
-   "The journey and its stations.",
-   "Autumn and spring (as an approximation, making clear that resurrection is a reality and not just a comparison)."
+  "simpleAnswer": "Life in this world is a short journey, and then a person moves on to Allah. Death is not the end, but a move. And the believer who does good is awaited afterwards by the lasting bliss of Paradise, where there is no tiredness and no sadness.",
+  "intermediateAnswer": "Allah made this worldly life a place of testing and work, and gave it an end: “Every soul will taste death.” If we stayed in this world forever, there would be no Hereafter in which we are rewarded for our deeds. Death is the soul's move to Allah, and then Allah raises people on the Day of Judgement. Being sad for those we love is natural, and the Prophet ﷺ wept when his son Ibrahim died, and said that the heart grieves and the eye weeps, and we say only what pleases our Lord.",
+  "advancedAnswer": "Death in the Islamic view is not nothingness, but a move from the home of work to the barzakh and then the home of reward. Among its wisdoms: that worldly life is limited so that deeds have value, and that lifespans are in Allah's hands alone, with an appointed time that does not come early or late. Death is not a punishment; the prophets and the righteous died, and even the Prophet ﷺ died, and he was the most beloved of creation to Allah. The faith-based way of dealing with loss combines accepting natural sadness, patience, praying for the deceased, and hope of meeting loved ones in Paradise.",
+  "visualExperience": {
+    "title": "The stations of the human journey",
+    "stations": [
+      {
+        "label": "Before we are born",
+        "text": "Allah created us in our mothers' wombs, and wrote a lifespan for each of us."
+      },
+      {
+        "label": "Worldly life",
+        "text": "We live, learn, play and do good. This is the station of work."
+      },
+      {
+        "label": "Death and the barzakh",
+        "text": "The soul moves to Allah, and we wait for the Day of Judgement. We know its details only as Allah told us."
+      },
+      {
+        "label": "The Day of Judgement",
+        "text": "Allah raises all people, and rewards each person for his deeds with justice and mercy."
+      },
+      {
+        "label": "Paradise",
+        "text": "The reward of the believers: lasting bliss, with no death and no sadness in it."
+      }
+    ],
+    "note": "We don't draw Paradise or the barzakh; they are part of the unseen that we believe in as Allah told us, without imagining."
+  },
+  "examples": [
+    {
+      "title": "The traveller",
+      "text": "A traveller knows that his journey will end and he will reach his home. This world is a journey, and the believer hopes to reach Paradise."
+    },
+    {
+      "title": "The seasons",
+      "text": "Leaves fall in autumn, but the tree knows that spring is coming."
+    }
   ],
-  "followUps": [
-   {"q": "Will you die, Mum / Dad?", "a": "All people die one day, but I hope to live long and see you grow up, God willing. And we ask Allah to gather us in Paradise."},
-   {"q": "Does the dead person feel pain?", "a": "We know of the unseen only what Allah told us. We know that Allah is the Most Merciful of the merciful, and that du'a benefits the deceased."}
+  "activities": [
+    {
+      "statement": "Being sad and crying for someone who has died is forbidden in Islam.",
+      "explain": "Sadness is natural, and the Prophet ﷺ wept for his son Ibrahim. What matters is that we don't say what angers Allah."
+    },
+    {
+      "prompt": "Put the stations of the human journey in order:",
+      "items": [
+        "Worldly life",
+        "Death",
+        "The Day of Judgement",
+        "Paradise for the believers"
+      ],
+      "explain": "This is the human journey as Allah told us."
+    },
+    {
+      "question": "What can we do for someone we love if he dies?",
+      "options": [
+        "Forget him completely",
+        "Pray for him, give charity on his behalf and remember his goodness",
+        "Nothing"
+      ],
+      "explain": "A du'a for the deceased reaches him and benefits him by Allah's permission."
+    }
   ],
-  "avoid": [
-   "“Grandpa went to sleep and won't wake up” — it may link sleep with death.",
-   "“Allah took him because He loves him more than us” — it may make the child afraid that Allah loves him.",
-   "Detailed stories of the punishment of the grave with young children."
-  ],
-  "extraResources": [
-   "Sahih al-Bukhari, the Book of Funerals (the chapter on the Prophet's ﷺ saying: “We are grieved for you”)."
+  "reflectionQuestion": "If this world is a short journey, what is the loveliest thing you would like to carry with you from it?",
+  "parentGuide": {
+    "whyAsk": "Often after the death of a relative or a pet, after hearing news, or out of fear of losing parents.",
+    "whatTheyWant": "To understand, but most importantly to feel safe. Often behind the question is: “Will you die? And who will look after me?”",
+    "suggestedAnswers": {
+      "4-6": "All people live in this world for a time, and then go to Allah. The believers enter Paradise where there is no sadness. And I'm here with you, and I hope to live with you for a long time, God willing.",
+      "7-9": "This world is a place of work with an end, and death is a move to Allah, not the end of everything. Sadness is natural, and the Prophet ﷺ wept.",
+      "10-12": "Death is a move from the home of work to the home of reward, and lifespans are by an appointed time. Death is not a punishment; the prophets died. We deal with loss with patience, du'a and hope."
+    },
+    "deeperExplanation": "Child-development specialists recommend using clear words (“died”) instead of vague expressions (“slept” or “travelled”), which may cause a fear of sleep or an expectation of return. Practical reassurance matters (who will look after you), as does not hiding sadness completely, but modelling balanced sadness together with du'a. If signs of severe, continuing sadness or disturbance in sleep and eating appear for a long time, consult a specialist.",
+    "analogies": [
+      "The journey and its stations.",
+      "Autumn and spring (as an approximation, making clear that resurrection is a reality and not just a comparison)."
+    ],
+    "followUps": [
+      {
+        "q": "Will you die, Mum / Dad?",
+        "a": "All people die one day, but I hope to live long and see you grow up, God willing. And we ask Allah to gather us in Paradise."
+      },
+      {
+        "q": "Does the dead person feel pain?",
+        "a": "We know of the unseen only what Allah told us. We know that Allah is the Most Merciful of the merciful, and that du'a benefits the deceased."
+      }
+    ],
+    "avoid": [
+      "“Grandpa went to sleep and won't wake up” — it may link sleep with death.",
+      "“Allah took him because He loves him more than us” — it may make the child afraid that Allah loves him.",
+      "Detailed stories of the punishment of the grave with young children."
+    ],
+    "extraResources": [
+      "Sahih al-Bukhari, the Book of Funerals (the chapter on the Prophet's ﷺ saying: “We are grieved for you”)."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“Every soul will taste death. And We test you with evil and with good as a trial; and to Us you will be returned.”",
+      "source": "Surat al-Anbiya, verse 35"
+    },
+    {
+      "translation": "“Who created death and life to test you as to which of you is best in deed.”",
+      "source": "Surat al-Mulk, verse 2"
+    },
+    {
+      "translation": "“And when their term has come, they will not remain behind an hour, nor will they precede it.”",
+      "source": "Surat an-Nahl, verse 61"
+    },
+    {
+      "translation": "“The eye weeps and the heart grieves, and we say only what pleases our Lord. And indeed, O Ibrahim, we are grieved by your parting.”",
+      "source": "Sahih al-Bukhari (1303) and Sahih Muslim (2315), from the hadith of Anas ibn Malik, may Allah be pleased with him"
+    }
   ]
- },
- "references": [
-  {"translation": "“Every soul will taste death. And We test you with evil and with good as a trial; and to Us you will be returned.”", "source": "Surat al-Anbiya, verse 35"},
-  {"translation": "“Who created death and life to test you as to which of you is best in deed.”", "source": "Surat al-Mulk, verse 2"},
-  {"translation": "“And when their term has come, they will not remain behind an hour, nor will they precede it.”", "source": "Surat an-Nahl, verse 61"},
-  {"translation": "“The eye weeps and the heart grieves, and we say only what pleases our Lord. And indeed, O Ibrahim, we are grieved by your parting.”", "source": "Sahih al-Bukhari (1303) and Sahih Muslim (2315), from the hadith of Anas ibn Malik, may Allah be pleased with him"}
- ]
 }

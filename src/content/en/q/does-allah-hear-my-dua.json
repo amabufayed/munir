@@ -1,60 +1,122 @@
 {
- "title": "Does Allah hear my supplication?",
- "keywords": ["hear", "dua", "supplication", "my dua", "allah hears me", "the all-hearing", "whisper", "secret"],
- "introduction": {
-  "munir": "Sometimes I make du'a very quietly, and sometimes only in my heart. So does He hear me? Let's try it out!",
-  "warmUp": "One of Allah's names is “the All-Hearing”. What do you think it means?",
-  "thinkFirst": {
-   "prompt": "If you call on Allah in your heart, with no voice, does He hear you?",
-   "options": ["Yes, He knows what is in my heart", "No, I have to raise my voice", "I don't know"],
-   "reply": "Let's move the voice slider and see!"
-  }
- },
- "simpleAnswer": "Yes! Allah always hears you: whether you call out loudly, whisper, or make du'a in your heart. Allah is the All-Hearing, the Near.",
- "intermediateAnswer": "One of Allah's names is “the All-Hearing”. He hears all voices at the same time, in all languages, without anything getting mixed up for Him. He even knows what is in hearts before we speak. He said: “When My servants ask you about Me, I am near; I answer the call of the caller when he calls on Me”, and He said: “Call on Me, and I will respond to you.”",
- "advancedAnswer": "Allah's hearing is an attribute of perfection that is not like our hearing: we hear with limited ears, sounds get mixed up for us, and we can't hear what is far or hidden. But Allah hears the secret and what is even more hidden, and He knows the thoughts of hearts. Allah heard the woman who came to complain to the Prophet ﷺ about her husband, and He revealed: “Allah has heard the speech of the one who argues with you about her husband.” So a quiet du'a and a du'a of the heart are heard, though speaking with the tongue while the heart is present is more complete in the worship of du'a.",
- "visualExperience": {
-  "title": "From a loud voice to the whisper of the heart",
-  "levels": ["A du'a in a loud voice", "A du'a in a normal voice", "A du'a in a whisper", "A du'a in the heart"],
-  "ending": "However quiet your voice is, even if your du'a is only in your heart, Allah hears it and knows it. “Indeed, He knows the secret and what is even more hidden.”"
- },
- "examples": [
-  {"title": "At night", "text": "When you are alone in your bed and you make du'a, Allah hears you."},
-  {"title": "In every language", "text": "Millions of people call on Him in different languages at the same moment, and Allah hears them all."}
- ],
- "activities": [
-  {"question": "Which name of Allah means that He hears everything?", "options": ["The All-Hearing", "The Creator", "The Provider"], "explain": "Allah is “the All-Hearing”, who hears every sound, even a whisper."},
-  {"statement": "Allah only hears a du'a made in a loud voice.", "explain": "Allah hears a whisper and knows what is in the heart."},
-  {"prompt": "Put them in order from the loudest to the most hidden:", "items": ["A loud voice", "A normal voice", "A whisper", "Words in the heart"], "explain": "And Allah hears or knows all of them!"}
- ],
- "reflectionQuestion": "What du'a would you like to say to Allah right now, even if only in your heart?",
- "parentGuide": {
-  "whyAsk": "The child sees that those around him only hear him if he raises his voice or comes close, so he wonders about Allah.",
-  "whatTheyWant": "He needs reassurance that he has a personal, direct relationship with Allah, and that his small voice is heard.",
-  "suggestedAnswers": {
-   "4-6": "Yes, Allah always hears you, even if you whisper or make du'a in your heart.",
-   "7-9": "Allah, the All-Hearing, hears all voices at the same time and knows what is in hearts, and He is near and answers du'a.",
-   "10-12": "Allah's hearing is an attribute of perfection that is not like our hearing; He hears the secret and the open without limits. He heard the complaint of the woman who argued, and revealed Qur'an about it."
+  "title": "Does Allah hear my supplication?",
+  "keywords": [
+    "hear",
+    "dua",
+    "supplication",
+    "my dua",
+    "allah hears me",
+    "the all-hearing",
+    "whisper",
+    "secret"
+  ],
+  "introduction": {
+    "munir": "Sometimes I make du'a very quietly, and sometimes only in my heart. So does He hear me? Let's try it out!",
+    "warmUp": "One of Allah's names is “the All-Hearing”. What do you think it means?",
+    "thinkFirst": {
+      "prompt": "If you call on Allah in your heart, with no voice, does He hear you?",
+      "options": [
+        "Yes, He knows what is in my heart",
+        "No, I have to raise my voice",
+        "I don't know"
+      ],
+      "reply": "Let's move the voice slider and see!"
+    }
   },
-  "deeperExplanation": "“The All-Hearing” is one of Allah's beautiful names, and His hearing includes perceiving all sounds, and also carries the meaning of responding, as in our saying “Allah hears whoever praises Him.” Aisha, may Allah be pleased with her, said that Allah's hearing encompassed all voices: the woman who argued was complaining in a corner of the house and Aisha did not hear some of her words, and Allah heard them (reported by al-Bukhari in a suspended chain, and by others).",
-  "analogies": [
-   "We don't liken Allah's hearing to anything, but you can say: “Even your mum doesn't hear you if you whisper from far away, but Allah always hears you.”"
+  "simpleAnswer": "Yes! Allah always hears you: whether you call out loudly, whisper, or make du'a in your heart. Allah is the All-Hearing, the Near.",
+  "intermediateAnswer": "One of Allah's names is “the All-Hearing”. He hears all voices at the same time, in all languages, without anything getting mixed up for Him. He even knows what is in hearts before we speak. He said: “When My servants ask you about Me, I am near; I answer the call of the caller when he calls on Me”, and He said: “Call on Me, and I will respond to you.”",
+  "advancedAnswer": "Allah's hearing is an attribute of perfection that is not like our hearing: we hear with limited ears, sounds get mixed up for us, and we can't hear what is far or hidden. But Allah hears the secret and what is even more hidden, and He knows the thoughts of hearts. Allah heard the woman who came to complain to the Prophet ﷺ about her husband, and He revealed: “Allah has heard the speech of the one who argues with you about her husband.” So a quiet du'a and a du'a of the heart are heard, though speaking with the tongue while the heart is present is more complete in the worship of du'a.",
+  "visualExperience": {
+    "title": "From a loud voice to the whisper of the heart",
+    "levels": [
+      "A du'a in a loud voice",
+      "A du'a in a normal voice",
+      "A du'a in a whisper",
+      "A du'a in the heart"
+    ],
+    "ending": "However quiet your voice is, even if your du'a is only in your heart, Allah hears it and knows it. “Indeed, He knows the secret and what is even more hidden.”"
+  },
+  "examples": [
+    {
+      "title": "At night",
+      "text": "When you are alone in your bed and you make du'a, Allah hears you."
+    },
+    {
+      "title": "In every language",
+      "text": "Millions of people call on Him in different languages at the same moment, and Allah hears them all."
+    }
   ],
-  "followUps": [
-   {"q": "So why doesn't He answer me with a voice?", "a": "Allah answers du'a in many ways: He gives you what you asked for, or He keeps a harm away from you, or He stores up the reward for you. See the question “Why aren't all our du'as answered?”"}
+  "activities": [
+    {
+      "question": "Which name of Allah means that He hears everything?",
+      "options": [
+        "The All-Hearing",
+        "The Creator",
+        "The Provider"
+      ],
+      "explain": "Allah is “the All-Hearing”, who hears every sound, even a whisper."
+    },
+    {
+      "statement": "Allah only hears a du'a made in a loud voice.",
+      "explain": "Allah hears a whisper and knows what is in the heart."
+    },
+    {
+      "prompt": "Put them in order from the loudest to the most hidden:",
+      "items": [
+        "A loud voice",
+        "A normal voice",
+        "A whisper",
+        "Words in the heart"
+      ],
+      "explain": "And Allah hears or knows all of them!"
+    }
   ],
-  "avoid": [
-   "“Allah won't hear you if you are naughty.” This ties acceptance to perfection and pushes the child away from du'a."
-  ],
-  "extraResources": [
-   "The tafsir of the beginning of Surat al-Mujadilah."
+  "reflectionQuestion": "What du'a would you like to say to Allah right now, even if only in your heart?",
+  "parentGuide": {
+    "whyAsk": "The child sees that those around him only hear him if he raises his voice or comes close, so he wonders about Allah.",
+    "whatTheyWant": "He needs reassurance that he has a personal, direct relationship with Allah, and that his small voice is heard.",
+    "suggestedAnswers": {
+      "4-6": "Yes, Allah always hears you, even if you whisper or make du'a in your heart.",
+      "7-9": "Allah, the All-Hearing, hears all voices at the same time and knows what is in hearts, and He is near and answers du'a.",
+      "10-12": "Allah's hearing is an attribute of perfection that is not like our hearing; He hears the secret and the open without limits. He heard the complaint of the woman who argued, and revealed Qur'an about it."
+    },
+    "deeperExplanation": "“The All-Hearing” is one of Allah's beautiful names, and His hearing includes perceiving all sounds, and also carries the meaning of responding, as in our saying “Allah hears whoever praises Him.” Aisha, may Allah be pleased with her, said that Allah's hearing encompassed all voices: the woman who argued was complaining in a corner of the house and Aisha did not hear some of her words, and Allah heard them (reported by al-Bukhari in a suspended chain, and by others).",
+    "analogies": [
+      "We don't liken Allah's hearing to anything, but you can say: “Even your mum doesn't hear you if you whisper from far away, but Allah always hears you.”"
+    ],
+    "followUps": [
+      {
+        "q": "So why doesn't He answer me with a voice?",
+        "a": "Allah answers du'a in many ways: He gives you what you asked for, or He keeps a harm away from you, or He stores up the reward for you. See the question “Why aren't all our du'as answered?”"
+      }
+    ],
+    "avoid": [
+      "“Allah won't hear you if you are naughty.” This ties acceptance to perfection and pushes the child away from du'a."
+    ],
+    "extraResources": [
+      "The tafsir of the beginning of Surat al-Mujadilah."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“And when My servants ask you about Me, indeed I am near. I respond to the call of the caller when he calls on Me.”",
+      "source": "Surat al-Baqarah, verse 186"
+    },
+    {
+      "translation": "“And your Lord said: Call on Me, and I will respond to you.”",
+      "source": "Surat Ghafir, verse 60"
+    },
+    {
+      "translation": "“And if you speak aloud, then indeed He knows the secret and what is even more hidden.”",
+      "source": "Surah Ta-Ha, verse 7"
+    },
+    {
+      "translation": "“Allah has certainly heard the speech of the one who argues with you concerning her husband and complains to Allah, and Allah hears your dialogue. Indeed, Allah is All-Hearing, All-Seeing.”",
+      "source": "Surat al-Mujadilah, verse 1"
+    },
+    {
+      "translation": "The saying of Aisha, may Allah be pleased with her: “Praise be to Allah whose hearing encompassed all voices…”",
+      "source": "Reported by al-Bukhari in a suspended chain in the Book of Tawhid, and connected by others such as an-Nasa'i and Ibn Majah"
+    }
   ]
- },
- "references": [
-  {"translation": "“And when My servants ask you about Me, indeed I am near. I respond to the call of the caller when he calls on Me.”", "source": "Surat al-Baqarah, verse 186"},
-  {"translation": "“And your Lord said: Call on Me, and I will respond to you.”", "source": "Surat Ghafir, verse 60"},
-  {"translation": "“And if you speak aloud, then indeed He knows the secret and what is even more hidden.”", "source": "Surah Ta-Ha, verse 7"},
-  {"translation": "“Allah has certainly heard the speech of the one who argues with you concerning her husband and complains to Allah, and Allah hears your dialogue. Indeed, Allah is All-Hearing, All-Seeing.”", "source": "Surat al-Mujadilah, verse 1"},
-  {"translation": "The saying of Aisha, may Allah be pleased with her: “Praise be to Allah whose hearing encompassed all voices…”", "source": "Reported by al-Bukhari in a suspended chain in the Book of Tawhid, and connected by others such as an-Nasa'i and Ibn Majah"}
- ]
 }

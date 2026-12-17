@@ -1,7 +1,7 @@
 // بعد vite build: ينسخ index.html لكل مسار (روابط مباشرة بلا إعدادات خادم)،
 // ويضبط SEO لكل صفحة، ويولّد sitemap.xml وrobots.txt وملف 404.html وService Worker.
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { categories } from '../src/content/categories';
 import { questionsAr } from '../src/content';
@@ -21,7 +21,10 @@ const trim = (s: string, n = 160) => (s.length > n ? s.slice(0, n - 1) + '…' :
 interface Route { path: string; lang: 'ar' | 'en'; title: string; desc: string; priority: string }
 
 const T = (s: string) => en[s] ?? s;
-const enQuestions: Question[] = questionsAr.map((q) => applyOverlay(q, JSON.parse(readFileSync(`src/content/en/q/${q.slug}.json`, 'utf8'))));
+const enQuestions: Question[] = questionsAr.map((q) => {
+  const f = `src/content/en/q/${q.slug}.json`;
+  return existsSync(f) ? applyOverlay(q, JSON.parse(readFileSync(f, 'utf8'))) : q;
+});
 
 const pages = [
   { path: '', ar: 'مُنير | كل سؤال بداية نور', desc: 'منصة تعليمية إسلامية تفاعلية مجانية تساعد الأطفال من 4 إلى 12 سنة على اكتشاف إجابات أسئلتهم الكبرى، وتساعد الوالدين على الحوار معهم.', priority: '1.0' },
@@ -90,6 +93,13 @@ for (const r of routes) {
     writeFileSync(join(DIST, dirPath, 'index.html'), pageHtml(r));
   }
 }
+
+// لوحة التحكم: صفحة ثابتة غير مفهرسة
+mkdirSync(join(DIST, 'admin'), { recursive: true });
+writeFileSync(
+  join(DIST, 'admin', 'index.html'),
+  html.replace(/<title>[\s\S]*?<\/title>/, '<title>لوحة التحكم | مُنير</title>').replace('</head>', '    <meta name="robots" content="noindex, nofollow" />\n  </head>'),
+);
 
 // 404.html: الواجهة نفسها (تعرض صفحة «ضاعت هذه الصفحة») لأي رابط غير معروف
 writeFileSync(join(DIST, '404.html'), html.replace(/<title>[\s\S]*?<\/title>/, '<title>الصفحة غير موجودة | مُنير</title>').replace('</head>', '    <meta name="robots" content="noindex" />\n  </head>'));

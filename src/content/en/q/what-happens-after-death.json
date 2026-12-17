@@ -1,68 +1,125 @@
 {
- "title": "What happens after death?",
- "keywords": ["after death", "the grave", "barzakh", "resurrection", "day of judgement", "the hereafter", "the soul"],
- "introduction": {
-  "munir": "This is a question about the unseen, so we won't imagine anything of our own. We will learn only from what Allah and His Messenger ﷺ told us.",
-  "warmUp": "Have you ever seen a dry land that rain fell on, and it became green?",
-  "thinkFirst": {
-   "prompt": "Can Allah bring a person back to life after his death?",
-   "options": ["Yes, Allah is able to do everything", "No", "I don't know"],
-   "reply": "The Qur'an gives us a lovely example from the earth and the rain. Come, let's see it!"
-  }
- },
- "simpleAnswer": "After death the soul goes to Allah, and the body is buried in the earth. Then on the Day of Judgement Allah brings people back to life, rewards each person for his deeds, and admits the believers to Paradise.",
- "intermediateAnswer": "Allah told us that after death there is a stage called the “barzakh”, which is between death and the Day of Judgement: “and behind them is a barrier until the Day they are resurrected.” Then the Day of Judgement comes, and Allah raises all people. And Allah gave us an example: the dead, dry earth, on which rain falls and it stirs and grows, so the One who gave it life is able to give life to the dead. And the believer is received by his Lord with mercy: “O reassured soul, return to your Lord, well-pleased and pleasing.”",
- "advancedAnswer": "The Muslim belief about the Last Day includes: the barzakh (life of the grave), then resurrection, then the gathering and reckoning, then the reward in Paradise or Hell. All this is part of the unseen that we believe in as it came, without asking how. The evidence for resurrection in the Qur'an is rational and tangible: the One who began creation is able to repeat it, “and it is easier for Him”, and the giving of life to the earth by rain is an example repeated before our eyes. And the reckoning is built on perfect justice and vast mercy, so no one is wronged even by the weight of an atom.",
- "visualExperience": {
-  "title": "The parable of the earth and the rain",
-  "stages": [
-   "A dry, cracked land, with no life in it.",
-   "Allah drove clouds over it.",
-   "Rain fell and watered the land.",
-   "The hidden seeds stirred, and plants came out.",
-   "The land turned green and flowered!"
+  "title": "What happens after death?",
+  "keywords": [
+    "after death",
+    "the grave",
+    "barzakh",
+    "resurrection",
+    "day of judgement",
+    "the hereafter",
+    "the soul"
   ],
-  "ending": "Allah said: “Indeed, the One who gave it life is able to give life to the dead. Indeed, He is over all things competent.” So the One who gives life to the earth after its death is able to give us life after death."
- },
- "examples": [
-  {"title": "The rain", "text": "Every time you see the earth turn green after rain, remember that Allah gives life to the dead."},
-  {"title": "The seed", "text": "A seed is buried in the earth, and then new life comes out by Allah's permission."}
- ],
- "activities": [
-  {"question": "What example did the Qur'an give of Allah's power to give life to the dead?", "options": ["Giving life to the earth with rain", "The sunset", "The blowing of the wind"], "explain": "“Indeed, the One who gave it life is able to give life to the dead.”"},
-  {"prompt": "Put the stages after death in order as Allah told us:", "items": ["Death", "The barzakh", "Resurrection on the Day of Judgement", "The reckoning", "Paradise for the believers"], "explain": "These are the stages of the Last Day in brief."},
-  {"statement": "We know all the details of what happens after death and can imagine it as we like.", "explain": "It is part of the unseen; we believe only what Allah told us."}
- ],
- "reflectionQuestion": "The next time you see rain, what will you remember?",
- "parentGuide": {
-  "whyAsk": "After the death of someone close, attending a funeral, or hearing a talk about the grave.",
-  "whatTheyWant": "A clear and reassuring picture, and sometimes reassurance about someone he loves who has died.",
-  "suggestedAnswers": {
-   "4-6": "The soul goes to Allah, and on the Day of Judgement Allah brings us back to life, and admits the believers to Paradise.",
-   "7-9": "After death comes the barzakh, then Allah raises people on the Day of Judgement. The One who gives life to the earth with rain gives life to the dead.",
-   "10-12": "The barzakh, then resurrection, gathering, reckoning and reward; the reckoning is justice and mercy. And all of it is unseen that we believe in as it came."
+  "introduction": {
+    "munir": "This is a question about the unseen, so we won't imagine anything of our own. We will learn only from what Allah and His Messenger ﷺ told us.",
+    "warmUp": "Have you ever seen a dry land that rain fell on, and it became green?",
+    "thinkFirst": {
+      "prompt": "Can Allah bring a person back to life after his death?",
+      "options": [
+        "Yes, Allah is able to do everything",
+        "No",
+        "I don't know"
+      ],
+      "reply": "The Qur'an gives us a lovely example from the earth and the rain. Come, let's see it!"
+    }
   },
-  "deeperExplanation": "We set the suggested age for this question at 7 and above, while keeping it available to everyone. For young children it is enough to say: “The soul is with Allah, and the believer is in Allah's mercy.” Avoid the details of the punishment of the grave with young children, without denying it, as it is established in authentic hadiths, and it is presented to older children in the context of balance with the bliss of the grave for believers.",
-  "analogies": [
-   "Giving life to the earth with rain (a Qur'anic comparison)."
+  "simpleAnswer": "After death the soul goes to Allah, and the body is buried in the earth. Then on the Day of Judgement Allah brings people back to life, rewards each person for his deeds, and admits the believers to Paradise.",
+  "intermediateAnswer": "Allah told us that after death there is a stage called the “barzakh”, which is between death and the Day of Judgement: “and behind them is a barrier until the Day they are resurrected.” Then the Day of Judgement comes, and Allah raises all people. And Allah gave us an example: the dead, dry earth, on which rain falls and it stirs and grows, so the One who gave it life is able to give life to the dead. And the believer is received by his Lord with mercy: “O reassured soul, return to your Lord, well-pleased and pleasing.”",
+  "advancedAnswer": "The Muslim belief about the Last Day includes: the barzakh (life of the grave), then resurrection, then the gathering and reckoning, then the reward in Paradise or Hell. All this is part of the unseen that we believe in as it came, without asking how. The evidence for resurrection in the Qur'an is rational and tangible: the One who began creation is able to repeat it, “and it is easier for Him”, and the giving of life to the earth by rain is an example repeated before our eyes. And the reckoning is built on perfect justice and vast mercy, so no one is wronged even by the weight of an atom.",
+  "visualExperience": {
+    "title": "The parable of the earth and the rain",
+    "stages": [
+      "A dry, cracked land, with no life in it.",
+      "Allah drove clouds over it.",
+      "Rain fell and watered the land.",
+      "The hidden seeds stirred, and plants came out.",
+      "The land turned green and flowered!"
+    ],
+    "ending": "Allah said: “Indeed, the One who gave it life is able to give life to the dead. Indeed, He is over all things competent.” So the One who gives life to the earth after its death is able to give us life after death."
+  },
+  "examples": [
+    {
+      "title": "The rain",
+      "text": "Every time you see the earth turn green after rain, remember that Allah gives life to the dead."
+    },
+    {
+      "title": "The seed",
+      "text": "A seed is buried in the earth, and then new life comes out by Allah's permission."
+    }
   ],
-  "followUps": [
-   {"q": "Is my grandpa in Paradise now?", "a": "We don't make a firm judgement about any particular person, but we hope good for him, and Allah is more merciful to him than we are, and we pray for him."},
-   {"q": "Can the dead hear us?", "a": "This is a matter with some detail among scholars, and what we know for certain is that our du'a benefits them."}
+  "activities": [
+    {
+      "question": "What example did the Qur'an give of Allah's power to give life to the dead?",
+      "options": [
+        "Giving life to the earth with rain",
+        "The sunset",
+        "The blowing of the wind"
+      ],
+      "explain": "“Indeed, the One who gave it life is able to give life to the dead.”"
+    },
+    {
+      "prompt": "Put the stages after death in order as Allah told us:",
+      "items": [
+        "Death",
+        "The barzakh",
+        "Resurrection on the Day of Judgement",
+        "The reckoning",
+        "Paradise for the believers"
+      ],
+      "explain": "These are the stages of the Last Day in brief."
+    },
+    {
+      "statement": "We know all the details of what happens after death and can imagine it as we like.",
+      "explain": "It is part of the unseen; we believe only what Allah told us."
+    }
   ],
-  "avoid": [
-   "Frightening details with young children.",
-   "Being certain about the fate of a particular person.",
-   "Unauthentic reports and stories about the grave."
-  ],
-  "extraResources": [
-   "The book “The Lesser Resurrection” by Umar Sulayman al-Ashqar (for parents)."
+  "reflectionQuestion": "The next time you see rain, what will you remember?",
+  "parentGuide": {
+    "whyAsk": "After the death of someone close, attending a funeral, or hearing a talk about the grave.",
+    "whatTheyWant": "A clear and reassuring picture, and sometimes reassurance about someone he loves who has died.",
+    "suggestedAnswers": {
+      "4-6": "The soul goes to Allah, and on the Day of Judgement Allah brings us back to life, and admits the believers to Paradise.",
+      "7-9": "After death comes the barzakh, then Allah raises people on the Day of Judgement. The One who gives life to the earth with rain gives life to the dead.",
+      "10-12": "The barzakh, then resurrection, gathering, reckoning and reward; the reckoning is justice and mercy. And all of it is unseen that we believe in as it came."
+    },
+    "deeperExplanation": "We set the suggested age for this question at 7 and above, while keeping it available to everyone. For young children it is enough to say: “The soul is with Allah, and the believer is in Allah's mercy.” Avoid the details of the punishment of the grave with young children, without denying it, as it is established in authentic hadiths, and it is presented to older children in the context of balance with the bliss of the grave for believers.",
+    "analogies": [
+      "Giving life to the earth with rain (a Qur'anic comparison)."
+    ],
+    "followUps": [
+      {
+        "q": "Is my grandpa in Paradise now?",
+        "a": "We don't make a firm judgement about any particular person, but we hope good for him, and Allah is more merciful to him than we are, and we pray for him."
+      },
+      {
+        "q": "Can the dead hear us?",
+        "a": "This is a matter with some detail among scholars, and what we know for certain is that our du'a benefits them."
+      }
+    ],
+    "avoid": [
+      "Frightening details with young children.",
+      "Being certain about the fate of a particular person.",
+      "Unauthentic reports and stories about the grave."
+    ],
+    "extraResources": [
+      "The book “The Lesser Resurrection” by Umar Sulayman al-Ashqar (for parents)."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“And behind them is a barrier until the Day they are resurrected.”",
+      "source": "Surat al-Mu'minun, verse 100"
+    },
+    {
+      "translation": "“And among His signs is that you see the earth lowly, but when We send down upon it rain, it quivers and grows. Indeed, the One who has given it life is the Giver of life to the dead. Indeed, He is over all things competent.”",
+      "source": "Surah Fussilat, verse 39"
+    },
+    {
+      "translation": "“O reassured soul, return to your Lord, well-pleased and pleasing. And enter among My servants. And enter My Paradise.”",
+      "source": "Surat al-Fajr, verses 27–30"
+    },
+    {
+      "translation": "“And it is He who begins the creation; then He repeats it, and that is easier for Him.”",
+      "source": "Surat ar-Rum, verse 27"
+    }
   ]
- },
- "references": [
-  {"translation": "“And behind them is a barrier until the Day they are resurrected.”", "source": "Surat al-Mu'minun, verse 100"},
-  {"translation": "“And among His signs is that you see the earth lowly, but when We send down upon it rain, it quivers and grows. Indeed, the One who has given it life is the Giver of life to the dead. Indeed, He is over all things competent.”", "source": "Surah Fussilat, verse 39"},
-  {"translation": "“O reassured soul, return to your Lord, well-pleased and pleasing. And enter among My servants. And enter My Paradise.”", "source": "Surat al-Fajr, verses 27–30"},
-  {"translation": "“And it is He who begins the creation; then He repeats it, and that is easier for Him.”", "source": "Surat ar-Rum, verse 27"}
- ]
 }

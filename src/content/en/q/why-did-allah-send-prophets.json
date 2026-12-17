@@ -1,68 +1,143 @@
 {
- "title": "Why did Allah send the prophets?",
- "keywords": ["prophets", "messengers", "the prophet", "why sent", "the message", "guidance"],
- "introduction": {
-  "munir": "Imagine you are in a big city whose roads you don't know. What do you need? A map, or a guide who knows the way! Let's understand the role of the prophets.",
-  "warmUp": "Our minds know that we have a Creator, but how do we know what He loves, and how to worship Him?",
-  "thinkFirst": {
-   "prompt": "Can we find out everything Allah loves by ourselves, without Him telling us?",
-   "options": ["Yes, by ourselves", "No, we need someone to tell us about Allah", "Only some of it"],
-   "reply": "Our minds know many things, but they need a message from Allah to know the details."
-  }
- },
- "simpleAnswer": "Allah sent the prophets to teach us who Allah is, how to worship Him, how to be good, and to give us the good news of Paradise.",
- "intermediateAnswer": "Allah is merciful, and He did not leave us to guess. He sent us prophets and messengers from among human beings, who spoke the language of their peoples, taught them to worship Allah alone, taught them good character, and were a practical example for them. Allah said: “messengers as bringers of good news and warners”: they give good news to those who do good, and warn those who do wrong.",
- "advancedAnswer": "Reason points to the existence of the Creator and His perfection, but it cannot by itself know the details of the unseen or the ways of worship that Allah is pleased with. So the message was a mercy and a proof: “so that mankind will have no argument against Allah after the messengers.” The messengers were human so that they could be an example that can be followed, and Allah supported them with miracles and proofs. Their message was at root one: “Worship Allah and avoid false gods”, and the laws differed in details until they were sealed with the message of Muhammad ﷺ.",
- "visualExperience": {
-  "title": "What did the prophets teach us?",
-  "hint": "Tap each card to learn one of the tasks of the prophets.",
-  "cards": [
-   {"front": "Introducing Allah", "back": "They taught us that Allah is One, with no partner, and told us about His names and attributes."},
-   {"front": "How to worship Allah", "back": "They taught us prayer, du'a and the other acts of worship."},
-   {"front": "Beautiful character", "back": "Truthfulness, trustworthiness, mercy and being dutiful to parents."},
-   {"front": "An example", "back": "They were human like us, so we see how to apply what they teach us."},
-   {"front": "Good news", "back": "They gave good news of Paradise to whoever believed and did good."}
-  ]
- },
- "examples": [
-  {"title": "The teacher", "text": "A teacher explains the lesson and applies it in front of you. And the prophets teach and apply what they teach."},
-  {"title": "The guide on the road", "text": "A traveller in the desert needs a guide who knows the way. The prophets guided us to the way to Allah."}
- ],
- "activities": [
-  {"question": "Why were the prophets human like us?", "options": ["So that they could be an example we are able to follow", "Because there was no one else", "For no reason"], "explain": "A human example shows us how to apply what we learn."},
-  {"statement": "All the prophets called to the worship of Allah alone.", "explain": "The message of all the prophets was at root one: the worship of Allah alone."},
-  {"question": "Which picture is like the role of the prophet in guiding us?", "options": [{"label": "A guide who knows the way"}, {"label": "A cake"}, {"label": "A chair"}], "explain": "The prophet shows us the way to Allah."}
- ],
- "reflectionQuestion": "Which beautiful character trait would you like to learn from the Prophet ﷺ this week?",
- "parentGuide": {
-  "whyAsk": "The child hears the stories of the prophets and wonders why they were sent, and may ask: why doesn't Allah speak to us directly?",
-  "whatTheyWant": "To understand the role of the prophets and how it relates to his daily life.",
-  "suggestedAnswers": {
-   "4-6": "Allah sent them to teach us how to love Him, worship Him and be good.",
-   "7-9": "Allah is merciful; He sent the prophets to teach us worship and good character, to give us good news of Paradise, and to be an example for us.",
-   "10-12": "Reason knows the Creator but cannot know the details of the unseen and of worship, so Allah sent the messengers as a mercy and a proof, and supported them with miracles."
+  "title": "Why did Allah send the prophets?",
+  "keywords": [
+    "prophets",
+    "messengers",
+    "the prophet",
+    "why sent",
+    "the message",
+    "guidance"
+  ],
+  "introduction": {
+    "munir": "Imagine you are in a big city whose roads you don't know. What do you need? A map, or a guide who knows the way! Let's understand the role of the prophets.",
+    "warmUp": "Our minds know that we have a Creator, but how do we know what He loves, and how to worship Him?",
+    "thinkFirst": {
+      "prompt": "Can we find out everything Allah loves by ourselves, without Him telling us?",
+      "options": [
+        "Yes, by ourselves",
+        "No, we need someone to tell us about Allah",
+        "Only some of it"
+      ],
+      "reply": "Our minds know many things, but they need a message from Allah to know the details."
+    }
   },
-  "deeperExplanation": "It is good to link the question to the practical life of the Prophet: choosing one prophetic quality each week (gentleness, truthfulness, smiling) and applying it at home. We avoid depicting the prophets in drawings and media, which this platform has committed to.",
-  "analogies": [
-   "The guide in the desert.",
-   "The teacher who explains and applies."
+  "simpleAnswer": "Allah sent the prophets to teach us who Allah is, how to worship Him, how to be good, and to give us the good news of Paradise.",
+  "intermediateAnswer": "Allah is merciful, and He did not leave us to guess. He sent us prophets and messengers from among human beings, who spoke the language of their peoples, taught them to worship Allah alone, taught them good character, and were a practical example for them. Allah said: “messengers as bringers of good news and warners”: they give good news to those who do good, and warn those who do wrong.",
+  "advancedAnswer": "Reason points to the existence of the Creator and His perfection, but it cannot by itself know the details of the unseen or the ways of worship that Allah is pleased with. So the message was a mercy and a proof: “so that mankind will have no argument against Allah after the messengers.” The messengers were human so that they could be an example that can be followed, and Allah supported them with miracles and proofs. Their message was at root one: “Worship Allah and avoid false gods”, and the laws differed in details until they were sealed with the message of Muhammad ﷺ.",
+  "visualExperience": {
+    "title": "What did the prophets teach us?",
+    "hint": "Tap each card to learn one of the tasks of the prophets.",
+    "cards": [
+      {
+        "front": "Introducing Allah",
+        "back": "They taught us that Allah is One, with no partner, and told us about His names and attributes."
+      },
+      {
+        "front": "How to worship Allah",
+        "back": "They taught us prayer, du'a and the other acts of worship."
+      },
+      {
+        "front": "Beautiful character",
+        "back": "Truthfulness, trustworthiness, mercy and being dutiful to parents."
+      },
+      {
+        "front": "An example",
+        "back": "They were human like us, so we see how to apply what they teach us."
+      },
+      {
+        "front": "Good news",
+        "back": "They gave good news of Paradise to whoever believed and did good."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "title": "The teacher",
+      "text": "A teacher explains the lesson and applies it in front of you. And the prophets teach and apply what they teach."
+    },
+    {
+      "title": "The guide on the road",
+      "text": "A traveller in the desert needs a guide who knows the way. The prophets guided us to the way to Allah."
+    }
   ],
-  "followUps": [
-   {"q": "Why doesn't Allah speak to us directly?", "a": "This world is a place of testing and belief in the unseen, and Allah chose to send His message to us through truthful prophets, which is part of His wisdom and mercy."},
-   {"q": "How many prophets are there?", "a": "Allah mentioned twenty-five prophets by name in the Qur'an, and told us that there are messengers He did not relate to us."}
+  "activities": [
+    {
+      "question": "Why were the prophets human like us?",
+      "options": [
+        "So that they could be an example we are able to follow",
+        "Because there was no one else",
+        "For no reason"
+      ],
+      "explain": "A human example shows us how to apply what we learn."
+    },
+    {
+      "statement": "All the prophets called to the worship of Allah alone.",
+      "explain": "The message of all the prophets was at root one: the worship of Allah alone."
+    },
+    {
+      "question": "Which picture is like the role of the prophet in guiding us?",
+      "options": [
+        {
+          "label": "A guide who knows the way"
+        },
+        {
+          "label": "A cake"
+        },
+        {
+          "label": "A chair"
+        }
+      ],
+      "explain": "The prophet shows us the way to Allah."
+    }
   ],
-  "avoid": [
-   "Drawing or acting out the prophets.",
-   "Attributing unauthentic stories to them (from Israelite narrations) without distinction."
-  ],
-  "extraResources": [
-   "“Stories of the Prophets” by Ibn Kathir, noting the Israelite narrations it contains."
+  "reflectionQuestion": "Which beautiful character trait would you like to learn from the Prophet ﷺ this week?",
+  "parentGuide": {
+    "whyAsk": "The child hears the stories of the prophets and wonders why they were sent, and may ask: why doesn't Allah speak to us directly?",
+    "whatTheyWant": "To understand the role of the prophets and how it relates to his daily life.",
+    "suggestedAnswers": {
+      "4-6": "Allah sent them to teach us how to love Him, worship Him and be good.",
+      "7-9": "Allah is merciful; He sent the prophets to teach us worship and good character, to give us good news of Paradise, and to be an example for us.",
+      "10-12": "Reason knows the Creator but cannot know the details of the unseen and of worship, so Allah sent the messengers as a mercy and a proof, and supported them with miracles."
+    },
+    "deeperExplanation": "It is good to link the question to the practical life of the Prophet: choosing one prophetic quality each week (gentleness, truthfulness, smiling) and applying it at home. We avoid depicting the prophets in drawings and media, which this platform has committed to.",
+    "analogies": [
+      "The guide in the desert.",
+      "The teacher who explains and applies."
+    ],
+    "followUps": [
+      {
+        "q": "Why doesn't Allah speak to us directly?",
+        "a": "This world is a place of testing and belief in the unseen, and Allah chose to send His message to us through truthful prophets, which is part of His wisdom and mercy."
+      },
+      {
+        "q": "How many prophets are there?",
+        "a": "Allah mentioned twenty-five prophets by name in the Qur'an, and told us that there are messengers He did not relate to us."
+      }
+    ],
+    "avoid": [
+      "Drawing or acting out the prophets.",
+      "Attributing unauthentic stories to them (from Israelite narrations) without distinction."
+    ],
+    "extraResources": [
+      "“Stories of the Prophets” by Ibn Kathir, noting the Israelite narrations it contains."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“Messengers as bringers of good news and warners, so that mankind will have no argument against Allah after the messengers. And Allah is Exalted in Might and Wise.”",
+      "source": "Surat an-Nisa, verse 165"
+    },
+    {
+      "translation": "“And We certainly sent into every nation a messenger, saying, ‘Worship Allah and avoid false gods.’”",
+      "source": "Surat an-Nahl, verse 36"
+    },
+    {
+      "translation": "“And messengers about whom We have related to you before, and messengers about whom We have not related to you.”",
+      "source": "Surat an-Nisa, verse 164"
+    },
+    {
+      "translation": "“There has certainly been for you in the Messenger of Allah an excellent example.”",
+      "source": "Surat al-Ahzab, verse 21"
+    }
   ]
- },
- "references": [
-  {"translation": "“Messengers as bringers of good news and warners, so that mankind will have no argument against Allah after the messengers. And Allah is Exalted in Might and Wise.”", "source": "Surat an-Nisa, verse 165"},
-  {"translation": "“And We certainly sent into every nation a messenger, saying, ‘Worship Allah and avoid false gods.’”", "source": "Surat an-Nahl, verse 36"},
-  {"translation": "“And messengers about whom We have related to you before, and messengers about whom We have not related to you.”", "source": "Surat an-Nisa, verse 164"},
-  {"translation": "“There has certainly been for you in the Messenger of Allah an excellent example.”", "source": "Surat al-Ahzab, verse 21"}
- ]
 }

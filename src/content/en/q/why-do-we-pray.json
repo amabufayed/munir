@@ -1,64 +1,126 @@
 {
- "title": "Why do we pray?",
- "keywords": ["prayer", "we pray", "five prayers", "fajr", "mosque", "wudu"],
- "introduction": {
-  "munir": "Prayer is my lovely appointment with Allah five times every day! Do you know why we pray?",
-  "warmUp": "Imagine you have a friend you love very much. Wouldn't you like to meet him every day?",
-  "thinkFirst": {
-   "prompt": "How do you feel after you pray?",
-   "options": ["Calm and comfortable", "Tired", "I don't feel anything"],
-   "reply": "All the answers are honest! And the Qur'an tells us that remembering Allah brings calm to hearts, and this feeling grows with us over time."
-  }
- },
- "simpleAnswer": "We pray because Allah commanded us to, and because it is our meeting with Allah: we thank Him, love Him and ask Him. And prayer makes our hearts calm and our character lovely.",
- "intermediateAnswer": "Prayer is the greatest act of worship after faith, and it is one of the pillars of Islam. Allah said: “And establish prayer for My remembrance”, meaning so that you remember Allah. It is five prayers spread through the day, like rest stops where we return to Allah. And the Prophet ﷺ likened the five prayers to a river in front of your house that you wash in five times every day, would any dirt be left on you? In the same way the prayers wipe away sins.",
- "advancedAnswer": "Prayer has many meanings: it is servitude and obedience to Allah's command, a direct connection with Allah with no intermediary, and a training of the self in order, purity and humility: “Indeed, prayer prohibits immorality and wrongdoing.” Spreading it across the times of the day makes a person keep returning to Allah, so that the world does not drown him. And the child learns prayer gradually and gently; the Prophet ﷺ commanded teaching children prayer from the age of seven, meaning that the start is with love, teaching and habit.",
- "visualExperience": {
-  "title": "My day with the five prayers",
-  "ending": "Wonderful! Five stations in your day, where you meet Allah and renew your heart. “Do you see that if there were a river at the door of one of you, and he washed in it five times every day…”"
- },
- "examples": [
-  {"title": "The river", "text": "The five prayers are like a river you wash in five times, cleaning the heart."},
-  {"title": "The stations of the day", "text": "Prayer divides your day into parts, and in each part you remember Allah."},
-  {"title": "The mosque", "text": "Praying in congregation brings people together and strengthens brotherhood."}
- ],
- "activities": [
-  {"prompt": "Put the five prayers in order by their time in the day:", "items": ["Fajr", "Dhuhr", "Asr", "Maghrib", "Isha"], "explain": "This is the order of the prayers in the day."},
-  {"question": "What did the Prophet ﷺ liken the five prayers to?", "options": ["A river we wash in five times", "A tall mountain", "A tree"], "explain": "Just as a river cleans the body, the prayers wipe away sins."},
-  {"statement": "Prayer makes our hearts calm and reassured.", "explain": "“Verily, in the remembrance of Allah do hearts find rest.”"}
- ],
- "reflectionQuestion": "In your next prayer, what would you like to thank Allah for?",
- "parentGuide": {
-  "whyAsk": "He may ask because he is told to pray and doesn't understand why, because he feels bored, or out of curiosity.",
-  "whatTheyWant": "A convincing reason that makes prayer meaningful and not just a duty.",
-  "suggestedAnswers": {
-   "4-6": "We pray to meet Allah and say to Him: thank you, and ask Him for what we love.",
-   "7-9": "Prayer is a command from Allah and a meeting with Him five times a day; it cleans our hearts like a river and makes them calm.",
-   "10-12": "Servitude, obedience and a direct connection with Allah, which trains the self in order and purity, and prohibits immorality and wrongdoing."
+  "title": "Why do we pray?",
+  "keywords": [
+    "prayer",
+    "we pray",
+    "five prayers",
+    "fajr",
+    "mosque",
+    "wudu"
+  ],
+  "introduction": {
+    "munir": "Prayer is my lovely appointment with Allah five times every day! Do you know why we pray?",
+    "warmUp": "Imagine you have a friend you love very much. Wouldn't you like to meet him every day?",
+    "thinkFirst": {
+      "prompt": "How do you feel after you pray?",
+      "options": [
+        "Calm and comfortable",
+        "Tired",
+        "I don't feel anything"
+      ],
+      "reply": "All the answers are honest! And the Qur'an tells us that remembering Allah brings calm to hearts, and this feeling grows with us over time."
+    }
   },
-  "deeperExplanation": "The prophetic hadith: “Command your children to pray when they are seven years old…” (Abu Dawud 495, graded hasan by al-Albani) draws a gradual approach: three years of teaching and encouraging before any firmness. Educators advise that the parents be an example, and that prayer be linked with positive feelings (a special prayer place for the child, praise, praying in congregation at home), not with shouting and punishment.",
-  "analogies": [
-   "The river (from the hadith).",
-   "Meeting a beloved friend."
+  "simpleAnswer": "We pray because Allah commanded us to, and because it is our meeting with Allah: we thank Him, love Him and ask Him. And prayer makes our hearts calm and our character lovely.",
+  "intermediateAnswer": "Prayer is the greatest act of worship after faith, and it is one of the pillars of Islam. Allah said: “And establish prayer for My remembrance”, meaning so that you remember Allah. It is five prayers spread through the day, like rest stops where we return to Allah. And the Prophet ﷺ likened the five prayers to a river in front of your house that you wash in five times every day, would any dirt be left on you? In the same way the prayers wipe away sins.",
+  "advancedAnswer": "Prayer has many meanings: it is servitude and obedience to Allah's command, a direct connection with Allah with no intermediary, and a training of the self in order, purity and humility: “Indeed, prayer prohibits immorality and wrongdoing.” Spreading it across the times of the day makes a person keep returning to Allah, so that the world does not drown him. And the child learns prayer gradually and gently; the Prophet ﷺ commanded teaching children prayer from the age of seven, meaning that the start is with love, teaching and habit.",
+  "visualExperience": {
+    "title": "My day with the five prayers",
+    "ending": "Wonderful! Five stations in your day, where you meet Allah and renew your heart. “Do you see that if there were a river at the door of one of you, and he washed in it five times every day…”"
+  },
+  "examples": [
+    {
+      "title": "The river",
+      "text": "The five prayers are like a river you wash in five times, cleaning the heart."
+    },
+    {
+      "title": "The stations of the day",
+      "text": "Prayer divides your day into parts, and in each part you remember Allah."
+    },
+    {
+      "title": "The mosque",
+      "text": "Praying in congregation brings people together and strengthens brotherhood."
+    }
   ],
-  "followUps": [
-   {"q": "Why five prayers exactly?", "a": "This is how Allah made them obligatory, and they were made obligatory on the night of the Isra and Mi'raj. We obey Allah and trust His wisdom."},
-   {"q": "What if I forget the prayer?", "a": "If you remember it, pray it, and Allah is merciful to the one who forgets."}
+  "activities": [
+    {
+      "prompt": "Put the five prayers in order by their time in the day:",
+      "items": [
+        "Fajr",
+        "Dhuhr",
+        "Asr",
+        "Maghrib",
+        "Isha"
+      ],
+      "explain": "This is the order of the prayers in the day."
+    },
+    {
+      "question": "What did the Prophet ﷺ liken the five prayers to?",
+      "options": [
+        "A river we wash in five times",
+        "A tall mountain",
+        "A tree"
+      ],
+      "explain": "Just as a river cleans the body, the prayers wipe away sins."
+    },
+    {
+      "statement": "Prayer makes our hearts calm and reassured.",
+      "explain": "“Verily, in the remembrance of Allah do hearts find rest.”"
+    }
   ],
-  "avoid": [
-   "Linking prayer with physical punishment and shouting.",
-   "Frightening with Hell as the first approach.",
-   "Long lectures."
-  ],
-  "extraResources": [
-   "The chapter on prayer in “Fiqh as-Sunnah” or any simple book of fiqh."
+  "reflectionQuestion": "In your next prayer, what would you like to thank Allah for?",
+  "parentGuide": {
+    "whyAsk": "He may ask because he is told to pray and doesn't understand why, because he feels bored, or out of curiosity.",
+    "whatTheyWant": "A convincing reason that makes prayer meaningful and not just a duty.",
+    "suggestedAnswers": {
+      "4-6": "We pray to meet Allah and say to Him: thank you, and ask Him for what we love.",
+      "7-9": "Prayer is a command from Allah and a meeting with Him five times a day; it cleans our hearts like a river and makes them calm.",
+      "10-12": "Servitude, obedience and a direct connection with Allah, which trains the self in order and purity, and prohibits immorality and wrongdoing."
+    },
+    "deeperExplanation": "The prophetic hadith: “Command your children to pray when they are seven years old…” (Abu Dawud 495, graded hasan by al-Albani) draws a gradual approach: three years of teaching and encouraging before any firmness. Educators advise that the parents be an example, and that prayer be linked with positive feelings (a special prayer place for the child, praise, praying in congregation at home), not with shouting and punishment.",
+    "analogies": [
+      "The river (from the hadith).",
+      "Meeting a beloved friend."
+    ],
+    "followUps": [
+      {
+        "q": "Why five prayers exactly?",
+        "a": "This is how Allah made them obligatory, and they were made obligatory on the night of the Isra and Mi'raj. We obey Allah and trust His wisdom."
+      },
+      {
+        "q": "What if I forget the prayer?",
+        "a": "If you remember it, pray it, and Allah is merciful to the one who forgets."
+      }
+    ],
+    "avoid": [
+      "Linking prayer with physical punishment and shouting.",
+      "Frightening with Hell as the first approach.",
+      "Long lectures."
+    ],
+    "extraResources": [
+      "The chapter on prayer in “Fiqh as-Sunnah” or any simple book of fiqh."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“And establish prayer for My remembrance.”",
+      "source": "Surah Ta-Ha, verse 14"
+    },
+    {
+      "translation": "“Indeed, prayer prohibits immorality and wrongdoing, and the remembrance of Allah is greater.”",
+      "source": "Surat al-Ankabut, verse 45"
+    },
+    {
+      "translation": "“Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.”",
+      "source": "Surat ar-Ra'd, verse 28"
+    },
+    {
+      "translation": "“Do you see that if there were a river at the door of one of you, and he washed in it five times every day, would any of his dirt remain?” They said: “No dirt of his would remain.” He said: “That is the likeness of the five prayers; through them Allah wipes away sins.”",
+      "source": "Sahih al-Bukhari (528) and Sahih Muslim (667), from the hadith of Abu Hurayrah, may Allah be pleased with him"
+    },
+    {
+      "translation": "“Command your children to pray when they are seven years old…”",
+      "source": "Sunan Abi Dawud (495), and al-Albani graded it hasan"
+    }
   ]
- },
- "references": [
-  {"translation": "“And establish prayer for My remembrance.”", "source": "Surah Ta-Ha, verse 14"},
-  {"translation": "“Indeed, prayer prohibits immorality and wrongdoing, and the remembrance of Allah is greater.”", "source": "Surat al-Ankabut, verse 45"},
-  {"translation": "“Those who have believed and whose hearts are assured by the remembrance of Allah. Unquestionably, by the remembrance of Allah hearts are assured.”", "source": "Surat ar-Ra'd, verse 28"},
-  {"translation": "“Do you see that if there were a river at the door of one of you, and he washed in it five times every day, would any of his dirt remain?” They said: “No dirt of his would remain.” He said: “That is the likeness of the five prayers; through them Allah wipes away sins.”", "source": "Sahih al-Bukhari (528) and Sahih Muslim (667), from the hadith of Abu Hurayrah, may Allah be pleased with him"},
-  {"translation": "“Command your children to pray when they are seven years old…”", "source": "Sunan Abi Dawud (495), and al-Albani graded it hasan"}
- ]
 }

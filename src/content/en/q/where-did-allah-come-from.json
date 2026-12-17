@@ -1,66 +1,134 @@
 {
- "title": "Where did Allah come from?",
- "keywords": ["where did allah come from", "origin of allah", "when did allah begin", "beginning", "before allah", "the first"],
- "introduction": {
-  "munir": "I came from my family's home, and the cat came from the street! So did Allah “come” from somewhere? Let's find out.",
-  "warmUp": "Everything we know had a day it began: you were born on a certain day, and the tree started as a seed.",
-  "thinkFirst": {
-   "prompt": "Could there be Someone who never had a beginning at all?",
-   "options": ["Yes, Allah alone", "No, everything has a beginning", "I don't know"],
-   "reply": "Clever question! All created things have a beginning, but Allah is completely different."
-  }
- },
- "simpleAnswer": "Allah did not come from anywhere. Allah has always existed, before everything. He is the One who created all places and all times.",
- "intermediateAnswer": "We say “came from” about things that have a beginning: a child came from his mother, and the rain came from the clouds. But Allah has no beginning. He is “the First”, and there is nothing before Him. Even place and time were created by Allah, so He does not need them.",
- "advancedAnswer": "The question “from where?” assumes there was a place and a time before Allah, but place and time are themselves among Allah's creations. The Prophet ﷺ told us that Allah was, and there was nothing else, and then He created creation. So Allah is eternal (without beginning) and everlasting (without end), and His perfect attributes never change through needing anything else. We believe this and understand its meaning, even though our created minds cannot grasp how it is.",
- "visualExperience": {
-  "title": "The line of beginnings",
-  "stations": [
-   {"label": "The seed", "text": "The tree started as a tiny seed one day. It has a beginning."},
-   {"label": "You", "text": "You were born on a certain day, and before that you did not exist. You have a beginning."},
-   {"label": "The mountains", "text": "Mountains are very old, but they too have a beginning. Allah created them."},
-   {"label": "The stars and the universe", "text": "Even the vast universe has a beginning, as scientists say, and Allah created it."},
-   {"label": "Allah, the First", "text": "Only Allah has no beginning. He is the First before everything, and He is the One who gave everything its beginning."}
+  "title": "Where did Allah come from?",
+  "keywords": [
+    "where did allah come from",
+    "origin of allah",
+    "when did allah begin",
+    "beginning",
+    "before allah",
+    "the first"
   ],
-  "note": "Notice: we never draw Allah, and we never imagine a picture of Him, because there is nothing like Allah."
- },
- "examples": [
-  {"title": "The clock", "text": "We say, “The lesson began at eight o'clock.” Allah created time itself, and Allah does not need a time in which to begin."},
-  {"title": "The seed", "text": "You ask: where did the tree come from? We say: from the seed. But for Allah there is no “from where”."}
- ],
- "activities": [
-  {"question": "Which name of Allah tells us that there is nothing before Him?", "options": ["The First", "The Provider", "The Generous"], "explain": "Allah is “the First”, with nothing before Him, and “the Last”, with nothing after Him."},
-  {"prompt": "Put these in order from oldest to newest:", "items": ["Allah, the First, before everything", "Allah created the heavens and the earth", "Allah created human beings", "You were born"], "explain": "Allah was before everything. Then He created the universe, then humans, and then, a long time later, you came."},
-  {"statement": "Allah needs a place and a time, like us.", "explain": "Place and time are created by Allah, and Allah needs nothing."}
- ],
- "reflectionQuestion": "What is the very first thing you remember in your life? And how do you feel knowing that Allah was with you and knew you even before you could remember?",
- "parentGuide": {
-  "whyAsk": "A child links everything that exists to a place it came from and a time it began, so he asks about Allah in the same mould.",
-  "whatTheyWant": "He wants to know Allah's “origin”, and in fact he is exploring the idea of “something with no beginning”.",
-  "suggestedAnswers": {
-   "4-6": "Allah did not come from a place. Allah has always existed, and He created all places.",
-   "7-9": "Every created thing has a beginning. Allah is not created, so He has no beginning. His name is “the First”.",
-   "10-12": "The question assumes a place and a time before Allah, but they are created. Allah is eternal, with no beginning, and our minds can understand this meaning even if they cannot grasp how it is."
+  "introduction": {
+    "munir": "I came from my family's home, and the cat came from the street! So did Allah “come” from somewhere? Let's find out.",
+    "warmUp": "Everything we know had a day it began: you were born on a certain day, and the tree started as a seed.",
+    "thinkFirst": {
+      "prompt": "Could there be Someone who never had a beginning at all?",
+      "options": [
+        "Yes, Allah alone",
+        "No, everything has a beginning",
+        "I don't know"
+      ],
+      "reply": "Clever question! All created things have a beginning, but Allah is completely different."
+    }
   },
-  "deeperExplanation": "The Prophet ﷺ explained Allah's name “the First” as the One before whom there is nothing, and “the Last” as the One after whom there is nothing (in a supplication reported by Muslim). In Sahih al-Bukhari, from the hadith of Imran ibn Husayn: “Allah was, and there was nothing else.” For a child it is enough to establish that Allah has no beginning, without entering into philosophical discussions of time and eternity.",
-  "analogies": [
-   "The painter and the painting: the painting has a beginning when the painter started, but the painter does not begin from his painting. (With the reminder that there is nothing like Allah.)"
+  "simpleAnswer": "Allah did not come from anywhere. Allah has always existed, before everything. He is the One who created all places and all times.",
+  "intermediateAnswer": "We say “came from” about things that have a beginning: a child came from his mother, and the rain came from the clouds. But Allah has no beginning. He is “the First”, and there is nothing before Him. Even place and time were created by Allah, so He does not need them.",
+  "advancedAnswer": "The question “from where?” assumes there was a place and a time before Allah, but place and time are themselves among Allah's creations. The Prophet ﷺ told us that Allah was, and there was nothing else, and then He created creation. So Allah is eternal (without beginning) and everlasting (without end), and His perfect attributes never change through needing anything else. We believe this and understand its meaning, even though our created minds cannot grasp how it is.",
+  "visualExperience": {
+    "title": "The line of beginnings",
+    "stations": [
+      {
+        "label": "The seed",
+        "text": "The tree started as a tiny seed one day. It has a beginning."
+      },
+      {
+        "label": "You",
+        "text": "You were born on a certain day, and before that you did not exist. You have a beginning."
+      },
+      {
+        "label": "The mountains",
+        "text": "Mountains are very old, but they too have a beginning. Allah created them."
+      },
+      {
+        "label": "The stars and the universe",
+        "text": "Even the vast universe has a beginning, as scientists say, and Allah created it."
+      },
+      {
+        "label": "Allah, the First",
+        "text": "Only Allah has no beginning. He is the First before everything, and He is the One who gave everything its beginning."
+      }
+    ],
+    "note": "Notice: we never draw Allah, and we never imagine a picture of Him, because there is nothing like Allah."
+  },
+  "examples": [
+    {
+      "title": "The clock",
+      "text": "We say, “The lesson began at eight o'clock.” Allah created time itself, and Allah does not need a time in which to begin."
+    },
+    {
+      "title": "The seed",
+      "text": "You ask: where did the tree come from? We say: from the seed. But for Allah there is no “from where”."
+    }
   ],
-  "followUps": [
-   {"q": "And what was there before the universe?", "a": "There was Allah, and nothing else. Then Allah created what He willed."},
-   {"q": "Will Allah die?", "a": "No. Allah is the Ever-Living who never dies, and He is “the Last”, with nothing after Him."}
+  "activities": [
+    {
+      "question": "Which name of Allah tells us that there is nothing before Him?",
+      "options": [
+        "The First",
+        "The Provider",
+        "The Generous"
+      ],
+      "explain": "Allah is “the First”, with nothing before Him, and “the Last”, with nothing after Him."
+    },
+    {
+      "prompt": "Put these in order from oldest to newest:",
+      "items": [
+        "Allah, the First, before everything",
+        "Allah created the heavens and the earth",
+        "Allah created human beings",
+        "You were born"
+      ],
+      "explain": "Allah was before everything. Then He created the universe, then humans, and then, a long time later, you came."
+    },
+    {
+      "statement": "Allah needs a place and a time, like us.",
+      "explain": "Place and time are created by Allah, and Allah needs nothing."
+    }
   ],
-  "avoid": [
-   "Inventing stories or pictures about a “place” where Allah was before creation.",
-   "Answering “I don't know, don't ask” instead of “That's a big question, let's learn together.”"
-  ],
-  "extraResources": [
-   "Explanations of Allah's beautiful names “the First, the Last” in the reliable books on the names of Allah."
+  "reflectionQuestion": "What is the very first thing you remember in your life? And how do you feel knowing that Allah was with you and knew you even before you could remember?",
+  "parentGuide": {
+    "whyAsk": "A child links everything that exists to a place it came from and a time it began, so he asks about Allah in the same mould.",
+    "whatTheyWant": "He wants to know Allah's “origin”, and in fact he is exploring the idea of “something with no beginning”.",
+    "suggestedAnswers": {
+      "4-6": "Allah did not come from a place. Allah has always existed, and He created all places.",
+      "7-9": "Every created thing has a beginning. Allah is not created, so He has no beginning. His name is “the First”.",
+      "10-12": "The question assumes a place and a time before Allah, but they are created. Allah is eternal, with no beginning, and our minds can understand this meaning even if they cannot grasp how it is."
+    },
+    "deeperExplanation": "The Prophet ﷺ explained Allah's name “the First” as the One before whom there is nothing, and “the Last” as the One after whom there is nothing (in a supplication reported by Muslim). In Sahih al-Bukhari, from the hadith of Imran ibn Husayn: “Allah was, and there was nothing else.” For a child it is enough to establish that Allah has no beginning, without entering into philosophical discussions of time and eternity.",
+    "analogies": [
+      "The painter and the painting: the painting has a beginning when the painter started, but the painter does not begin from his painting. (With the reminder that there is nothing like Allah.)"
+    ],
+    "followUps": [
+      {
+        "q": "And what was there before the universe?",
+        "a": "There was Allah, and nothing else. Then Allah created what He willed."
+      },
+      {
+        "q": "Will Allah die?",
+        "a": "No. Allah is the Ever-Living who never dies, and He is “the Last”, with nothing after Him."
+      }
+    ],
+    "avoid": [
+      "Inventing stories or pictures about a “place” where Allah was before creation.",
+      "Answering “I don't know, don't ask” instead of “That's a big question, let's learn together.”"
+    ],
+    "extraResources": [
+      "Explanations of Allah's beautiful names “the First, the Last” in the reliable books on the names of Allah."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“He is the First and the Last, the Most High and the Most Near, and He has full knowledge of everything.”",
+      "source": "Surat al-Hadid, verse 3"
+    },
+    {
+      "translation": "“O Allah, You are the First, so there is nothing before You, and You are the Last, so there is nothing after You…”",
+      "source": "Sahih Muslim (2713), from the hadith of Abu Hurayrah, may Allah be pleased with him"
+    },
+    {
+      "translation": "“Allah was, and there was nothing else, and His Throne was upon the water…”",
+      "source": "Sahih al-Bukhari (3191), Book of the Beginning of Creation, from the hadith of Imran ibn Husayn, may Allah be pleased with him",
+      "note": "In another narration in al-Bukhari (7418): “Allah was, and there was nothing before Him.”"
+    }
   ]
- },
- "references": [
-  {"translation": "“He is the First and the Last, the Most High and the Most Near, and He has full knowledge of everything.”", "source": "Surat al-Hadid, verse 3"},
-  {"translation": "“O Allah, You are the First, so there is nothing before You, and You are the Last, so there is nothing after You…”", "source": "Sahih Muslim (2713), from the hadith of Abu Hurayrah, may Allah be pleased with him"},
-  {"translation": "“Allah was, and there was nothing else, and His Throne was upon the water…”", "source": "Sahih al-Bukhari (3191), Book of the Beginning of Creation, from the hadith of Imran ibn Husayn, may Allah be pleased with him", "note": "In another narration in al-Bukhari (7418): “Allah was, and there was nothing before Him.”"}
- ]
 }

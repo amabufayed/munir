@@ -1,68 +1,140 @@
 {
- "title": "What is the unseen?",
- "keywords": ["the unseen", "world of the unseen", "we can't see it", "belief in the unseen", "the future", "paradise"],
- "introduction": {
-  "munir": "The word “unseen” sounds mysterious, doesn't it? But it is not scary at all. Come, let's understand it together.",
-  "warmUp": "The unseen is everything that is absent from our senses: we don't see it, hear it or touch it.",
-  "thinkFirst": {
-   "prompt": "How do we know things from the unseen if we can't see them?",
-   "options": ["We imagine them as we like", "Allah told us about them in the Qur'an and through the Prophet ﷺ", "It's impossible to know anything about them"],
-   "reply": "Well done! We know of the unseen only what Allah told us, with nothing added from our imagination."
-  }
- },
- "simpleAnswer": "The unseen is real things that we can't see, such as the angels and Paradise. We know them because Allah told us about them, and we believe Allah because He does not lie.",
- "intermediateAnswer": "One of the qualities of the believers is that they “believe in the unseen”. The unseen is of two kinds: unseen that Allah told us about, such as the angels, Paradise and the Day of Judgement, which we believe in as He told us, without adding to it from our imagination; and unseen that He did not tell us about, such as the time of the Day of Judgement, which only Allah knows, as He said: “And with Him are the keys of the unseen; none knows them except Him.”",
- "advancedAnswer": "Belief in the unseen is not belief without evidence; we believe in Allah by rational and natural evidence, and we believe in the truthfulness of His Messenger ﷺ through proofs, and then we accept what the two told us of the unseen. One of the rules of this area is to stop at the limits of the text, so we do not imagine pictures or invent details. For this reason this platform does not draw the angels or Paradise. And part of the absolute unseen is what Allah kept to Himself the knowledge of, so whoever claims to know it through astrology, fortune-telling or reading coffee cups has claimed what he does not possess.",
- "visualExperience": {
-  "title": "Do I see it or not?",
-  "bins": ["I see it with my eyes", "From the unseen, Allah told us about it"],
-  "items": [
-   {"label": "The sun", "why": "We see it every day."},
-   {"label": "The angels", "why": "Allah told us about them, and we don't see them."},
-   {"label": "Paradise", "why": "Allah prepared it for the believers, and we haven't seen it yet."},
-   {"label": "The sea", "why": "We see it and swim in it."},
-   {"label": "The Day of Judgement", "why": "It will come, and only Allah knows its time."},
-   {"label": "The tree", "why": "We see it and touch it."}
-  ]
- },
- "examples": [
-  {"title": "The keys of the unseen", "text": "Some of the unseen is known only to Allah, such as the time of the Day of Judgement."},
-  {"title": "The truthful report", "text": "If a very truthful person tells you about a city you haven't seen, you believe him. And Allah is the most truthful of speakers."}
- ],
- "activities": [
-  {"question": "Where do we know correct news of the unseen from?", "options": ["From films", "From the Qur'an and authentic hadiths", "From our imagination"], "explain": "We know the unseen only through the report of Allah and His Messenger ﷺ."},
-  {"statement": "Some people can know the future by reading coffee cups or the stars.", "explain": "No one knows the unseen except Allah, and whoever claims that has claimed what is not his."},
-  {"prompt": "Spot the mistake:", "sentences": ["We believe in the angels because Allah told us about them.", "We can draw the angels as we imagine them and say this is what they look like.", "No one knows the time of the Day of Judgement except Allah."], "explain": "We don't imagine pictures of the unseen and attribute them to it; we believe only what Allah told us."}
- ],
- "reflectionQuestion": "Why do you think belief in the unseen makes a person feel calm?",
- "parentGuide": {
-  "whyAsk": "The child hears the word “unseen” in the Qur'an and lessons, or is exposed to imaginary stories about jinn and ghosts, so it gets confused.",
-  "whatTheyWant": "To tell the difference between an unseen reality and imagination, and to feel safe.",
-  "suggestedAnswers": {
-   "4-6": "The unseen is real things we don't see, such as the angels and Paradise, and Allah told us about them.",
-   "7-9": "We believe what Allah told us of the unseen as He told it, and we don't add from our imagination. And some of the unseen only Allah knows.",
-   "10-12": "Belief in the unseen is built on the evidence for the truth of revelation. We stop at the limits of the text, and reject claims of astrology and fortune-telling."
+  "title": "What is the unseen?",
+  "keywords": [
+    "the unseen",
+    "world of the unseen",
+    "we can't see it",
+    "belief in the unseen",
+    "the future",
+    "paradise"
+  ],
+  "introduction": {
+    "munir": "The word “unseen” sounds mysterious, doesn't it? But it is not scary at all. Come, let's understand it together.",
+    "warmUp": "The unseen is everything that is absent from our senses: we don't see it, hear it or touch it.",
+    "thinkFirst": {
+      "prompt": "How do we know things from the unseen if we can't see them?",
+      "options": [
+        "We imagine them as we like",
+        "Allah told us about them in the Qur'an and through the Prophet ﷺ",
+        "It's impossible to know anything about them"
+      ],
+      "reply": "Well done! We know of the unseen only what Allah told us, with nothing added from our imagination."
+    }
   },
-  "deeperExplanation": "It is important to control the child's exposure to scary stories about jinn and the other world, and to present the unseen in a reassuring way: the angels protect us by Allah's command, and Paradise is a lovely reward. The child is taught the remembrances (such as Ayat al-Kursi and the two protective surahs) as a fortress that calms him, not as a means of planting fear.",
-  "analogies": [
-   "The report of a truthful person about a city we haven't seen."
+  "simpleAnswer": "The unseen is real things that we can't see, such as the angels and Paradise. We know them because Allah told us about them, and we believe Allah because He does not lie.",
+  "intermediateAnswer": "One of the qualities of the believers is that they “believe in the unseen”. The unseen is of two kinds: unseen that Allah told us about, such as the angels, Paradise and the Day of Judgement, which we believe in as He told us, without adding to it from our imagination; and unseen that He did not tell us about, such as the time of the Day of Judgement, which only Allah knows, as He said: “And with Him are the keys of the unseen; none knows them except Him.”",
+  "advancedAnswer": "Belief in the unseen is not belief without evidence; we believe in Allah by rational and natural evidence, and we believe in the truthfulness of His Messenger ﷺ through proofs, and then we accept what the two told us of the unseen. One of the rules of this area is to stop at the limits of the text, so we do not imagine pictures or invent details. For this reason this platform does not draw the angels or Paradise. And part of the absolute unseen is what Allah kept to Himself the knowledge of, so whoever claims to know it through astrology, fortune-telling or reading coffee cups has claimed what he does not possess.",
+  "visualExperience": {
+    "title": "Do I see it or not?",
+    "bins": [
+      "I see it with my eyes",
+      "From the unseen, Allah told us about it"
+    ],
+    "items": [
+      {
+        "label": "The sun",
+        "why": "We see it every day."
+      },
+      {
+        "label": "The angels",
+        "why": "Allah told us about them, and we don't see them."
+      },
+      {
+        "label": "Paradise",
+        "why": "Allah prepared it for the believers, and we haven't seen it yet."
+      },
+      {
+        "label": "The sea",
+        "why": "We see it and swim in it."
+      },
+      {
+        "label": "The Day of Judgement",
+        "why": "It will come, and only Allah knows its time."
+      },
+      {
+        "label": "The tree",
+        "why": "We see it and touch it."
+      }
+    ]
+  },
+  "examples": [
+    {
+      "title": "The keys of the unseen",
+      "text": "Some of the unseen is known only to Allah, such as the time of the Day of Judgement."
+    },
+    {
+      "title": "The truthful report",
+      "text": "If a very truthful person tells you about a city you haven't seen, you believe him. And Allah is the most truthful of speakers."
+    }
   ],
-  "followUps": [
-   {"q": "Do jinn exist?", "a": "Yes, Allah told us about them in the Qur'an. But there is no need to be afraid; Allah is stronger than everything, and the remembrances protect us by Allah's permission."},
-   {"q": "Are ghosts real?", "a": "Ghost stories in films are imagination. We only believe what Allah told us."}
+  "activities": [
+    {
+      "question": "Where do we know correct news of the unseen from?",
+      "options": [
+        "From films",
+        "From the Qur'an and authentic hadiths",
+        "From our imagination"
+      ],
+      "explain": "We know the unseen only through the report of Allah and His Messenger ﷺ."
+    },
+    {
+      "statement": "Some people can know the future by reading coffee cups or the stars.",
+      "explain": "No one knows the unseen except Allah, and whoever claims that has claimed what is not his."
+    },
+    {
+      "prompt": "Spot the mistake:",
+      "sentences": [
+        "We believe in the angels because Allah told us about them.",
+        "We can draw the angels as we imagine them and say this is what they look like.",
+        "No one knows the time of the Day of Judgement except Allah."
+      ],
+      "explain": "We don't imagine pictures of the unseen and attribute them to it; we believe only what Allah told us."
+    }
   ],
-  "avoid": [
-   "Frightening with jinn or the “ghoul” to control behaviour.",
-   "Telling terrifying stories that are not authentic.",
-   "Drawing the angels or Paradise."
-  ],
-  "extraResources": [
-   "The tafsir of the beginning of Surat al-Baqarah (verses 1–5) in as-Sa'di's tafsir."
+  "reflectionQuestion": "Why do you think belief in the unseen makes a person feel calm?",
+  "parentGuide": {
+    "whyAsk": "The child hears the word “unseen” in the Qur'an and lessons, or is exposed to imaginary stories about jinn and ghosts, so it gets confused.",
+    "whatTheyWant": "To tell the difference between an unseen reality and imagination, and to feel safe.",
+    "suggestedAnswers": {
+      "4-6": "The unseen is real things we don't see, such as the angels and Paradise, and Allah told us about them.",
+      "7-9": "We believe what Allah told us of the unseen as He told it, and we don't add from our imagination. And some of the unseen only Allah knows.",
+      "10-12": "Belief in the unseen is built on the evidence for the truth of revelation. We stop at the limits of the text, and reject claims of astrology and fortune-telling."
+    },
+    "deeperExplanation": "It is important to control the child's exposure to scary stories about jinn and the other world, and to present the unseen in a reassuring way: the angels protect us by Allah's command, and Paradise is a lovely reward. The child is taught the remembrances (such as Ayat al-Kursi and the two protective surahs) as a fortress that calms him, not as a means of planting fear.",
+    "analogies": [
+      "The report of a truthful person about a city we haven't seen."
+    ],
+    "followUps": [
+      {
+        "q": "Do jinn exist?",
+        "a": "Yes, Allah told us about them in the Qur'an. But there is no need to be afraid; Allah is stronger than everything, and the remembrances protect us by Allah's permission."
+      },
+      {
+        "q": "Are ghosts real?",
+        "a": "Ghost stories in films are imagination. We only believe what Allah told us."
+      }
+    ],
+    "avoid": [
+      "Frightening with jinn or the “ghoul” to control behaviour.",
+      "Telling terrifying stories that are not authentic.",
+      "Drawing the angels or Paradise."
+    ],
+    "extraResources": [
+      "The tafsir of the beginning of Surat al-Baqarah (verses 1–5) in as-Sa'di's tafsir."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“Who believe in the unseen, establish prayer, and spend out of what We have provided for them.”",
+      "source": "Surat al-Baqarah, verse 3"
+    },
+    {
+      "translation": "“And with Him are the keys of the unseen; none knows them except Him. And He knows what is on the land and in the sea.”",
+      "source": "Surat al-An'am, verse 59"
+    },
+    {
+      "translation": "“Say, ‘None in the heavens and earth knows the unseen except Allah.’”",
+      "source": "Surat an-Naml, verse 65"
+    }
   ]
- },
- "references": [
-  {"translation": "“Who believe in the unseen, establish prayer, and spend out of what We have provided for them.”", "source": "Surat al-Baqarah, verse 3"},
-  {"translation": "“And with Him are the keys of the unseen; none knows them except Him. And He knows what is on the land and in the sea.”", "source": "Surat al-An'am, verse 59"},
-  {"translation": "“Say, ‘None in the heavens and earth knows the unseen except Allah.’”", "source": "Surat an-Naml, verse 65"}
- ]
 }

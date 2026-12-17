@@ -1,72 +1,153 @@
 {
- "title": "Who created Allah?",
- "keywords": ["who created allah", "who made allah", "who made god", "beginning of allah", "creator", "the creator", "first"],
- "introduction": {
-  "munir": "Lots of children ask this question, and even I wondered about it once! It is never wrong to ask. Let's think about it together, calmly.",
-  "warmUp": "Everything around you has a maker: a carpenter made the chair, and your mum baked the cake. So does the very first Maker need someone to make Him?",
-  "thinkFirst": {
-   "prompt": "What do you think? Could the chain of “who made this?” go on forever?",
-   "options": ["Yes, it goes on forever", "No, it must start with Someone nobody made", "I'm not sure"],
-   "reply": "I'm glad you thought about it! Let's try some dominoes and see why there has to be a beginning."
-  }
- },
- "simpleAnswer": "Allah is the Creator, and nobody created Him. Allah has always existed, before everything. Everything else is created, but Allah is the One who created it all.",
- "intermediateAnswer": "Everything we see has a beginning, so it needed Someone to bring it into being. But Allah is not like created things. He is “the First”, and there is nothing before Him, as the Qur'an tells us. If the Creator needed a creator, that creator would need another one, and nothing would ever exist. That is why the Prophet ﷺ taught us that if this question keeps bothering us, we should seek refuge in Allah, stop thinking about it, and rest in the clear answer: Allah was never created.",
- "advancedAnswer": "Scholars call this idea “the impossibility of an endless chain of causes”: if every thing that exists needed something before it, forever, then nothing could exist now. Just as no domino falls unless the first one is pushed, the existence of the universe shows there is a first, uncreated Being who needs nothing else. That is Allah, who described Himself as “the First”, and as One who “neither begot nor was begotten”. Asking “Who created Allah?” is like asking “What colour is the sound of a bell?” It applies a feature of created things (being created) to the One who is not created. That is why the Prophet ﷺ guided us to seek refuge in Allah and stop when this whisper keeps coming. It is not that the mind is forbidden to ask, but that the answer is clear and going round in circles adds nothing new.",
- "visualExperience": {
-  "title": "The domino experiment",
-  "steps": [
-   {"label": "One piece was pushed by another piece"},
-   {"label": "and that was pushed by a piece before it"},
-   {"label": "and before it, yet another piece"},
-   {"label": "but the very first push needed a hand that no piece had pushed"}
+  "title": "Who created Allah?",
+  "keywords": [
+    "who created allah",
+    "who made allah",
+    "who made god",
+    "beginning of allah",
+    "creator",
+    "the creator",
+    "first"
   ],
-  "ending": "Notice: the pieces don't move by themselves. If every piece needed another piece before it, forever, no piece would ever fall! The universe is the same: it needs a first Creator whom nobody created, and that is Allah."
- },
- "examples": [
-  {"title": "The cake", "text": "A cake doesn't make itself. Someone has to make it. And Allah is the One who created the wheat, the sugar and the eggs, and He needs no one."},
-  {"title": "The drawing", "text": "Your drawing needs you to draw it, but you don't need the drawing in order to exist."},
-  {"title": "The house", "text": "A house is built brick by brick by a builder. But the builder himself is created, and Allah alone is the Creator who was never created."}
- ],
- "activities": [
-  {"explain": "True. Allah is the First, and there is nothing before Him.", "statement": "Allah created everything, and nobody created Him."},
-  {"question": "What did the Prophet ﷺ teach us to do if this question keeps coming back to our minds?", "options": ["Feel afraid and stay quiet", "Seek refuge in Allah, stop, and remember that Allah is the First", "Get angry with ourselves"], "explain": "We seek refuge in Allah and feel reassured, because the answer is clear: Allah is the First, and He was never created."},
-  {"question": "Which of these was NOT made by a person?", "options": [{"label": "A chair"}, {"label": "The sun"}, {"label": "A house"}], "explain": "Allah created the sun. People made the chair and the house out of what Allah created."},
-  {"prompt": "One of these sentences is wrong. Spot it!", "sentences": ["Everything created needs a creator.", "Allah is the First, and nothing is before Him.", "Allah needs someone to create Him, like created things do."], "explain": "Allah is not like created things, so He needs no one."}
- ],
- "reflectionQuestion": "Look around you right now: how many things can you see that someone had to make? And what does that tell you about the great Creator?",
- "parentGuide": {
-  "whyAsk": "Between about four and eight, children discover the rule “everything has a cause and a maker” and apply it eagerly to everything, so they arrive logically at this question. It is a sign of growing thinking, not a sign of doubt.",
-  "whatTheyWant": "They want to understand where the chain of causes stops, and to be reassured that their question is welcome.",
-  "suggestedAnswers": {
-   "4-6": "Allah is the One who created everything, and nobody created Him. He has always existed, before everything.",
-   "7-9": "Everything created has a beginning and a maker, but Allah has no beginning. He is “the First”. If the Creator needed a creator, nothing would ever exist.",
-   "10-12": "If every existing thing needed something before it, forever, nothing would exist. The existence of things now points to a first Being who needs nothing else. That is Allah, the First, who neither begot nor was begotten."
+  "introduction": {
+    "munir": "Lots of children ask this question, and even I wondered about it once! It is never wrong to ask. Let's think about it together, calmly.",
+    "warmUp": "Everything around you has a maker: a carpenter made the chair, and your mum baked the cake. So does the very first Maker need someone to make Him?",
+    "thinkFirst": {
+      "prompt": "What do you think? Could the chain of “who made this?” go on forever?",
+      "options": [
+        "Yes, it goes on forever",
+        "No, it must start with Someone nobody made",
+        "I'm not sure"
+      ],
+      "reply": "I'm glad you thought about it! Let's try some dominoes and see why there has to be a beginning."
+    }
   },
-  "deeperExplanation": "Scholars of creed explain that Allah is the Necessary Being: His existence comes from Himself, not from anything else, and an endless chain of agents is impossible. This very question appears in the Sunnah: the Prophet ﷺ told us that Satan comes to one of us and says, “Who created this? Who created that?” until he says, “Who created your Lord?” and he guided us to seek refuge in Allah and stop. Stopping here is a remedy for a repeated whisper, not a ban on a child asking the first time. A child needs a calm answer and then reassurance.",
-  "analogies": [
-   "Dominoes: no piece falls unless the movement starts from somewhere no piece pushed.",
-   "A train: each carriage is pulled by the one before it, but there must be an engine moving by its own power.",
-   "A note of caution: every comparison only brings the idea closer. It does not liken Allah to His creation, for “there is nothing like Him”."
+  "simpleAnswer": "Allah is the Creator, and nobody created Him. Allah has always existed, before everything. Everything else is created, but Allah is the One who created it all.",
+  "intermediateAnswer": "Everything we see has a beginning, so it needed Someone to bring it into being. But Allah is not like created things. He is “the First”, and there is nothing before Him, as the Qur'an tells us. If the Creator needed a creator, that creator would need another one, and nothing would ever exist. That is why the Prophet ﷺ taught us that if this question keeps bothering us, we should seek refuge in Allah, stop thinking about it, and rest in the clear answer: Allah was never created.",
+  "advancedAnswer": "Scholars call this idea “the impossibility of an endless chain of causes”: if every thing that exists needed something before it, forever, then nothing could exist now. Just as no domino falls unless the first one is pushed, the existence of the universe shows there is a first, uncreated Being who needs nothing else. That is Allah, who described Himself as “the First”, and as One who “neither begot nor was begotten”. Asking “Who created Allah?” is like asking “What colour is the sound of a bell?” It applies a feature of created things (being created) to the One who is not created. That is why the Prophet ﷺ guided us to seek refuge in Allah and stop when this whisper keeps coming. It is not that the mind is forbidden to ask, but that the answer is clear and going round in circles adds nothing new.",
+  "visualExperience": {
+    "title": "The domino experiment",
+    "steps": [
+      {
+        "label": "One piece was pushed by another piece"
+      },
+      {
+        "label": "and that was pushed by a piece before it"
+      },
+      {
+        "label": "and before it, yet another piece"
+      },
+      {
+        "label": "but the very first push needed a hand that no piece had pushed"
+      }
+    ],
+    "ending": "Notice: the pieces don't move by themselves. If every piece needed another piece before it, forever, no piece would ever fall! The universe is the same: it needs a first Creator whom nobody created, and that is Allah."
+  },
+  "examples": [
+    {
+      "title": "The cake",
+      "text": "A cake doesn't make itself. Someone has to make it. And Allah is the One who created the wheat, the sugar and the eggs, and He needs no one."
+    },
+    {
+      "title": "The drawing",
+      "text": "Your drawing needs you to draw it, but you don't need the drawing in order to exist."
+    },
+    {
+      "title": "The house",
+      "text": "A house is built brick by brick by a builder. But the builder himself is created, and Allah alone is the Creator who was never created."
+    }
   ],
-  "followUps": [
-   {"q": "But how did Allah come to exist if nobody created Him?", "a": "Allah did not “come into existence” after not existing. He has always existed. Our minds understand this, but they cannot grasp how Allah's essence is, and that is natural because we are created."},
-   {"q": "Is this question forbidden?", "a": "No. Your question shows you are thinking, and its answer is clear. But if it keeps repeating in your head, say: “I believe in Allah, I seek refuge in Allah,” as the Prophet ﷺ taught us."}
+  "activities": [
+    {
+      "explain": "True. Allah is the First, and there is nothing before Him.",
+      "statement": "Allah created everything, and nobody created Him."
+    },
+    {
+      "question": "What did the Prophet ﷺ teach us to do if this question keeps coming back to our minds?",
+      "options": [
+        "Feel afraid and stay quiet",
+        "Seek refuge in Allah, stop, and remember that Allah is the First",
+        "Get angry with ourselves"
+      ],
+      "explain": "We seek refuge in Allah and feel reassured, because the answer is clear: Allah is the First, and He was never created."
+    },
+    {
+      "question": "Which of these was NOT made by a person?",
+      "options": [
+        {
+          "label": "A chair"
+        },
+        {
+          "label": "The sun"
+        },
+        {
+          "label": "A house"
+        }
+      ],
+      "explain": "Allah created the sun. People made the chair and the house out of what Allah created."
+    },
+    {
+      "prompt": "One of these sentences is wrong. Spot it!",
+      "sentences": [
+        "Everything created needs a creator.",
+        "Allah is the First, and nothing is before Him.",
+        "Allah needs someone to create Him, like created things do."
+      ],
+      "explain": "Allah is not like created things, so He needs no one."
+    }
   ],
-  "avoid": [
-   "“That's a forbidden question, don't ask it.” This closes the conversation and plants a fear of thinking.",
-   "Answering with agitation or worry. A child reads your worry before your words.",
-   "Comparing Allah to a huge created thing (such as “a giant person”)."
-  ],
-  "extraResources": [
-   "The explanation of Surat al-Ikhlas in Ibn Kathir's or al-Sa'di's tafsir.",
-   "Commentaries on the hadith about whispers in the commentaries on Sahih Muslim (Book of Faith)."
+  "reflectionQuestion": "Look around you right now: how many things can you see that someone had to make? And what does that tell you about the great Creator?",
+  "parentGuide": {
+    "whyAsk": "Between about four and eight, children discover the rule “everything has a cause and a maker” and apply it eagerly to everything, so they arrive logically at this question. It is a sign of growing thinking, not a sign of doubt.",
+    "whatTheyWant": "They want to understand where the chain of causes stops, and to be reassured that their question is welcome.",
+    "suggestedAnswers": {
+      "4-6": "Allah is the One who created everything, and nobody created Him. He has always existed, before everything.",
+      "7-9": "Everything created has a beginning and a maker, but Allah has no beginning. He is “the First”. If the Creator needed a creator, nothing would ever exist.",
+      "10-12": "If every existing thing needed something before it, forever, nothing would exist. The existence of things now points to a first Being who needs nothing else. That is Allah, the First, who neither begot nor was begotten."
+    },
+    "deeperExplanation": "Scholars of creed explain that Allah is the Necessary Being: His existence comes from Himself, not from anything else, and an endless chain of agents is impossible. This very question appears in the Sunnah: the Prophet ﷺ told us that Satan comes to one of us and says, “Who created this? Who created that?” until he says, “Who created your Lord?” and he guided us to seek refuge in Allah and stop. Stopping here is a remedy for a repeated whisper, not a ban on a child asking the first time. A child needs a calm answer and then reassurance.",
+    "analogies": [
+      "Dominoes: no piece falls unless the movement starts from somewhere no piece pushed.",
+      "A train: each carriage is pulled by the one before it, but there must be an engine moving by its own power.",
+      "A note of caution: every comparison only brings the idea closer. It does not liken Allah to His creation, for “there is nothing like Him”."
+    ],
+    "followUps": [
+      {
+        "q": "But how did Allah come to exist if nobody created Him?",
+        "a": "Allah did not “come into existence” after not existing. He has always existed. Our minds understand this, but they cannot grasp how Allah's essence is, and that is natural because we are created."
+      },
+      {
+        "q": "Is this question forbidden?",
+        "a": "No. Your question shows you are thinking, and its answer is clear. But if it keeps repeating in your head, say: “I believe in Allah, I seek refuge in Allah,” as the Prophet ﷺ taught us."
+      }
+    ],
+    "avoid": [
+      "“That's a forbidden question, don't ask it.” This closes the conversation and plants a fear of thinking.",
+      "Answering with agitation or worry. A child reads your worry before your words.",
+      "Comparing Allah to a huge created thing (such as “a giant person”)."
+    ],
+    "extraResources": [
+      "The explanation of Surat al-Ikhlas in Ibn Kathir's or al-Sa'di's tafsir.",
+      "Commentaries on the hadith about whispers in the commentaries on Sahih Muslim (Book of Faith)."
+    ]
+  },
+  "references": [
+    {
+      "translation": "“He is the First and the Last, the Most High and the Most Near, and He has full knowledge of everything.”",
+      "source": "Surat al-Hadid, verse 3"
+    },
+    {
+      "translation": "“Say: He is Allah, the One. Allah, the Self-Sufficient. He has not begotten, nor was He begotten. And there is none comparable to Him.”",
+      "source": "Surat al-Ikhlas, verses 1–4"
+    },
+    {
+      "translation": "“There is nothing like Him, and He is the All-Hearing, the All-Seeing.”",
+      "source": "Surat ash-Shura, verse 11"
+    },
+    {
+      "translation": "“Satan comes to one of you and says: Who created this? Who created that? until he says: Who created your Lord? When it reaches that point, let him seek refuge in Allah and stop.”",
+      "source": "Sahih al-Bukhari (3276) and Sahih Muslim (134)",
+      "note": "Agreed upon, from the hadith of Abu Hurayrah, may Allah be pleased with him."
+    }
   ]
- },
- "references": [
-  {"translation": "“He is the First and the Last, the Most High and the Most Near, and He has full knowledge of everything.”", "source": "Surat al-Hadid, verse 3"},
-  {"translation": "“Say: He is Allah, the One. Allah, the Self-Sufficient. He has not begotten, nor was He begotten. And there is none comparable to Him.”", "source": "Surat al-Ikhlas, verses 1–4"},
-  {"translation": "“There is nothing like Him, and He is the All-Hearing, the All-Seeing.”", "source": "Surat ash-Shura, verse 11"},
-  {"translation": "“Satan comes to one of you and says: Who created this? Who created that? until he says: Who created your Lord? When it reaches that point, let him seek refuge in Allah and stop.”", "source": "Sahih al-Bukhari (3276) and Sahih Muslim (134)", "note": "Agreed upon, from the hadith of Abu Hurayrah, may Allah be pleased with him."}
- ]
 }
