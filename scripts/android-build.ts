@@ -10,5 +10,5 @@ sh('npm run build');
 sh('npx cap sync android');
 const sdk = process.env.ANDROID_HOME ?? process.env.ANDROID_SDK_ROOT ?? (process.env.LOCALAPPDATA ? join(process.env.LOCALAPPDATA, 'Android', 'Sdk') : '');
 if (sdk) writeFileSync('android/local.properties', `sdk.dir=${sdk.replace(/\\/g, '/')}\n`);
-sh(process.platform === 'win32' ? 'gradlew.bat assembleDebug' : './gradlew assembleDebug', 'android');
+sh(process.platform === 'win32' ? '.\\gradlew.bat assembleDebug' : './gradlew assembleDebug', 'android');
 console.log('\nالـ APK: android/app/build/outputs/apk/debug/app-debug.apk');
