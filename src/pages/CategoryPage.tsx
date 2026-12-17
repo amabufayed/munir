@@ -20,13 +20,13 @@ export default function CategoryPage() {
         <nav className="crumbs" aria-label="مسار التنقل">
           <Link to="/">الرئيسية</Link> › <Link to="/explore">الأسئلة</Link> › {cat.title}
         </nav>
-        <div className="cat-card" style={{ ['--cat' as string]: cat.color, flexDirection: 'row', alignItems: 'center', marginBottom: '1.5rem', cursor: 'default' }}>
-          <CategoryArt slug={cat.slug} className="cat-card__art" />
-          <div className="cat-card__body" style={{ flex: 1 }}>
+        <div className="cat-hero" style={{ ['--cat' as string]: cat.color }}>
+          <CategoryArt slug={cat.slug} className="cat-hero__art" />
+          <div className="cat-hero__body">
             <h1 style={{ margin: 0 }}>{cat.title}</h1>
             <p style={{ margin: 0 }}>{cat.description}</p>
           </div>
-          <div style={{ padding: '0 1rem' }}>
+          <div className="cat-hero__munir">
             <Munir pose={poseFor[cat.slug]} size={110} />
           </div>
         </div>

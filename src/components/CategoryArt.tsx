@@ -22,15 +22,16 @@ const scenes: Record<CategorySlug, ReactNode> = {
   allah: (
     <g>
       <rect width="160" height="100" fill="#DDEFEC" />
-      <circle cx="80" cy="78" r="46" fill={Y} opacity="0.35" />
-      <circle cx="80" cy="78" r="28" fill={Y} opacity="0.6" />
-      <g stroke={Y} strokeWidth="3" strokeLinecap="round" opacity="0.8">
-        {[-60, -35, -12, 12, 35, 60].map((a) => (
-          <path key={a} d="M80 50 V22" transform={`rotate(${a} 80 78)`} />
-        ))}
-      </g>
-      <path d="M0 80 Q40 66 80 78 T160 74 V100 H0 Z" fill={T} />
-      <path d="M0 88 Q50 80 100 90 T160 86 V100 H0 Z" fill="#2A736E" />
+      <circle cx="120" cy="26" r="11" fill={Y} />
+      <circle cx="125" cy="23" r="10" fill="#DDEFEC" />
+      <Stars pts={[[22, 18, 1.4], [48, 32, 1.1], [96, 14, 1.3], [140, 52, 1.1]]} />
+      <path d="M40 100 V70 Q40 46 70 46 Q100 46 100 70 V100 Z" fill={T} />
+      <rect x="68" y="34" width="4" height="12" fill="#2A736E" />
+      <circle cx="70" cy="32" r="3" fill={Y} />
+      <rect x="108" y="48" width="10" height="52" fill="#2A736E" />
+      <path d="M108 48 L113 36 L118 48 Z" fill="#2A736E" />
+      <rect x="62" y="72" width="16" height="28" rx="8" fill={Y} opacity="0.85" />
+      <path d="M0 90 Q50 84 100 92 T160 88 V100 H0 Z" fill="#2A736E" />
     </g>
   ),
   creation: (
