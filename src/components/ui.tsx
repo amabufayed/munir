@@ -2,8 +2,8 @@ import { useEffect, useId, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import Munir, { type MunirExpression, type MunirPose } from './Munir';
 import CategoryArt from './CategoryArt';
-import { ageGroups, categoryBySlug, reviewStatusInfo } from '../content/categories';
-import type { AgeGroup, Question, ReviewStatus } from '../content/types';
+import { ageGroups, categoryBySlug } from '../content/categories';
+import type { AgeGroup, Question } from '../content/types';
 import { actions, useStore } from '../lib/storage';
 import { hasVoice, speak, stopVoice, useVoice } from '../lib/voice';
 import { lang as pageLang, t } from '../lib/i18n';
@@ -49,16 +49,6 @@ export function MunirSays({
         )}
       </div>
     </div>
-  );
-}
-
-export function ReviewBadge({ status, withDesc = false }: { status: ReviewStatus; withDesc?: boolean }) {
-  const info = reviewStatusInfo[status];
-  return (
-    <span className={`review-badge review-badge--${info.tone}`} title={info.desc}>
-      <span aria-hidden="true">●</span> {t('حالة المحتوى:')} {info.label}
-      {withDesc && <span className="review-badge__desc"> — {info.desc}</span>}
-    </span>
   );
 }
 

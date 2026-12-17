@@ -93,6 +93,7 @@ export default function Layout() {
             <Link to="/parents/how-to-answer">{t('كيف أجيب عن أسئلة طفلي؟')}</Link>
             <Link to="/method">{t('منهجية المحتوى والمصادر')}</Link>
             <Link to="/about">{t('عن مُنير')}</Link>
+            <Link to="/feedback">{t('اقتراح تعديل')}</Link>
             <Link to="/my-journey">{t('رحلتي وإعداداتي')}</Link>
             <InstallButton />
           </nav>

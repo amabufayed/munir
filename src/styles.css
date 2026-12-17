@@ -245,10 +245,6 @@ main { min-height: 70vh; outline: none; }
 .lesson-nav { display: flex; gap: .8rem; flex-wrap: wrap; justify-content: space-between; }
 .cta-parents { background: var(--navy); color: #fff; border-radius: var(--radius); padding: 1.2rem 1.6rem; display: flex; gap: 1rem; align-items: center; justify-content: space-between; flex-wrap: wrap; }
 .cta-parents h2 { color: #fff; margin: 0; font-size: 1.3rem; }
-.review-badge { display: inline-block; font-size: .85rem; font-weight: 600; border-radius: 999px; padding: 0 .9rem; background: #fff3d1; color: #7a5a10; }
-.review-badge--ok { background: var(--ok-bg); color: var(--ok); }
-.review-badge--draft { background: #eee; color: #555; }
-.review-badge__desc { font-weight: 400; }
 
 /* التجارب البصرية */
 .visual { margin: 0; }
@@ -433,3 +429,16 @@ details.fold summary { cursor: pointer; font-weight: 700; padding: .6rem 0; font
 .tour-bar { display: flex; justify-content: space-between; align-items: center; gap: .75rem; background: #fff; border: 2px solid var(--gold); border-radius: var(--radius); padding: .5rem 1rem; margin-bottom: .75rem; font-weight: 600; }
 .tour-offer { margin-top: 1rem; text-align: center; color: var(--muted); }
 .tour-nav { flex-wrap: wrap; }
+
+.intro { position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; background: linear-gradient(160deg, #fff8e1, #ffe9a8); cursor: pointer; }
+.intro__text { font-size: clamp(1.8rem, 6vw, 3.2rem); font-weight: 800; text-align: center; padding: 1rem; animation: intro-in .7s ease both; }
+.intro__skip { position: absolute; bottom: 2rem; inset-inline: 0; margin-inline: auto; width: max-content; }
+@keyframes intro-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .intro__text { animation: none; } }
+
+.feedback { display: grid; gap: 1rem; margin: 1rem 0; }
+.feedback label { display: grid; gap: .35rem; font-weight: 600; }
+.feedback textarea, .feedback input[type=email] { font: inherit; padding: .6rem .8rem; border: 2px solid #d9cfae; border-radius: var(--radius); }
+.feedback__ok { color: var(--ok); font-weight: 700; }
+.feedback__err { color: #a33; font-weight: 700; }
+.feedback-note { font-size: .95rem; color: var(--muted); margin: .5rem 0 1rem; }

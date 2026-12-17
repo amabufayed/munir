@@ -1,8 +1,9 @@
 import { useState, type ReactNode } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { OcdNote } from '../components/Notes';
-import { ReviewBadge, usePageMeta } from '../components/ui';
-import { ageGroups, categories, reviewStatusInfo } from '../content/categories';
+import { FeedbackNote } from '../components/FeedbackForm';
+import { usePageMeta } from '../components/ui';
+import { ageGroups, categories } from '../content/categories';
 import { questionBySlug, questionsByCategory } from '../content';
 import type { AgeGroup } from '../content/types';
 import { useStore } from '../lib/storage';
@@ -36,7 +37,6 @@ export default function ParentGuidePage() {
   const g = q.parentGuide;
   const activeAge: AgeGroup = tab ?? age ?? '7-9';
   const showOcd = q.slug === 'who-created-allah' || q.slug === 'where-did-allah-come-from';
-  const status = reviewStatusInfo[q.reviewStatus];
 
   const jumpTo = (id: string) => {
     const el = document.getElementById(id) as HTMLDetailsElement | null;
@@ -70,13 +70,10 @@ export default function ParentGuidePage() {
           <header className="pg-head">
             <h1>{q.title}</h1>
             <div className="pg-head__meta">
-              <ReviewBadge status={q.reviewStatus} />
               <Link className="btn btn--primary btn--sm" to={`/q/${q.slug}`}>{t('افتحوا رحلة الطفل')}</Link>
             </div>
-            {status.tone !== 'ok' && (
-              <p className="muted pg-head__note">{t('لم يُراجَع هذا المحتوى بعد من مختص، فراجعوا الأدلة أو اسألوا من تثقون بعلمه.')}</p>
-            )}
           </header>
+          <FeedbackNote />
 
           <div className="pg-jump" role="navigation" aria-label={t('أقسام الدليل')}>
             <button type="button" onClick={() => jumpTo('why')}>{t('لماذا يسأل؟')}</button>

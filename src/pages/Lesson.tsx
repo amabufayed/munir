@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
+import { FeedbackNote } from '../components/FeedbackForm';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { ActivityCard } from '../activities/Activities';
 import Icon from '../components/Icon';
-import { FavoriteButton, ListenButton, MunirSays, QuestionCard, ReviewBadge, usePageMeta } from '../components/ui';
+import { FavoriteButton, ListenButton, MunirSays, QuestionCard, usePageMeta } from '../components/ui';
 import { ageGroups, categoryBySlug } from '../content/categories';
 import { questionBySlug, questions as allQuestions, questionsByCategory } from '../content';
 import { phrases, pick } from '../content/phrases';
@@ -105,10 +106,10 @@ function LessonBody({ slug }: { slug: string }) {
               {ageGroups.find((g) => g.id === a)!.label}
             </span>
           ))}
-          <ReviewBadge status={q.reviewStatus} />
           <FavoriteButton slug={slug} />
           {done && <span className="chip" style={{ background: 'var(--ok-bg)', color: 'var(--ok)' }}>{t('✓ أكملت هذه الرحلة')}</span>}
         </div>
+        <FeedbackNote />
         <ol className="progress-steps" aria-label={t('مراحل الرحلة')}>
           {steps.map(([id, label]) => (
             <li key={id}>

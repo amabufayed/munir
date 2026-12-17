@@ -4,17 +4,14 @@ import Munir, { munirPoseLabels, type MunirPose } from '../components/Munir';
 import Icon from '../components/Icon';
 import { AgeNote } from '../components/Notes';
 import { AgePicker, MunirSays, QuestionCard, SectionTitle, usePageMeta } from '../components/ui';
-import { reviewStatusInfo } from '../content/categories';
 import { questionBySlug, questions } from '../content';
 import { computeBadges } from '../lib/badges';
+import { FeedbackForm } from '../components/FeedbackForm';
 import { actions, useStore } from '../lib/storage';
 import { t } from '../lib/i18n';
 
 export function Method() {
-  usePageMeta(t('منهجية المحتوى والمصادر'), t('كيف كُتب محتوى مُنير، وما مصادره، وما حالة مراجعته.'));
-  const counts = Object.fromEntries(
-    (Object.keys(reviewStatusInfo) as (keyof typeof reviewStatusInfo)[]).map((k) => [k, questions.filter((q) => q.reviewStatus === k).length]),
-  );
+  usePageMeta(t('منهجية المحتوى والمصادر'), t('كيف كُتب محتوى مُنير، وما مصادره.'));
   return (
     <div className="container page" style={{ maxWidth: 860 }}>
       <h1>{t('منهجية المحتوى والمصادر')}</h1>
@@ -32,24 +29,24 @@ export function Method() {
         <h3>{t('مُنير ليس روبوت محادثة')}</h3>
         <p>{t('إجابات مُنير كلها مكتوبة ومعتمدة مسبقًا، ولا يخترع إجابات. وإذا لم نجد جوابًا لسؤال الطفل نقول ذلك بصدق ونقترح عليه سؤال والديه.')}</p>
       </div>
-      <div className="guide-block">
-        <h3>{t('حالة مراجعة المحتوى')}</h3>
-        <p>{t('لا ندّعي أن أحدًا من أهل الاختصاص راجع المحتوى ما لم تتم مراجعة فعلية. هذه حالة الأسئلة الآن:')}</p>
-        <ul>
-          {(Object.keys(reviewStatusInfo) as (keyof typeof reviewStatusInfo)[]).map((k) => (
-            <li key={k}>
-              <strong>{reviewStatusInfo[k].label}:</strong> {t('{n} سؤالًا', { n: counts[k] })}
-            </li>
-          ))}
-        </ul>
-        <p>{t('راجعنا نحن أنفسنا المصادر مراجعة أولية، وهي ليست بديلًا عن مراجعة مختص. وكل آية أو حديث عليه علامة «يحتاج إلى تحقق» ينتظر مراجعة بشرية.')}</p>
-      </div>
       <AgeNote />
       <div className="guide-block" style={{ marginTop: '1rem' }}>
         <h3>{t('الخصوصية')}</h3>
         <p>{t('لا حسابات ولا إعلانات ولا تتبع، ولا نطلب اسم الطفل أو بريده. تُحفظ بياناته (العمر والتقدم والمفضلة) على جهازه فقط، ويستطيع مسحها من صفحة «رحلتي».')}</p>
         <p className="muted">{t('الخطوط المستعملة: Baloo Bhaijaan 2 وReadex Pro (ترخيص SIL OFL، مفتوحة المصدر).')}</p>
       </div>
+    </div>
+  );
+}
+
+export function Feedback() {
+  usePageMeta(t('اقتراح تعديل'), t('اقترح تعديلًا على محتوى مُنير أو أرسل ملاحظة، وسنقرؤها بعناية.'));
+  return (
+    <div className="container page" style={{ maxWidth: 720 }}>
+      <h1>{t('اقتراح تعديل')}</h1>
+      <p>{t('إن رأيت خطأً أو عبارة تحتاج إلى توضيح أو تعديل في أي سؤال، أرسل لنا اقتراحك وسنقرؤه بعناية. اذكر اسم السؤال إن أمكن.')}</p>
+      <FeedbackForm />
+      <p className="muted">{t('تصل الرسالة إلينا عبر خدمة إرسال نماذج خارجية. لا ترسل اسم طفلك ولا بيانات شخصية.')}</p>
     </div>
   );
 }

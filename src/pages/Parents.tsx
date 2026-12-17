@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { AgeNote, OcdNote } from '../components/Notes';
 import { SectionTitle, usePageMeta } from '../components/ui';
-import { categories, reviewStatusInfo } from '../content/categories';
+import { categories } from '../content/categories';
 import { questionsByCategory } from '../content';
 import { t } from '../lib/i18n';
 
@@ -29,7 +29,7 @@ export function ParentsHome() {
             <ul>
               {questionsByCategory(c.slug).map((q) => (
                 <li key={q.slug}>
-                  <Link to={`/parents/${q.slug}`}>{q.title}</Link> <span className="muted">— {reviewStatusInfo[q.reviewStatus].label}</span>
+                  <Link to={`/parents/${q.slug}`}>{q.title}</Link>
                 </li>
               ))}
             </ul>
