@@ -65,6 +65,16 @@ async function synthOpenRouter(text: string): Promise<Buffer> {
       headers: { Authorization: `Bearer ${orKey}`, 'content-type': 'application/json' },
       body: JSON.stringify({ model: process.env.OPENROUTER_TTS_MODEL || 'google/gemini-3.8-flash-tts', input: STYLE + text, voice: VOICE, response_format: 'pcm', provider: { only: ['google-ai-studio'] } }),
     });
+    if (r.status === 402) {
+      const body = await r.text();
+      if (body.includes('in_flight')) {
+        const wait = Math.min(Number(r.headers.get('retry-after')) || 60, 130);
+        console.log(`  ميزانية الطلبات المعلّقة ممتلئة، أنتظر ${wait}ث`);
+        await new Promise((res) => setTimeout(res, wait * 1000));
+        attempt--;
+        continue;
+      }
+    }
     if (r.status === 402) throw new Error('رصيد OpenRouter غير كافٍ. اشحن الرصيد ثم أعد التشغيل، وسيكمل من حيث توقف.');
     if (r.status === 401) throw new Error('مفتاح OpenRouter غير صالح.');
     if (r.status === 429 || r.status >= 500) {
