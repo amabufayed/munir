@@ -1,10 +1,10 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { ActivityCard } from '../activities/Activities';
 import Icon from '../components/Icon';
 import { FavoriteButton, ListenButton, MunirSays, QuestionCard, ReviewBadge, usePageMeta } from '../components/ui';
 import { ageGroups, categoryBySlug } from '../content/categories';
-import { questionBySlug, questionsByCategory } from '../content';
+import { questionBySlug, questions as allQuestions, questionsByCategory } from '../content';
 import { phrases, pick } from '../content/phrases';
 import { actions, useStore } from '../lib/storage';
 import VisualExperienceView from '../visuals/Visuals';
@@ -69,6 +69,13 @@ function LessonBody({ slug }: { slug: string }) {
     }
   }, [allSolved, slug]);
 
+  // «الرحلة الكاملة» خيار إضافي: كل الأسئلة بالترتيب، تُحمَل في الرابط ?tour=all ولا تغيّر المسار الأساسي
+  const [params] = useSearchParams();
+  const tour = params.get('tour') === 'all';
+  const tourIdx = allQuestions.findIndex((x) => x.slug === slug);
+  const tourPrev = tourIdx > 0 ? allQuestions[tourIdx - 1] : undefined;
+  const tourNext = tourIdx >= 0 && tourIdx < allQuestions.length - 1 ? allQuestions[tourIdx + 1] : undefined;
+
   const siblings = questionsByCategory(q.category);
   const idx = siblings.findIndex((x) => x.slug === slug);
   const prev = idx > 0 ? siblings[idx - 1] : undefined;
@@ -83,6 +90,12 @@ function LessonBody({ slug }: { slug: string }) {
         <nav className="crumbs" aria-label={t('مسار التنقل')}>
           <Link to="/explore">{t('الأسئلة')}</Link> › <Link to={`/category/${cat.slug}`}>{cat.title}</Link>
         </nav>
+        {tour && (
+          <div className="tour-bar" role="status">
+            <span>{t('الرحلة الكاملة: السؤال {n} من {total}', { n: tourIdx + 1, total: allQuestions.length })}</span>
+            <Link to={`/q/${slug}`}>{t('إنهاء الرحلة')}</Link>
+          </div>
+        )}
         <div className="lesson-head">
           <h1 style={{ margin: 0 }}>{q.title}</h1>
         </div>
@@ -209,6 +222,16 @@ function LessonBody({ slug }: { slug: string }) {
               <QuestionCard key={r.slug} q={r} />
             ))}
           </div>
+          {tour && (
+            <div className="lesson-nav tour-nav" style={{ marginTop: '1rem' }}>
+              {tourPrev ? <Link className="btn btn--ghost" to={`/q/${tourPrev.slug}?tour=all`}>← {t('السؤال السابق')}</Link> : <span />}
+              {tourNext ? (
+                <Link className="btn btn--primary btn--lg" to={`/q/${tourNext.slug}?tour=all`}>{t('السؤال التالي')}: {tourNext.title} →</Link>
+              ) : (
+                <Link className="btn btn--gold btn--lg" to="/">{t('أنهيت الرحلة الكاملة! أحسنت يا بطل.')} {t('العودة إلى الرئيسية')}</Link>
+              )}
+            </div>
+          )}
           <div className="lesson-nav" style={{ marginTop: '1rem' }}>
             {prev ? <Link className="btn btn--ghost" to={`/q/${prev.slug}`}>← {prev.title}</Link> : <span />}
             {next ? <Link className="btn btn--ghost" to={`/q/${next.slug}`}>{next.title} →</Link> : <span />}

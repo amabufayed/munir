@@ -22,9 +22,9 @@
       "reply": "It's true that illness affects everyone, even the prophets. Come, let's get to know the body's army!"
     }
   },
-  "simpleAnswer": "Our bodies are affected by tiny germs, by the cold and by other things, so sometimes we get ill. Illness is not a punishment for a child. And Allah put soldiers in our bodies who defend us, and made a cure for every disease, and doctors help us.",
-  "intermediateAnswer": "Allah created bodies strong but able to be affected: by germs and viruses, by accidents, and sometimes by illnesses a person is born with. And He created in our bodies an immune system that fights germs, and the Prophet ﷺ said: “Allah has not sent down a disease except that He sent down a cure for it.” Illness is not evidence that Allah does not love the sick person; the prophets and the righteous fell ill. And for an adult believer who is patient, Allah wipes away some of his sins through illness and raises his rank.",
-  "advancedAnswer": "Diseases are part of the nature of this worldly life, which Allah made a place of trial, not a place of perfection. A child who is not yet accountable does not become ill as a “punishment” for a sin; the pen is lifted from him. In children's illness there are wisdoms that Allah knows, among them ones we can recognise: a test of patience and mercy for the parents, a push for people towards research, medicine and caring for the sick, and a great reward that is not lost. We are commanded to take the means: prevention and treatment, together with trust in Allah and du'a. And no one has the right to be certain of the wisdom behind a particular illness.",
+  "simpleAnswer": "Our bodies are affected by tiny germs (viruses and bacteria) and by other causes, so we sometimes get sick. Being sick is not a punishment for a child. Allah placed soldiers in our bodies that defend us, and our family and doctors help us.",
+  "intermediateAnswer": "Allah created bodies strong but able to be affected: by germs and viruses, by accidents, and sometimes by illnesses a person is born with. He created an immune system in our bodies that fights germs, and the Prophet ﷺ said: “Allah has not sent down a disease except that He has sent down a cure for it.” This does not mean that every cure is already known to us. Being sick is not a sign that Allah does not love the sick person; prophets and righteous people fell ill too. And for a patient adult believer, Allah wipes away sins through illness and raises his rank.",
+  "advancedAnswer": "Illness is part of the nature of this worldly life, which Allah made a place of testing, not of perfection. A child’s illness is not a punishment for him; he is not held accountable like an adult. In children’s illness there is wisdom known to Allah, and some of it we can see: a test of patience and mercy for the parents, a push for people toward research, medicine and caring for the sick, and a great reward that is never lost. We are commanded to take the means: prevention and treatment, along with trust in Allah and prayer. And no one has the right to claim certainty about the wisdom behind a particular illness.",
   "visualExperience": {
     "title": "The body's army and the helpers",
     "hint": "Tap to get to know those who help you when you are ill.",
@@ -35,7 +35,7 @@
       },
       {
         "front": "Fever",
-        "back": "A raised temperature is sometimes a way the body resists infection."
+        "back": "A fever is often a sign that the body is fighting an infection. If your temperature goes up, tell your parents."
       },
       {
         "front": "Medicine",
@@ -100,11 +100,11 @@
     "whyAsk": "After he, one of his siblings or friends has been ill, or after visiting a hospital; and behind it may be the question: “Is it my fault?”",
     "whatTheyWant": "To be free of guilt or fear, and to understand illness in a simple way.",
     "suggestedAnswers": {
-      "4-6": "Our bodies sometimes get ill because of tiny germs, not because you did something bad. And Allah gave us medicine and doctors.",
-      "7-9": "Illness is part of life and affects all people, even the prophets. Allah put immunity in our bodies and a cure for every disease, and we take the means and pray.",
+      "4-6": "Our bodies sometimes get sick because of tiny germs, not because you did something bad. Your family and doctors help us.",
+      "7-9": "Illness is part of life and affects everyone, even the prophets. Allah put an immune system in our bodies, and we take the means of prevention and treatment and pray.",
       "10-12": "This world is a place of trial, not of perfection, and a child who is not yet accountable does not become ill as a punishment. There are wisdoms in illness that Allah knows; we take the means and do not claim the wisdom of a particular illness."
     },
-    "deeperExplanation": "If the child has a chronic or serious illness, then the priority is emotional support: acknowledging his feelings, not making him responsible for his illness, and stressing Allah's love and mercy. A child psychologist can be consulted when needed. Avoid telling the child that his illness is “an expiation for his sins”, as he is not yet accountable at all; it is better to talk about reward, mercy and people's du'a for him.",
+    "deeperExplanation": "If the child has a chronic or serious illness, emotional support comes first: acknowledge their feelings, do not hold them responsible for the illness, and stress Allah’s love and mercy. Involve a child psychologist if needed. Avoid telling the child that the illness is an “expiation of their sins”, since they are not accountable in the first place; it is better to speak about reward, mercy and people’s prayers for them. Do not promise recovery; listen to their fear and reassure them with Allah’s love and the care of the family, and follow the doctor’s guidance. The examples here do not explain the wisdom behind any particular person’s trial, and a child is never to blame for illness, sadness or fear.",
     "analogies": [
       "The body's army (the immune system)."
     ],
@@ -115,7 +115,7 @@
       },
       {
         "q": "Will I die if I get ill?",
-        "a": "Most illnesses are recovered from by Allah's permission, and we look after you and go to the doctor."
+        "a": "We take care of you and go to the doctor, and we will not leave you alone; and Allah is merciful to you."
       }
     ],
     "avoid": [

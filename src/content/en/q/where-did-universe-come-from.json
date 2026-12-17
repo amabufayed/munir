@@ -22,14 +22,14 @@
     }
   },
   "simpleAnswer": "Allah created the whole universe: the sky, the stars and the Earth. Before that the universe did not exist, and then Allah created it.",
-  "intermediateAnswer": "The Qur'an told us that Allah is “the Originator of the heavens and the earth”, meaning He created them without any earlier example. And scientists today, after studying the light of the stars and galaxies, see that the universe has a beginning, and that it has been expanding and growing for a very long time. Science tries to understand “how” the universe developed, and the Qur'an tells us “who” created it: Allah.",
-  "advancedAnswer": "The strongest scientific model today for describing the history of the universe is known as the “Big Bang” model, and scientists estimate the age of the universe at about 13.8 billion years, based on evidence including the moving apart of galaxies and the cosmic background radiation. This is a scientific model with strong evidence, but like any scientific theory it can develop. We should not say that the Qur'an “states” this theory with its details, but it is lovely that science confirms that the universe has a beginning, and everything that has a beginning needs someone to bring it into being. Allah said: “Do those who disbelieved not see that the heavens and the earth were a joined entity, and We separated them?”, and the commentators have different views on the meaning of this verse.",
+  "intermediateAnswer": "The Quran tells us that Allah is “the Originator of the heavens and the earth”, meaning He created them without any earlier model. Scientists today, after studying the light of stars and galaxies, find evidence that the observable universe passed through a very hot, very dense early state and has been expanding ever since, according to the leading cosmic model. Science tries to understand “how” the universe developed, while the Quran tells us “who” created it: Allah.",
+  "advancedAnswer": "The strongest scientific model for the history of the universe today is called the “Big Bang” model: in its early past the universe was extremely hot and dense, then it expanded and cooled. Scientists estimate its age at about 13.8 billion years, based on evidence such as the moving apart of galaxies and the cosmic background radiation; this is a current scientific estimate, not absolute certainty. The model describes what the evidence indicates about how the universe developed, but it cannot by itself answer the question of the Creator. Our saying “everything that has a beginning needs someone to bring it into being” is a rational argument of faith, not an observational result. And we believe that Allah is the Creator of the heavens and the earth. We should not say that the Quran “states” this theory in its details. Allah says: “Do those who disbelieve not see that the heavens and the earth were a joined entity, and We separated them?”, and the commentators have different views on the meaning of this verse.",
   "visualExperience": {
     "title": "A journey through the time of the universe",
     "stages": [
       {
         "label": "The beginning",
-        "text": "Allah created the universe, and scientists think it began very small and very hot."
+        "text": "Allah created the universe, and scientists describe its early state as extremely hot and dense, after which space began to expand."
       },
       {
         "label": "The first light",
@@ -66,8 +66,8 @@
   ],
   "activities": [
     {
-      "statement": "Scientists see that the universe has a beginning.",
-      "explain": "Yes, scientific evidence points to the universe having a beginning, and everything that has a beginning needs a creator."
+      "statement": "Scientific evidence indicates that in its early past the universe was extremely hot and dense, and that it has been expanding ever since.",
+      "explain": "Yes, this is what the leading scientific model describes. The question “who brought the universe into being?” is answered by revelation and pointed to by reason."
     },
     {
       "prompt": "Put the stages of the universe's story in order, as scientists describe them:",
@@ -95,10 +95,10 @@
     "whatTheyWant": "He wants to understand the story, and to be reassured that science does not contradict his faith.",
     "suggestedAnswers": {
       "4-6": "Allah created the sky, the stars and the Earth. Before that they did not exist.",
-      "7-9": "Scientists see that the universe has a beginning and that it is expanding. And Allah is the One who created it and made it beautiful.",
-      "10-12": "The Big Bang model is a strong scientific description of the history of the universe (its age is estimated at about 13.8 billion years). Science describes how the universe developed, and does not answer why it exists; and the beginning of the universe points to the need for a Creator."
+      "7-9": "Scientific evidence suggests that the universe began very hot and dense and then started to expand. And Allah is the One who created it and made it excellent.",
+      "10-12": "The Big Bang model is a strong scientific description of the history of the universe (its age is estimated at about 13.8 billion years). Science describes how the universe developed; it cannot by itself answer why it exists, and we believe Allah is the Creator of the heavens and the earth."
     },
-    "deeperExplanation": "With an older child it is good to distinguish between: the truth of faith (Allah is the Creator), settled scientific facts (the universe is very vast and expanding), and models and theories (the details of how the universe began). It is a methodological mistake to link Qur'anic verses to a scientific theory with certainty, because a theory may change, and the commentators have several views on the verse about the joined entity being separated.",
+    "deeperExplanation": "With an older child it helps to distinguish between: the article of faith (Allah is the Creator), established scientific facts (the universe is vast and expanding), models and theories (the details of how the universe began), and rational argument (everything that has a beginning needs someone to bring it into being). The last is not an observational result. It is a methodological mistake to tie Quran verses firmly to a scientific theory, because theories can change, and commentators have several views on the “joined entity and separation” verse. The Big Bang model does not mean matter exploding into empty space; the expansion concerns space itself.",
     "analogies": [
       "The spotted balloon to illustrate expansion.",
       "Starlight as a message arriving from the past."

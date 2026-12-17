@@ -9,7 +9,7 @@
     "the guardians"
   ],
   "introduction": {
-    "munir": "The angels are among the loveliest things Allah told us about. Did you know that some of them write down your beautiful deeds?",
+    "munir": "Angels are among the loveliest things Allah has told us about. Did you know that some of them write down people’s deeds?",
     "warmUp": "The angels are servants of Allah. We don't see them, and we know them from the Qur'an and the Sunnah.",
     "thinkFirst": {
       "prompt": "Do the angels disobey Allah?",
@@ -49,7 +49,7 @@
   "examples": [
     {
       "title": "Writing",
-      "text": "When you smile, help, or say a kind word, it is written for you."
+      "text": "The noble angels write down people’s deeds, so it makes us happy to do good: a smile, a bit of help, or a kind word."
     },
     {
       "title": "Protection",
@@ -93,7 +93,7 @@
     "whyAsk": "The child hears about the angels in the Qur'an and the remembrances, or sees imaginary pictures of them in other cultures.",
     "whatTheyWant": "To know the reality of the angels and their relationship with him.",
     "suggestedAnswers": {
-      "4-6": "Yes, Allah created the angels from light, and they always obey Allah, and some of them write down our beautiful deeds.",
+      "4-6": "Yes, Allah created the angels from light, they always obey Allah, and some of them write down people’s deeds.",
       "7-9": "Belief in the angels is one of the pillars of faith. They have tasks: Gabriel with revelation, the scribes, the guardians, and the angel of death.",
       "10-12": "An unseen world known only through revelation; they were created from light, are protected from disobedience, and we don't imagine their forms. Belief in them bears fruit in awareness and calm."
     },
@@ -104,11 +104,11 @@
     "followUps": [
       {
         "q": "Are there angels with me now?",
-        "a": "Yes, Allah told us that with every person are angels who write down his deeds, and angels who protect him by Allah's command."
+        "a": "Allah told us that every person has noble recording guardians (Al-Infitar 10–12), and followers who protect him by Allah’s command (Ar-Ra‘d 11)."
       },
       {
         "q": "Do they write down my mistakes?",
-        "a": "Allah is merciful; a good deed is written as ten, and repentance wipes out a sin. And a young child before puberty has no bad deeds written against him."
+        "a": "Allah is merciful, and repentance wipes out a sin. A child before puberty is not held accountable like an adult; so we do not use the angels to frighten him or make him feel guilty."
       }
     ],
     "avoid": [
@@ -151,7 +151,7 @@
     {
       "translation": "“The pen has been lifted from three… and from the boy until he reaches puberty…”",
       "source": "Sunan Abi Dawud (4403) and others, and al-Albani graded it authentic",
-      "note": "Evidence that a young child is not held accountable before puberty."
+      "note": "Evidence that a child before puberty is not held accountable like an adult."
     }
   ]
 }

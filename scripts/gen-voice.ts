@@ -59,7 +59,7 @@ const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 /** مدة معقولة للنص: نرفض الصوت الذي يطول بشكل غير طبيعي (الموديل قد يضيف كلامًا) */
 const maxSeconds = (text: string) => text.length * (lang === 'en' ? 0.1 : 0.14) + 3;
 async function synthOpenRouter(text: string): Promise<Buffer> {
-  for (let attempt = 0; attempt < 6; attempt++) {
+  for (let attempt = 0; attempt < 10; attempt++) {
     const r = await fetch('https://openrouter.ai/api/v1/audio/speech', {
       method: 'POST',
       headers: { Authorization: `Bearer ${orKey}`, 'content-type': 'application/json' },
@@ -129,6 +129,7 @@ function pcmToMp3(pcm: Buffer, out: string) {
 }
 
 let made = 0;
+const skipped: string[] = [];
 for (const l of lines) {
   const file = join(dir, `${l.key}.mp3`);
   if (existsSync(file)) continue;
@@ -138,10 +139,14 @@ for (const l of lines) {
     made++;
     console.log(`✓ ${made} ${l.source}`);
   } catch (e) {
-    console.error(`✗ ${l.source}: ${(e as Error).message}`);
-    break; // غالبًا انتهى الحد: نحفظ ما تم ويُستأنف لاحقًا
+    const msg = (e as Error).message;
+    console.error(`✗ ${l.source}: ${msg}`);
+    // أخطاء قاتلة (رصيد/مفتاح/حد يومي): نتوقف ويُستأنف لاحقًا. غير ذلك: نتخطى هذه الجملة ونكمل.
+    if (/رصيد|مفتاح|الحد اليومي|الحدّ|Gemini|لا صوت/.test(msg)) break;
+    skipped.push(l.source);
   }
   writeIndex();
   await sleep(1500);
 }
+if (skipped.length) console.log(`تُخطّيت ${skipped.length}: ${skipped.join(', ')} — أعد التشغيل لمحاولتها`);
 console.log(`تم. الملفات الجاهزة: ${writeIndex()} من ${lines.length}`);

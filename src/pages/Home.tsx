@@ -149,6 +149,10 @@ export default function Home() {
             </Link>
           ))}
         </div>
+        <p className="tour-offer">
+          {t('أو ابدأ الرحلة الكاملة')}: {t('كل الأسئلة بالترتيب، سؤالًا بعد سؤال.')}{' '}
+          <Link className="btn btn--ghost btn--sm" to={`/q/${questions[0].slug}?tour=all`}>{t('ابدأ الرحلة الكاملة')}</Link>
+        </p>
       </section>
 
       <section className="section container">

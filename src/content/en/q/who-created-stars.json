@@ -24,7 +24,7 @@
   },
   "simpleAnswer": "Allah created the stars, the planets, the sun and the moon, and decorated the sky with them, and made a path for each one to travel on.",
   "intermediateAnswer": "Allah created the sun as a star that shines by itself, and put planets around it that go round, among them our Earth. Allah said: “and each in an orbit is swimming”. The stars we see at night are very distant suns, and Allah decorated the sky with them, and made them signs by which people find their way at night.",
-  "advancedAnswer": "In our galaxy alone there are billions of stars, and in the universe there are billions of galaxies (scientific estimates that develop with observations). A star is a huge ball of hot gas that produces light and heat, while a planet does not shine by itself but reflects the light of its star. The movement of the planets is so precise that we can calculate eclipses years before they happen. This vastness and order is among the signs of Allah: “The creation of the heavens and earth is greater than the creation of mankind.”",
+  "advancedAnswer": "Our galaxy alone has billions of stars, and the universe has billions of galaxies (scientific estimates that keep being refined by observation). A star is a huge body of hot gas (plasma) that produces energy and light, mainly through nuclear fusion, whereas a planet does not shine by itself in visible light but reflects the light of its star. The motion of the planets is so precise that we can calculate eclipses years before they happen. This vastness and order are among Allah’s signs: “The creation of the heavens and the earth is greater than the creation of mankind.”",
   "visualExperience": {
     "title": "A journey through the solar system",
     "ending": "You saw how each planet travels its own path in a wonderful order! “And each in an orbit is swimming.”"
@@ -32,7 +32,7 @@
   "examples": [
     {
       "title": "The sun",
-      "text": "The sun is a star near us, and without its light and heat neither plants nor animals could live."
+      "text": "The Sun is a star close to us, and most life on Earth depends on its energy, directly or indirectly."
     },
     {
       "title": "Stars as a guide on the road",
@@ -82,7 +82,7 @@
     "suggestedAnswers": {
       "4-6": "Allah created the stars, the moon and the sun, and decorated the sky with them.",
       "7-9": "The sun is a star, and the Earth is a planet that goes round it. And Allah gave each heavenly body a path to travel in order.",
-      "10-12": "Stars are huge balls of gas that produce energy, and planets reflect light. The vastness of the universe and its precise order are among the greatest signs of Allah."
+      "10-12": "Stars are enormous bodies of hot gas that produce energy and light, and planets reflect the light of their stars. The vastness of the universe and its precise order are among the greatest signs of Allah."
     },
     "deeperExplanation": "This question can be used in a family activity: going out at night to watch the moon and its phases and some bright stars. Take care to distinguish between settled astronomical facts and estimated numbers that keep being updated.",
     "analogies": [
@@ -125,7 +125,7 @@
       "source": "Surah Ghafir, verse 57"
     },
     {
-      "text": "The solar system has eight planets, the sun is a star, and its light reaches the Earth in about 8 minutes and 20 seconds.",
+      "text": "The solar system has eight planets, the Sun is a star, and its light reaches Earth in about 8 minutes (approximately; about 8 minutes 20 seconds on average).",
       "source": "NASA Solar System Exploration"
     }
   ]
