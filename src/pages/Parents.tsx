@@ -1,9 +1,11 @@
 import { Link } from 'react-router-dom';
 import { AgeNote, OcdNote } from '../components/Notes';
+import { DownloadApp } from '../components/DownloadApp';
 import { SectionTitle, usePageMeta } from '../components/ui';
 import { categories } from '../content/categories';
 import { questionsByCategory } from '../content';
-import { t } from '../lib/i18n';
+import { actions } from '../lib/storage';
+import { lang, otherLangHref, t } from '../lib/i18n';
 
 export function ParentsHome() {
   usePageMeta(t('دليل الوالدين'), t('إجابات مقترحة لأسئلة الأطفال الإيمانية، مع الشرح التربوي والأدلة وما ينبغي تجنبه.'));
@@ -37,6 +39,16 @@ export function ParentsHome() {
         ))}
       </div>
       <OcdNote />
+      <DownloadApp />
+      <nav className="parent-links" aria-label={t('روابط إضافية')}>
+        <Link to="/my-journey">{t('رحلتي وإعداداتي')}</Link>
+        <Link to="/method">{t('منهجية المحتوى والمصادر')}</Link>
+        <Link to="/feedback">{t('اقتراح تعديل')}</Link>
+        <Link to="/about">{t('عن مُنير')}</Link>
+        <a href={otherLangHref('/parents')} lang={lang === 'en' ? 'ar' : 'en'} onClick={() => actions.setLang(lang === 'en' ? 'ar' : 'en')}>
+          {lang === 'en' ? 'العربية' : 'English'}
+        </a>
+      </nav>
     </div>
   );
 }

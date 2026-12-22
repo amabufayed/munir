@@ -13,3 +13,6 @@ export const isNative: boolean = (() => {
   }
   return !!w.androidBridge;
 })();
+
+// التطبيق بمعناه الأوسع: أندرويد أو موقع مثبَّت على الشاشة الرئيسية. للواجهة فقط، ولا يؤثر في تحديث المحتوى.
+export const isApp: boolean = isNative || !!w?.matchMedia?.('(display-mode: standalone)').matches;

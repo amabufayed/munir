@@ -1,13 +1,13 @@
-import { useEffect, useMemo, useState } from 'react';
-import { FeedbackNote } from '../components/FeedbackForm';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams, useSearchParams } from 'react-router-dom';
 import { ActivityCard } from '../activities/Activities';
 import Icon from '../components/Icon';
 import { FavoriteButton, ListenButton, MunirSays, QuestionCard, usePageMeta } from '../components/ui';
-import { ageGroups, categoryBySlug } from '../content/categories';
-import { questionBySlug, questions as allQuestions, questionsByCategory } from '../content';
+import { questionBySlug, questions as allQuestions } from '../content';
 import { phrases, pick } from '../content/phrases';
+import { nextQuestion } from '../lib/next';
 import { actions, useStore } from '../lib/storage';
+import { stopVoice } from '../lib/voice';
 import VisualExperienceView from '../visuals/Visuals';
 import { NotFound } from './Static';
 import { t } from '../lib/i18n';
@@ -19,17 +19,6 @@ const levels: { id: Level; label: string }[] = [
   { id: 'advanced', label: t('لنكتشف بعمق') },
 ];
 
-const steps = [
-  ['welcome', t('مُنير يستقبلك')],
-    ['think', t('ماذا تعتقد؟')],
-    ['answer', t('الإجابة')],
-    ['visual', t('التجربة')],
-    ['examples', t('أمثلة')],
-    ['test', t('اختبر فهمك')],
-    ['reflect', t('لحظة تأمل')],
-    ['next', t('ماذا بعد؟')],
-] as const;
-
 export default function Lesson() {
   const { slug = '' } = useParams();
   const q = questionBySlug(slug);
@@ -40,12 +29,12 @@ export default function Lesson() {
 
 function LessonBody({ slug }: { slug: string }) {
   const q = questionBySlug(slug)!;
-  const cat = categoryBySlug(q.category)!;
-  const { age, activitiesSolved, completed, reflections } = useStore();
+  const { age, activitiesSolved, completed, progress, reflections } = useStore();
   const defaultLevel: Level = (age === '10-12' || age === '12+') ? 'advanced' : age === '7-9' ? 'intermediate' : 'simple';
   const [level, setLevel] = useState<Level>(defaultLevel);
   const [thought, setThought] = useState<number | null>(null);
   const [showOthers, setShowOthers] = useState(false);
+  const [showLevels, setShowLevels] = useState(false);
 
   const { required, others } = useMemo(() => {
     const suited = q.activities.filter((a) => !a.ages || !age || a.ages.includes(age));
@@ -54,18 +43,29 @@ function LessonBody({ slug }: { slug: string }) {
   }, [q, age]);
 
   const allSolved = required.every((a) => activitiesSolved[a.id]);
-  const done = !!completed[slug];
   const cheer = useMemo(() => pick(phrases.complete), []);
 
+  // شاشة واحدة لكل خطوة، وكل نشاط في شاشة وحده. الأقسام تبقى محمّلة (hidden) كي لا تضيع إجابات الطفل عند الرجوع.
+  const TEST = 5;
+  const REFLECT = TEST + required.length;
+  const LAST = REFLECT + 1;
+  // العودة إلى رحلة لم تكتمل تبدأ من آخر خطوة، ولا تتجاوز أول نشاط
+  const [step, setStep] = useState(() => (completed[slug] ? 0 : Math.min(Math.max((progress[slug] ?? 1) - 1, 0), TEST)));
+  const stage = useRef<HTMLDivElement>(null);
+  const moved = useRef(false);
+  const go = (n: number) => {
+    stopVoice();
+    moved.current = true;
+    setStep(Math.min(Math.max(n, 0), LAST));
+  };
   useEffect(() => {
-    actions.setProgress(slug, 1);
-  }, [slug]);
-  useEffect(() => {
-    if (thought !== null) actions.setProgress(slug, 2);
-  }, [thought, slug]);
+    actions.setProgress(slug, step + 1);
+    if (!moved.current) return;
+    window.scrollTo({ top: 0, behavior: 'auto' });
+    stage.current?.focus({ preventScroll: true });
+  }, [slug, step]);
   useEffect(() => {
     if (allSolved) {
-      actions.setProgress(slug, 6);
       actions.complete(slug);
     }
   }, [allSolved, slug]);
@@ -74,180 +74,163 @@ function LessonBody({ slug }: { slug: string }) {
   const [params] = useSearchParams();
   const tour = params.get('tour') === 'all';
   const tourIdx = allQuestions.findIndex((x) => x.slug === slug);
-  const tourPrev = tourIdx > 0 ? allQuestions[tourIdx - 1] : undefined;
   const tourNext = tourIdx >= 0 && tourIdx < allQuestions.length - 1 ? allQuestions[tourIdx + 1] : undefined;
 
-  const siblings = questionsByCategory(q.category);
-  const idx = siblings.findIndex((x) => x.slug === slug);
-  const prev = idx > 0 ? siblings[idx - 1] : undefined;
-  const next = idx < siblings.length - 1 ? siblings[idx + 1] : undefined;
   const related = q.relatedQuestions.map(questionBySlug).filter((x): x is NonNullable<typeof x> => !!x);
   const answerText = level === 'simple' ? q.simpleAnswer : level === 'intermediate' ? q.intermediateAnswer : q.advancedAnswer;
-  const solvedCount = required.filter((a) => activitiesSolved[a.id]).length;
+  const following = tour ? tourNext : nextQuestion({ age, completed }, slug);
 
   return (
-    <div className="page">
-      <div className="container" style={{ maxWidth: 900 }}>
-        <nav className="crumbs" aria-label={t('مسار التنقل')}>
-          <Link to="/explore">{t('الأسئلة')}</Link> › <Link to={`/category/${cat.slug}`}>{cat.title}</Link>
-        </nav>
+    <div className="page lesson">
+      <div className="container" style={{ maxWidth: 720 }}>
+        <div className="lesson-top">
+          <Link to="/" className="icon-btn" aria-label={t('العودة إلى الرئيسية')}>
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" aria-hidden="true"><path d="M4 11 L12 4 L20 11 V20 H14.5 V14 H9.5 V20 H4 Z" /></svg>
+          </Link>
+          <div className="lesson-bar" role="progressbar" aria-label={t('مراحل الرحلة')} aria-valuemin={1} aria-valuemax={LAST + 1} aria-valuenow={step + 1}>
+            <span style={{ width: `${((step + 1) / (LAST + 1)) * 100}%` }} />
+          </div>
+          <FavoriteButton slug={slug} compact />
+        </div>
         {tour && (
           <div className="tour-bar" role="status">
             <span>{t('الرحلة الكاملة: السؤال {n} من {total}', { n: tourIdx + 1, total: allQuestions.length })}</span>
             <Link to={`/q/${slug}`}>{t('إنهاء الرحلة')}</Link>
           </div>
         )}
-        <div className="lesson-head">
-          <h1 style={{ margin: 0 }}>{q.title}</h1>
-        </div>
-        <div className="lesson-head">
-          {q.ageGroups.map((a) => (
-            <span key={a} className="chip">
-              {ageGroups.find((g) => g.id === a)!.label}
-            </span>
-          ))}
-          <FavoriteButton slug={slug} />
-          {done && <span className="chip" style={{ background: 'var(--ok-bg)', color: 'var(--ok)' }}>{t('✓ أكملت هذه الرحلة')}</span>}
-        </div>
-        <FeedbackNote />
-        <ol className="progress-steps" aria-label={t('مراحل الرحلة')}>
-          {steps.map(([id, label]) => (
-            <li key={id}>
-              <a href={`#${id}`} onClick={(e) => { e.preventDefault(); document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' }); }}>{label}</a>
-            </li>
-          ))}
-        </ol>
+        <h1 className={step === 0 ? 'lesson-title' : 'lesson-title lesson-title--small'}>{q.title}</h1>
 
-        <section id="welcome" className="lesson-section" aria-labelledby="h-welcome">
-          <h2 id="h-welcome"><span className="num">1</span> {t('مُنير يستقبلك')}</h2>
-          <MunirSays pose="welcome" size={140} say={[q.introduction.munir, q.introduction.warmUp]}>
-            {q.introduction.munir}
-            <p>{q.introduction.warmUp}</p>
-          </MunirSays>
-        </section>
-
-        <section id="think" className="lesson-section" aria-labelledby="h-think">
-          <h2 id="h-think"><span className="num">2</span> {t('ماذا تعتقد؟')}</h2>
-          <MunirSays pose={thought === null ? 'think' : 'happy'} expression={thought === null ? 'think' : 'happy'} size={110} say={[q.introduction.thinkFirst.prompt]}>
-            {q.introduction.thinkFirst.prompt}
-          </MunirSays>
-          <div className="think-options">
-            {q.introduction.thinkFirst.options.map((o, i) => (
-              <button key={i} type="button" className={`option ${thought === i ? 'is-sel' : ''}`} aria-pressed={thought === i} onClick={() => setThought(i)}>
-                {o}
-              </button>
-            ))}
-          </div>
-          {thought !== null && (
-            <MunirSays pose="point" size={100} live say={[q.introduction.thinkFirst.reply]}>
-              {q.introduction.thinkFirst.reply}
+        <div ref={stage} tabIndex={-1} className="lesson-stage">
+          <section hidden={step !== 0} className="lesson-section">
+            <h2 className="sr-only">{t('مُنير يستقبلك')}</h2>
+            <MunirSays className="munir-says--stack" pose="welcome" size={110} say={[q.introduction.munir, q.introduction.warmUp]}>
+              {q.introduction.munir}
+              <p>{q.introduction.warmUp}</p>
             </MunirSays>
-          )}
-        </section>
+          </section>
 
-        <section id="answer" className="lesson-section" aria-labelledby="h-answer">
-          <h2 id="h-answer"><span className="num">3</span> {t('الإجابة')}</h2>
-          <div className="level-tabs" role="tablist" aria-label={t('مستوى الشرح')}>
-            {levels.map((l) => (
-              <button key={l.id} type="button" role="tab" aria-selected={level === l.id} className={`tab ${level === l.id ? 'is-on' : ''}`} onClick={() => setLevel(l.id)}>
-                {l.label}
-              </button>
-            ))}
-          </div>
-          <p className="answer-text" role="tabpanel">{answerText}</p>
-          <ListenButton text={answerText} />
-          {age && <p className="muted">{t('فتحنا لك المستوى المناسب لعمرك، ويمكنك قراءة المستويات الأخرى.')}</p>}
-        </section>
+          <section hidden={step !== 1} className="lesson-section">
+            <h2>{t('ماذا تعتقد؟')}</h2>
+            {thought === null ? (
+              <MunirSays pose="think" expression="think" size={100} say={[q.introduction.thinkFirst.prompt]}>
+                {q.introduction.thinkFirst.prompt}
+              </MunirSays>
+            ) : (
+              <MunirSays pose="point" size={100} live say={[q.introduction.thinkFirst.reply]}>
+                {q.introduction.thinkFirst.reply}
+              </MunirSays>
+            )}
+            <div className="think-options">
+              {q.introduction.thinkFirst.options.map((o, i) => (
+                <button key={i} type="button" className={`option ${thought === i ? 'is-sel' : ''}`} aria-pressed={thought === i} onClick={() => setThought(i)}>
+                  {o}
+                </button>
+              ))}
+            </div>
+          </section>
 
-        <section id="visual" className="lesson-section" aria-labelledby="h-visual">
-          <h2 id="h-visual"><span className="num">4</span> {t('التجربة البصرية')}</h2>
-          <VisualExperienceView v={q.visualExperience} />
-        </section>
-
-        <section id="examples" className="lesson-section" aria-labelledby="h-ex">
-          <h2 id="h-ex"><span className="num">5</span> {t('أمثلة من الحياة')}</h2>
-          <div className="examples">
-            {q.examples.map((e, i) => (
-              <div key={i} className="example">
-                <Icon name={e.icon} size={44} />
-                <div>
-                  <h3>{e.title}</h3>
-                  <p>{e.text}</p>
-                </div>
+          <section hidden={step !== 2} className="lesson-section">
+            <h2>{t('الإجابة')}</h2>
+            <ListenButton text={answerText} />
+            <p className="answer-text">{answerText}</p>
+            <button type="button" className="link-btn" aria-expanded={showLevels} onClick={() => setShowLevels((v) => !v)}>
+              {t('شرح آخر')}
+            </button>
+            {showLevels && (
+              <div className="level-tabs" role="group" aria-label={t('مستوى الشرح')}>
+                {levels.map((l) => (
+                  <button key={l.id} type="button" aria-pressed={level === l.id} className={`tab ${level === l.id ? 'is-on' : ''}`} onClick={() => setLevel(l.id)}>
+                    {l.label}
+                  </button>
+                ))}
               </div>
-            ))}
-          </div>
-        </section>
+            )}
+          </section>
 
-        <section id="test" className="lesson-section" aria-labelledby="h-test">
-          <h2 id="h-test"><span className="num">6</span> {t('اختبر فهمك')}</h2>
-          <p className="muted">{t('أنجزت {n} من {total}', { n: solvedCount, total: required.length })}</p>
+          <section hidden={step !== 3} className="lesson-section">
+            <h2>{t('التجربة البصرية')}</h2>
+            <VisualExperienceView v={q.visualExperience} />
+          </section>
+
+          <section hidden={step !== 4} className="lesson-section">
+            <h2>{t('أمثلة من الحياة')}</h2>
+            <div className="examples">
+              {q.examples.map((e, i) => (
+                <div key={i} className="example">
+                  <Icon name={e.icon} size={44} />
+                  <div>
+                    <h3>{e.title}</h3>
+                    <p>{e.text}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
+
           {required.map((a, i) => (
-            <ActivityCard key={a.id} activity={a} index={i} />
+            <section key={a.id} hidden={step !== TEST + i} className="lesson-section">
+              <h2>{t('اختبر فهمك')}</h2>
+              <ActivityCard activity={a} index={i} />
+              {i === required.length - 1 && others.length > 0 && (
+                <>
+                  <button type="button" className="link-btn" aria-expanded={showOthers} onClick={() => setShowOthers((v) => !v)}>
+                    {showOthers ? t('إخفاء') : t('تحديات إضافية لأعمار أخرى')} ({others.length})
+                  </button>
+                  {showOthers && others.map((o, k) => <ActivityCard key={o.id} activity={o} index={required.length + k} />)}
+                </>
+              )}
+            </section>
           ))}
-          {others.length > 0 && (
-            <>
-              <button type="button" className="btn btn--ghost btn--sm" aria-expanded={showOthers} onClick={() => setShowOthers((v) => !v)}>
-                {showOthers ? t('إخفاء') : t('تحديات إضافية لأعمار أخرى')} ({others.length})
-              </button>
-              {showOthers && others.map((a, i) => <ActivityCard key={a.id} activity={a} index={required.length + i} />)}
-            </>
-          )}
-          {allSolved && (
-            <MunirSays pose="happy" size={120} live say={[cheer]}>
-              {cheer}
-            </MunirSays>
-          )}
-        </section>
 
-        <section id="reflect" className="lesson-section reflection" aria-labelledby="h-ref">
-          <h2 id="h-ref"><span className="num">7</span> {t('لحظة تأمل')}</h2>
-          <MunirSays pose="reflect" size={120} say={[q.reflectionQuestion]}>
-            {q.reflectionQuestion}
-          </MunirSays>
-          <div className="reflect-done">
+          <section hidden={step !== REFLECT} className="lesson-section">
+            <h2>{t('لحظة تأمل')}</h2>
+            <MunirSays pose="reflect" size={120} say={[q.reflectionQuestion]}>
+              {q.reflectionQuestion}
+            </MunirSays>
             {reflections[slug] ? (
               <span className="chip">{t('✓ تأملت في هذا السؤال')}</span>
             ) : (
-              <button type="button" className="btn btn--primary" onClick={() => actions.reflect(slug)}>
+              <button type="button" className="btn btn--ghost" onClick={() => actions.reflect(slug)}>
                 {t('تأمّلتُ في ذلك')}
               </button>
             )}
-          </div>
-        </section>
+          </section>
 
-        <section id="next" className="lesson-section" aria-labelledby="h-next">
-          <h2 id="h-next"><span className="num">8</span> {t('ماذا نكتشف بعد ذلك؟')}</h2>
-          <div className="related">
-            {related.map((r) => (
-              <QuestionCard key={r.slug} q={r} />
-            ))}
-          </div>
-          {tour && (
-            <div className="lesson-nav tour-nav" style={{ marginTop: '1rem' }}>
-              {tourPrev ? <Link className="btn btn--ghost" to={`/q/${tourPrev.slug}?tour=all`}>← {t('السؤال السابق')}</Link> : <span />}
-              {tourNext ? (
-                <Link className="btn btn--primary btn--lg" to={`/q/${tourNext.slug}?tour=all`}>{t('السؤال التالي')}: {tourNext.title} →</Link>
-              ) : (
-                <Link className="btn btn--gold btn--lg" to="/">{t('أنهيت الرحلة الكاملة! أحسنت يا بطل.')} {t('العودة إلى الرئيسية')}</Link>
-              )}
-            </div>
-          )}
-          <div className="lesson-nav" style={{ marginTop: '1rem' }}>
-            {prev ? <Link className="btn btn--ghost" to={`/q/${prev.slug}`}>← {prev.title}</Link> : <span />}
-            {next ? <Link className="btn btn--ghost" to={`/q/${next.slug}`}>{next.title} →</Link> : <span />}
-          </div>
-        </section>
-
-        <div className="cta-parents">
-          <div>
-            <h2>{t('للأب أو الأم')}</h2>
-            <p style={{ margin: 0 }}>{t('الشرح التربوي، والإجابة المقترحة لعمر طفلك، وما ينبغي تجنبه، والأدلة الشرعية.')}</p>
-          </div>
-          <Link to={`/parents/${slug}`} className="btn btn--gold">
-            {t('دليل الوالدين لهذا السؤال')}
-          </Link>
+          <section hidden={step !== LAST} className="lesson-section lesson-end">
+            {allSolved && (
+              <MunirSays pose="happy" size={120} say={[cheer]}>
+                {cheer}
+              </MunirSays>
+            )}
+            <h2>{following ? t('ماذا نكتشف بعد ذلك؟') : t('أنهيت الرحلة الكاملة! أحسنت يا بطل.')}</h2>
+            {following && (
+              <Link className="btn btn--primary btn--start" to={`/q/${following.slug}${tour ? '?tour=all' : ''}`}>
+                <span aria-hidden="true" className="btn__play" />
+                {following.title}
+              </Link>
+            )}
+            {!tour && related.length > 0 && (
+              <details className="more">
+                <summary>{t('أسئلة أخرى')}</summary>
+                <div className="related">
+                  {related.map((r) => (
+                    <QuestionCard key={r.slug} q={r} />
+                  ))}
+                </div>
+              </details>
+            )}
+          </section>
         </div>
+
+        <div className="step-nav">
+          {step > 0 && <button type="button" className="btn btn--ghost" onClick={() => go(step - 1)}>{t('السابق')}</button>}
+          {step < LAST ? (
+            <button type="button" className="btn btn--primary btn--lg" onClick={() => go(step + 1)}>{t('التالي')}</button>
+          ) : (
+            <Link to="/" className="btn btn--ghost">{t('العودة إلى الرئيسية')}</Link>
+          )}
+        </div>
+        <p className="quiet-link"><Link to={`/parents/${slug}`}>{t('دليل الوالدين لهذا السؤال')}</Link></p>
       </div>
     </div>
   );

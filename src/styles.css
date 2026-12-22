@@ -114,14 +114,10 @@ main { min-height: 70vh; outline: none; }
 .speak-btn { margin-top: .4rem; }
 .feedback.is-ok .bubble { border-color: var(--ok); background: var(--ok-bg); }
 .feedback.is-no .bubble { border-color: var(--coral); background: var(--no-bg); }
-.munir--animated .munir-body { animation: bob 3.6s ease-in-out infinite; transform-origin: 50% 100%; }
-.munir-sparkle, .twinkle { animation: twinkle 2.4s ease-in-out infinite; }
-.glow-pulse, .munir-glow { animation: pulse 2.8s ease-in-out infinite; }
-.float { animation: bob 4s ease-in-out infinite; }
+/* لا حركة زخرفية مستمرة: ما يتحرك هو فم مُنير حين يتكلم والتجارب التعليمية فقط */
 .heart-beat { animation: beat 1.2s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
 @keyframes bob { 50% { transform: translateY(-4px); } }
 @keyframes twinkle { 50% { opacity: .25; } }
-@keyframes pulse { 50% { opacity: .55; } }
 @keyframes beat { 50% { transform: scale(1.12); } }
 @keyframes pop { 0% { transform: scale(.9); opacity: 0; } 100% { transform: none; opacity: 1; } }
 @keyframes orbit { to { transform: rotate(360deg); } }
@@ -454,3 +450,51 @@ details.fold summary { cursor: pointer; font-weight: 700; padding: .6rem 0; font
 .download-app { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; justify-content: space-between; margin-top: 1.5rem; padding: 1rem 1.25rem; background: #fff; border: 2px solid var(--line); border-radius: var(--radius); }
 .download-app p { margin: .2rem 0 0; color: var(--muted); }
 .download-app small { flex-basis: 100%; }
+
+/* ===== واجهة هادئة: فعل واحد واضح في كل شاشة ===== */
+[hidden] { display: none !important; }
+.hero__simple { display: flex; flex-direction: column; align-items: center; text-align: center; gap: .6rem; }
+.hero__simple h1 { font-size: clamp(1.6rem, 5vw, 2.4rem); margin: .4rem 0; }
+.hero__simple .age-picker { justify-content: center; }
+.hero__greet { margin: 0; font-size: 1.1rem; color: var(--muted); }
+.listen-btn { min-height: 48px; margin-top: 0; }
+.bubble .listen-btn { margin-top: .6rem; }
+.btn--start { font-size: 1.35rem; padding: .9rem 2.2rem; min-height: 68px; border-radius: 34px; line-height: 1.5; }
+.btn__play { flex: none; width: 0; height: 0; border-block: 11px solid transparent; border-inline-start: 17px solid currentColor; }
+.link-btn { font: inherit; font-weight: 600; color: var(--teal-dark); background: none; border: 0; padding: .4rem .8rem; min-height: 44px; cursor: pointer; }
+.quiet-link { text-align: center; margin: 1.2rem 0 0; }
+.quiet-link a { display: inline-block; padding: .4rem 1rem; font-size: .95rem; color: var(--muted); }
+.more { flex: 1 1 100%; }
+.more > summary { cursor: pointer; font-weight: 600; color: var(--teal-dark); padding: .5rem 0; }
+.more .filter-group { margin-block: .6rem; }
+.more--card { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: .3rem 1.3rem; margin-bottom: 1.5rem; }
+.parent-links { display: flex; flex-wrap: wrap; gap: .3rem 1.4rem; margin-top: 1.5rem; }
+.parent-links a { font-weight: 600; padding-block: .4rem; }
+
+.lesson { padding-block: 1rem 2rem; }
+.lesson-top { display: flex; align-items: center; gap: .8rem; margin-bottom: 1rem; }
+.icon-btn { flex: none; width: 48px; height: 48px; display: grid; place-items: center; background: #fff; border: 2px solid var(--line); border-radius: 50%; color: var(--navy); }
+.lesson-bar { flex: 1; height: 12px; background: var(--line); border-radius: 999px; overflow: hidden; }
+.lesson-bar span { display: block; height: 100%; background: var(--teal); border-radius: 999px; transition: width .25s; }
+.lesson-title { font-size: clamp(1.7rem, 6vw, 2.4rem); text-align: center; }
+.lesson-title--small { font-size: 1.05rem; color: var(--muted); font-weight: 600; margin-bottom: .6rem; }
+.lesson-stage { outline: none; }
+.lesson-section { margin-bottom: 1rem; }
+.lesson-section .activity { border: 0; padding: 0; margin-block: 0; }
+.lesson-end { text-align: center; }
+.lesson-end .more { margin-top: 1rem; text-align: start; }
+.step-nav { display: flex; gap: .8rem; position: sticky; bottom: 0; z-index: 10; background: var(--ivory); padding-block: .7rem calc(.7rem + env(safe-area-inset-bottom)); }
+.step-nav .btn--lg { flex: 1; }
+.step-nav > :only-child { flex: 1; }
+
+.app--tabs { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+.tab-bar { position: fixed; bottom: 0; inset-inline: 0; z-index: 50; display: flex; background: #fff; border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
+.tab-bar__link { flex: 1; min-height: 68px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: .85rem; font-weight: 600; line-height: 1.5; color: var(--muted); }
+.tab-bar__link.is-active { color: var(--teal-dark); background: #e8f3f1; }
+
+/* ترحيب الدرس: مُنير فوق النص، وزر الاستماع أولًا لمن لا يقرأ */
+.munir-says--stack { flex-direction: column; align-items: stretch; margin-block: 0; }
+.munir-says--stack .munir-says__char { align-self: center; }
+.munir-says--stack .bubble { display: flex; flex-direction: column; align-items: flex-start; }
+.munir-says--stack .bubble::before { display: none; }
+.munir-says--stack .listen-btn { order: -1; margin: 0 0 .6rem; }

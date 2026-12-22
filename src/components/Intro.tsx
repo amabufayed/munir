@@ -1,26 +1,39 @@
 import { useEffect, useState } from 'react';
 import { t } from '../lib/i18n';
 
-// نصوص افتتاحية تظهر مرة واحدة في كل جلسة عند فتح الموقع، ويمكن تخطيها
-const KEY = 'munir:intro-seen';
+// نصوص افتتاحية تظهر أول مرة فقط، أو عند العودة بعد انقطاع، ويمكن تخطيها
+const KEY = 'munir:last-active';
+const AWAY_DAYS = 7;
+
+// تُقرأ مرة واحدة عند التحميل، قبل أن يُحدَّث وقت آخر استخدام
+const shouldShow = (() => {
+  try {
+    if (location.pathname.includes('/admin')) return false;
+    const last = Number(localStorage.getItem(KEY));
+    return !last || Date.now() - last > AWAY_DAYS * 86_400_000;
+  } catch {
+    return false;
+  }
+})();
+const markActive = () => {
+  try { localStorage.setItem(KEY, String(Date.now())); } catch { /* ignore */ }
+};
+
 const LINES = () => [t('أهلًا بك! أنا مُنير'), t('كل سؤال بداية نور!'), t('هيا نكتشف معًا، بهدوء وفرح')];
 const STEP = 1700;
 
 export default function Intro() {
-  const [open, setOpen] = useState(() => {
-    try {
-      return !sessionStorage.getItem(KEY) && !location.pathname.includes('/admin');
-    } catch {
-      return false;
-    }
-  });
+  const [open, setOpen] = useState(shouldShow);
   const [i, setI] = useState(0);
   const lines = LINES();
 
-  const close = () => {
-    try { sessionStorage.setItem(KEY, '1'); } catch { /* ignore */ }
-    setOpen(false);
-  };
+  const close = () => setOpen(false);
+
+  useEffect(() => {
+    markActive();
+    document.addEventListener('visibilitychange', markActive);
+    return () => document.removeEventListener('visibilitychange', markActive);
+  }, []);
 
   useEffect(() => {
     if (!open) return;

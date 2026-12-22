@@ -4,6 +4,8 @@ import UpdateBanner from './UpdateBanner';
 import { DownloadApp } from './DownloadApp';
 import Munir from './Munir';
 import InstallButton from './InstallButton';
+import TabBar from './TabBar';
+import { isApp } from '../lib/native';
 import { actions, useStore } from '../lib/storage';
 import { lang, otherLangHref } from '../lib/i18n';
 import { t } from '../lib/i18n';
@@ -20,6 +22,8 @@ export default function Layout() {
   const [open, setOpen] = useState(false);
   const { pathname, search, hash } = useLocation();
   const { reduceMotion } = useStore();
+  // داخل الدرس في التطبيق نُخفي الرأس والشريط السفلي؛ فللدرس زر خروج خاص به
+  const focus = isApp && pathname.startsWith('/q/');
 
   useEffect(() => {
     setOpen(false);
@@ -31,11 +35,11 @@ export default function Layout() {
   }, [reduceMotion]);
 
   return (
-    <div className="app">
+    <div className={`app ${isApp && !focus ? 'app--tabs' : ''}`}>
       <a href="#main" className="skip-link">
         {t('انتقل إلى المحتوى')}
       </a>
-      <header className="site-header">
+      {!focus && <header className="site-header">
         <div className="container site-header__inner">
           <Link to="/" className="brand" aria-label={t('مُنير، الصفحة الرئيسية')}>
             <span className="brand__face">
@@ -46,7 +50,7 @@ export default function Layout() {
               <span className="brand__tag">{t('كل سؤال بداية نور!')}</span>
             </span>
           </Link>
-          <button
+          {!isApp && <><button
             type="button"
             className="menu-btn"
             aria-expanded={open}
@@ -71,16 +75,17 @@ export default function Layout() {
             >
               {lang === 'en' ? 'العربية' : 'English'}
             </a>
-          </nav>
+          </nav></>}
         </div>
-      </header>
+      </header>}
 
       <main id="main" tabIndex={-1}>
-        <UpdateBanner />
+        {/* التحديث يُطبَّق تلقائيًا عند الفتح التالي، فلا نقاطع الطفل به */}
+        {pathname.startsWith('/parents') && <UpdateBanner />}
         <Outlet />
       </main>
 
-      <footer className="site-footer">
+      {isApp ? !focus && <TabBar /> : <footer className="site-footer">
         <div className="container site-footer__inner">
           <div className="site-footer__brand">
             <Munir pose="reflect" size={70} animated={false} />
@@ -102,7 +107,7 @@ export default function Layout() {
             <InstallButton />
           </nav>
         </div>
-      </footer>
+      </footer>}
     </div>
   );
 }

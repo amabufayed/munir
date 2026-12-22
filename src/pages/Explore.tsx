@@ -1,8 +1,8 @@
 import { useMemo } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { QuestionCard, MunirSays, usePageMeta } from '../components/ui';
 import { ageGroups, categories } from '../content/categories';
-import { questions } from '../content';
+import { journeys, questionBySlug, questions } from '../content';
 import { phrases } from '../content/phrases';
 import { isStrongMatch, searchQuestions } from '../lib/search';
 import { useStore } from '../lib/storage';
@@ -53,6 +53,8 @@ export default function Explore() {
           </label>
           <input id="s" className="search-input" style={{ width: '100%' }} type="search" value={q} onChange={(e) => set('q', e.target.value)} placeholder={t('ابحث: مثلًا «الدعاء» أو «الموت»')} />
         </div>
+        <details className="more" open={!!(cat || ageF || onlyFav) || undefined}>
+        <summary>{t('تصفية الأسئلة')}</summary>
         <div className="filter-group" role="group" aria-label={t('التصنيف')}>
           <button type="button" className={`filter-btn ${!cat ? 'is-on' : ''}`} aria-pressed={!cat} onClick={() => set('c', '')}>
             {t('الكل')}
@@ -76,7 +78,31 @@ export default function Explore() {
             {t('♥ المفضلة')}
           </button>
         </div>
+        </details>
       </div>
+
+      {!q.trim() && !cat && !ageF && !onlyFav && (
+        <details className="more more--card">
+          <summary>{t('رحلات تعليمية مقترحة')}</summary>
+          <div className="grid grid--journeys">
+            {journeys.map((j) => (
+              <Link key={j.id} to={`/q/${j.slugs[0]}`} className="journey">
+                <h3>{j.title}</h3>
+                <p>{j.desc}</p>
+                <ol>
+                  {j.slugs.map((s) => (
+                    <li key={s}>{questionBySlug(s)?.title}</li>
+                  ))}
+                </ol>
+              </Link>
+            ))}
+          </div>
+          <p className="tour-offer">
+            {t('أو ابدأ الرحلة الكاملة')}: {t('كل الأسئلة بالترتيب، سؤالًا بعد سؤال.')}{' '}
+            <Link className="btn btn--ghost btn--sm" to={`/q/${questions[0].slug}?tour=all`}>{t('ابدأ الرحلة الكاملة')}</Link>
+          </p>
+        </details>
+      )}
 
       {q.trim() && list.length > 0 && !strong && (
         <MunirSays pose="think" expression="think" size={100}>

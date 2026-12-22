@@ -89,13 +89,6 @@ export function QuestionCard({ q }: { q: Question }) {
       <Link to={`/q/${q.slug}`} className="q-card__link">
         <span className="q-card__cat">{cat.title}</span>
         <h3 className="q-card__title">{q.title}</h3>
-        <span className="q-card__ages">
-          {q.ageGroups.map((a) => (
-            <span key={a} className="chip chip--sm">
-              {ageGroups.find((g) => g.id === a)!.short}
-            </span>
-          ))}
-        </span>
         {done && <span className="q-card__state q-card__state--done">{t('✓ أكملتها')}</span>}
         {started && <span className="q-card__state">{t('بدأتها')}</span>}
       </Link>
