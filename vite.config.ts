@@ -7,7 +7,8 @@ export default defineConfig({
   base: process.env.BASE_PATH || '/',
   plugins: [react()],
   build: {
-    target: 'es2022',
+    // محرّكات WebView القديمة على هواتف أندرويد لا تفهم صياغة ES2021+ فتظهر شاشة فارغة
+    target: ['chrome80', 'safari14'],
     cssCodeSplit: true,
     assetsInlineLimit: 2048,
   },

@@ -22,24 +22,24 @@ function fromGlob(mods: Record<string, unknown>): Files {
   return out;
 }
 
-/** الترجمة الإنجليزية تُحمَّل عند الحاجة فقط (لا تثقل الصفحات العربية) */
-async function fromLazyGlob(mods: Record<string, () => Promise<unknown>>): Promise<Files> {
-  const out: Files = {};
-  await Promise.all(Object.entries(mods).map(async ([p, load]) => { out[p.split('/').pop()!.replace(/\.json$/, '')] = await load(); }));
-  return out;
+const enFiles: Files = {};
+
+/** الترجمة الإنجليزية تُحمَّل عند الحاجة فقط (لا تثقل الصفحات العربية). يستدعيها main.tsx قبل تحميل التطبيق.
+ *  لا نستعمل await في أعلى الملف: محرّكات WebView الأقدم من 89 لا تفهمه فتظهر شاشة فارغة. */
+export async function loadEnglish(): Promise<void> {
+  const mods = import.meta.glob('../en/q/*.json', { import: 'default' });
+  await Promise.all(Object.entries(mods).map(async ([p, load]) => { enFiles[p.split('/').pop()!.replace(/\.json$/, '')] = await load(); }));
 }
 
-async function load(): Promise<{ questions: Files; en: Files }> {
+function load(): { questions: Files; en: Files } {
   try {
-    const questions = fromGlob(import.meta.glob('./questions/*.json', { eager: true, import: 'default' }));
-    const en = lang === 'en' ? await fromLazyGlob(import.meta.glob('../en/q/*.json', { import: 'default' })) : {};
-    return { questions, en };
+    return { questions: fromGlob(import.meta.glob('./questions/*.json', { eager: true, import: 'default' })), en: enFiles };
   } catch {
     return { questions: fromDisk('./questions/'), en: fromDisk('../en/q/') };
   }
 }
 
-const bundled = await load();
+const bundled = load();
 // في تطبيق الأندرويد: إن كان قد نزّل محتوى أحدث من الموقع يُستعمل بدل المضمَّن
 const stored = readStoredContent();
 export const files: { questions: Files; en: Files } = stored ? { questions: stored.questions, en: lang === 'en' ? stored.en : {} } : bundled;

@@ -2,7 +2,7 @@ import '@fontsource-variable/baloo-bhaijaan-2';
 import '@fontsource-variable/readex-pro';
 import './styles.css';
 import { createRoot } from 'react-dom/client';
-import App from './App';
+import { loadEnglish } from './content/data/files';
 import { dir, lang } from './lib/i18n';
 import { getState } from './lib/storage';
 
@@ -15,7 +15,13 @@ if (lang === 'ar' && (location.pathname === root || location.pathname === root.r
   location.replace(`${root}en/${location.search}`);
 }
 
-createRoot(document.getElementById('root')!).render(<App />);
+// التطبيق يُحمَّل بعد الترجمة لأن وحداته تقرأ المحتوى لحظة تحميلها
+async function start() {
+  if (lang === 'en') await loadEnglish();
+  const { default: App } = await import('./App');
+  createRoot(document.getElementById('root')!).render(<App />);
+}
+void start();
 
 // PWA: يعمل الموقع دون إنترنت بعد أول زيارة
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
